@@ -10,11 +10,11 @@
 
 **[[Electronic Notebook|notebook]]**
 
-**[[Access Data|data]]**
+**[[Accessing and Depositing Data|data]]**
 
 --- 
 
-**[Contribute to Serratus](../master/blob/CONTRIBUTING.md)**
+**[Contribute to Serratus](../blob/master/CONTRIBUTING.md)**
 
 **[[Version Control|git]]**
 

@@ -34,4 +34,4 @@ cp notebook/200401_template.ipynb notebook/200420_my_experiment_title.ipynb
 Please contact us to be granted permission to deposit data 
 
 ### Update the notebook Table of Contents
-Upon completion, add your experiment and a one line description of it to the [Notebook Table of Contents](notebook.md).
+Upon completion, add your experiment and a one line description of it to the [Notebook Table of Contents](notebook).

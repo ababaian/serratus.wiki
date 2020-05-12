@@ -1,5 +1,4 @@
 # Serratus Gitflow
-See also: [Repository organization](repo.md)
 
 Serratus requires [`git`](https://guides.github.com/introduction/git-handbook/) for version control and to manage contributions from many authors.
 
@@ -31,10 +30,10 @@ git branch sally
 git checkout sally
 ```
 
-### <Name> Branch
+### _Name_ Branch
 For [Running an Experiment]() you should work on your own branch named with your initials/id.
 
-### <feature>-dev Branch
+### _feature_-dev Branch
 If you're developing a feature for integration into the `Serratus` codebase, you should name your branch `<feature_your_developing>-dev` or `<name>-dev` if it's multiple things.
 
 

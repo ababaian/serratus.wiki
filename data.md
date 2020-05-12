@@ -1,5 +1,4 @@
 # Serratus Data
-Serratus data is immediatly available for analysis and downstream processing. We have organized the data into a public facing AWS S3 bucket. 
 
 **Serratus Bucket(`~`)**: `s3://serratus-public/`
 
