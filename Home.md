@@ -1,6 +1,6 @@
 # Serratus
 
-`Serratus` is an ongoing Open-Science project. We welcome all scientists to contribute. [See CONTRIBUTING.md](../CONTRIBUTING.md)
+`Serratus` is an ongoing Open-Science project. We welcome all scientists to contribute. [See CONTRIBUTING.md](..blob/master/CONTRIBUTING.md)
 
 ### Background
 The SARS-CoV-2 pandemic will infect millions and has already crippled the global economy. 
