@@ -2,7 +2,7 @@
 
 Thematic organization of completed experiments. Update when you're done.
 
-(Under Construction) See: [Repo Notebook](../../blob/master/notebook)
+(Under Construction) See: [Repo Notebook](../blob/master/notebook)
 ## Genome Creation / Testing
 Entries for how a named genome version was created.
 
