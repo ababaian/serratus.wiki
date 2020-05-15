@@ -13,7 +13,7 @@ To browse directory: `aws s3 ls s3://serratus-public/`
 ### `~/notebook` : Experiment associated data
 For each electronic lab notebook entry, data associated with that run can be stored in this directory. Each folder is a date (`YYMMDD`) corresponding to the date of the notebook file. For example
 
-The data for the experiment (`serratus/notebook/200411_CoV_Divergence_Simulations.ipynb`](https://github.com/ababaian/serratus/blob/master/notebook/) is found in `s3://serratus-public/notebook/200411/`.
+The data for the experiment [`serratus/notebook/200411_CoV_Divergence_Simulations.ipynb`](../blob/master/notebook/200411_CoV_Divergence_Simulations.ipynb) is found in `s3://serratus-public/notebook/200411/`.
 
 
 ### `~/out` : Serratus alignment output
