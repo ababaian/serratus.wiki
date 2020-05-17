@@ -6,6 +6,11 @@
 
 ## Pipelines
 
+### List of Assemblers to Consider
+
+Please list each assembler, a link to it's project page or publication, and some brief pros and cons:
+
+
 ## Output Format
 
 It is important that we try to harmonize the output format from various assembly pipelines, so that we can better compare their outputs, and make it easier to develop downstream components. Below please find a proposed set of requirements:
