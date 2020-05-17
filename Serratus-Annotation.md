@@ -1,0 +1,20 @@
+# Resources to Evaluate
+
+From Steven Hallam:
+> Here are some specific viral annotation resources to consider:
+
+> https://www.viprbrc.org/brc/home.spg?decorator=vipr [a nexus for virus pathogen resources]
+
+> *** https://www.viprbrc.org/brc/home.spg?decorator=corona_ncov [specific information in ViPR on SARS-CoV-2, contains more than 1,607 genomes with Genbank Accession numbers] ***
+
+> https://www.viprbrc.org/brc/vigorAnnotator.spg?method=ShowCleanInputPage&decorator=corona [VIGOR4 viral genome ORF predition developed by JCVI]
+
+> https://www.ncbi.nlm.nih.gov/genome/viruses/ [a useful resource for viral genomics including links to database]
+
+> http://www.virusite.org/ 
+
+> https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6381048/ [this paper is very relevant to viral ORF prediction]
+
+> https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2606-y [lightweight viral annotation pipeline]
+
+> https://msphere.asm.org/content/3/2/e00069-18 [a viral annotation database cured from NCBI with manual refinement]
