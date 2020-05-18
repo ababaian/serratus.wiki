@@ -32,6 +32,12 @@ Use "??" as a placeholder if not known.
     - Type: De-novo Genomic  
     - Code: https://github.com/bcgsc/abyss  
     - Paper: https://doi.org/10.1101/gr.214346.116  
+    - Comments: ?? 
+
+1. *Trans-ABySS**
+    - Type: De-novo Genomic for RNAseq  
+    - Code: https://github.com/bcgsc/transabyss/releases/
+    - Paper: https://www.nature.com/articles/nmeth.1517?page=12  
     - Comments: ??  
 
 1. **RNA-Bloom**  
