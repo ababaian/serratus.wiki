@@ -1,6 +1,3 @@
-## Architecture + Bioinformatics
-
-
 ### Architecture
 ![serratus-overview](../raw/master/img/serratus_overview.png)
 
