@@ -1,6 +1,6 @@
 ### Overview
 
-- **[[Architecture + Bioinformatics|arch]]**
+- **[[Architecture and Pipeline | Architecture-and-Pipeline]]**
 
 ### Data
 
