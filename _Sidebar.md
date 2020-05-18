@@ -1,24 +1,24 @@
-**[[Serratus Wiki|Home]]**
+### Overview
 
-**[[Running Serratus|usage]]**
+- **[[Wiki Home|Home]]**
+- **[[Architecture + Bioinformatics|arch]]**
 
-**[[Architecture + Bioinformatics|arch]]**
+### Data
 
-**[[Reference Genomes|Reference-Genomes]]**
+- **[[Containers|container]]**
+- **[[Reference Genomes|Reference-Genomes]]**
 
-**[[Containers|container]]**
+### Contributing
 
----
+- **[CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)**
+- **[[Running Serratus|usage]]**
+- **[[Electronic Notebook|notebook]]**
+- **[[Run an Experiment|exp]]**
+- **[[Accessing and Depositing Data|data]]**
+- **[[Working with the repository|git]]**
 
-**[[Electronic Notebook|notebook]]**
+### Work in Progress
 
-**[[Accessing and Depositing Data|data]]**
-
---- 
-
-**[Contribute to Serratus](../blob/master/CONTRIBUTING.md)**
-
-**[[Version Control|git]]**
-
-**[[Run an Experiment|exp]]**
-
+- [[Annotation|Serratus-Annotation]]
+- [[Assembly|Serratus-Assembly]]
+- [[FLOM-reference]]
