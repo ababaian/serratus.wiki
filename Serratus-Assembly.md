@@ -34,7 +34,7 @@ Use "??" as a placeholder if not known.
     - Paper: https://doi.org/10.1101/gr.214346.116  
     - Comments: ?? 
 
-1. *Trans-ABySS**
+1. **Trans-ABySS**
     - Type: De-novo Genomic for RNAseq  
     - Code: https://github.com/bcgsc/transabyss/releases/
     - Paper: https://www.nature.com/articles/nmeth.1517?page=12  
@@ -73,6 +73,17 @@ Use "??" as a placeholder if not known.
     - Paper: https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btaa490/5837667
     - Comments: Recently published (May 15, 2020.) Has some tools for viral contig classification/validation.
 
+1. **SOAPdenovo-Trans**
+    - Type: RNA-Seq De novo Assembly  
+    - Code: https://github.com/aquaskyline/SOAPdenovo-Trans
+    - Paper: https://academic.oup.com/bioinformatics/article/30/12/1660/380938
+    - Comments: This may be a little older but was used by the JGI for awhile
+
+1. **SKESA**
+    - Type: De novo Assembly  
+    - Code: https://github.com/ncbi/SKESA/releases
+    - Paper: https://link.springer.com/article/10.1186/s13059-018-1540-z
+    - Comments: ??
 
 ## Output Format
 
