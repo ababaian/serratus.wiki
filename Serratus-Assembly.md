@@ -5,10 +5,13 @@
 ## Read QC
 
 ## Pipelines
+[Broad's Viral NGS](https://viral-ngs.readthedocs.io/en/latest/description.html)
+[V-pipe](https://cbg-ethz.github.io/V-pipe/sars-cov-2/)
 
 ### List of Assemblers to Consider
 
 [Review article](https://doi.org/10.1186/s40168-019-0626-5)
+[Data Transformation](https://www.mdpi.com/1999-4915/11/5/394)
 
 - [This table](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0626-5/tables/1) lists 13 virus assemblers with links to code & papers.
 
