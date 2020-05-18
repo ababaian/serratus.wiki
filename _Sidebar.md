@@ -21,3 +21,4 @@
 - [[Annotation|Serratus-Annotation]]
 - [[Assembly|Serratus-Assembly]]
 - [[FLOM-reference]]
+- [[Proteome-guided-assembly-for-high-divergence---low-coverage-genomes]]
