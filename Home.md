@@ -1,26 +1,3 @@
-# Serratus
+**Serratus** is an ongoing Open-Science project. We welcome all scientists to contribute.
 
-`Serratus` is an ongoing Open-Science project. We welcome all scientists to contribute. [See CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)
-
-**[[Serratus Wiki|Home]]**
-
-**[[Running Serratus|usage]]**
-
-**[[Architecture + Bioinformatics|arch]]**
-
-**[[Containers|containers]]**
-
----
-
-**[[Electronic Notebook|notebook]]**
-
-**[[Accessing and Depositing Data|data]]**
-
---- 
-
-**[Contribute to Serratus](../blob/master/CONTRIBUTING.md)**
-
-**[[Version Control|git]]**
-
-**[[Run an Experiment|exp]]**
-
+This wiki is the main source of documentation for contributors and interested parties. Navigate to a page in the sidebar for more information.
