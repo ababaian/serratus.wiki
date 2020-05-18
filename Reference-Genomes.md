@@ -1,6 +1,6 @@
-Reference genomes and their associated files are stored in s3://serratus-public/seq/
+Reference genomes and their associated files are stored in `s3://serratus-public/seq/`
 
-# CoV Series
+# CoV Pan-Genome Series
 - `~/seq/cov0`  : All CoV sequences from NCBI
 	- NCBI search: `"(Coronaviridae) AND "viruses"[porgn:txid10239]"`
 	- Date Accessed: 2020/03/30
@@ -11,16 +11,6 @@ Reference genomes and their associated files are stored in s3://serratus-public/
 	- See: `~/serratus/notebook/200408_cov1_pangenome.ipynb` for make commands
 	- Date: 2020/04/08
 	- `cov01r` contains reverse non-compliment control sequences
-
-- `~/seq/cov2r`  : Refined pan-coronavirus genome
-	- Based off of `cov0`
-	- Removed poly-nt tracts of 10+
-	- Blacklisted 6 non-CoV accessions
-	- Pruned 
-	- See: `~/serratus/notebook/200420_cov2_pangenome.ipynb` notebook for commands
-	- Date: 2020/04/20
-	- `cov2.fa`  : Masked pan-genome 
-	- `cov2r.fa` : Masked pan-genome with reverse non-compliment controls
 
 - `~/seq/cov2r`  : Refined pan-coronavirus genome
 	- Based off of `cov0`
@@ -43,7 +33,8 @@ Reference genomes and their associated files are stored in s3://serratus-public/
 
 
 # FLOM Series
+See: (Full Length Only Mega-Reference](https://github.com/ababaian/serratus/wiki/FLOM-reference)
 
 # Other
 - `~/seq/hgr1`  : Human rDNA testing sequence
-	- From [this publication](https://www.biorxiv.org/content/10.1101/118760v2)
+- From [this publication](https://www.biorxiv.org/content/10.1101/118760v2)
