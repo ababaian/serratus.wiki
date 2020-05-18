@@ -1,6 +1,5 @@
 ### Overview
 
-- **[[Wiki Home|Home]]**
 - **[[Architecture + Bioinformatics|arch]]**
 
 ### Data
