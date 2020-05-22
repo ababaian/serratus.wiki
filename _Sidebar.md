@@ -13,7 +13,7 @@
 - **[CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)**
 - **[[Running Serratus|usage]]**
 - **[[Electronic Notebook|notebook]]**
-- **[[Run an Experiment|exp]]**
+- **[[Running an Experiment]]**
 - **[[Working with the repository|git]]**
 
 ### Work in Progress
