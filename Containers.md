@@ -1,4 +1,3 @@
-# Containers
 To aid in reproducibility, each work-module in serratus is containerized by job.
 
 ## Production Containers and Code
