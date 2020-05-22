@@ -24,3 +24,4 @@
 - [[Proteome-guided-assembly-for-high-divergence---low-coverage-genomes]]
 - [[PRICE-de-novo-assembly]]
 - [[Summarizer-usage]]
+- [[Protocol-for-constructing-Covref,-the-Coronavirus-sector-of-the-mapping-reference]]
