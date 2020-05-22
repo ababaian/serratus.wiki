@@ -1,4 +1,3 @@
-# Running an Experiment
 It's important that every experimental result in `serratus` be 100% reproducible and all the data is freely available amongst contributors. Each notebook entry should be documented such that a reasonable bioinformatician can repeat you work exactly.
 
 All results are documented in a shared electronic notebook: `serratus/notebook`
