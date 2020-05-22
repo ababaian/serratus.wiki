@@ -1,0 +1,29 @@
+# Protocol for constructing Covref, the Coronavirus sector of the mapping reference
+
+## Input and output
+Input is 1. Cov0, Artem's catch-all set, and 2. the current set of Cov Refseq records.
+
+All Refseq sequences must be included.
+
+Every accession in Cov0 must be included or excluded for an explicit reason. As a check on the protocol it must generate a master.tsv file with at least two fields: 1. accession and 2. reason. Every accession must appear exactly once in master.tsv.
+
+FASTA output includes complete genomes and fragments. Every fragment Q is annotated with the start position implied by an alignment to a full-length genome T. The start position is calculated as (start position in T of local alignment) - (number of unaligned bases at the start of Q).
+
+## Processing
+A sequence in Cov0 is either a complete genome or a fragment.
+
+A sequence is a complete genome if the Genbank record has "complete genome" in the DEFINITION field. Anything else is a fragment, even if it is a complete something else, e.g. "complete cds".
+
+### Hierarchy of trust
+
+Refseqs are most trusted. All refseqs are included in Covref. Second are full-length genomes. Fragments are included if they have a good nt or a.a. alignment to a complete genome. If no nt or a.a. alignment to a full-length sequence is found, a fragment is discarded.
+
+Non-refseq complete genomes are removed if they have a global alignment with >=99% identity to a complete refseq genome. The remaining non-refseq complete genomes are clustered at 99% identity.
+
+Refseq full-length genomes plus remaining non-refseq genomes after 99% clustering are combined to give a full-length set CovFL.
+
+Fragments are aligned to CovFL. If a fragment has a local nt alignment with >=99% identity covering >=95% of the sequence, the fragment is discarded. Otherwise, if it has an alignment with >=70% identity with E-value <1e-6 it is kept. If it has neither, it is added to the Straggler set.
+
+If a Straggler fragment has a tblastx alignment with no stop codons of length at least 64 a.a.'s to a CovFL sequence, it is kept. Otherwise, it is discarded.
+
+![CovRef workflow](https://github.com/ababaian/serratus/blob/master/img/covref.JPG)
