@@ -1,11 +1,12 @@
 ### Overview
 
-- **[[Architecture and Pipeline | Architecture-and-Pipeline]]**
+- **[[Architecture and Pipeline]]**
 
 ### Data
 
+- **[[Data Hosted on AWS S3]]**
 - **[[Containers|container]]**
-- **[[Reference Genomes|Reference-Genomes]]**
+- **[[Reference Genomes]]**
 
 ### Contributing
 
@@ -13,7 +14,6 @@
 - **[[Running Serratus|usage]]**
 - **[[Electronic Notebook|notebook]]**
 - **[[Run an Experiment|exp]]**
-- **[[Accessing and Depositing Data|data]]**
 - **[[Working with the repository|git]]**
 
 ### Work in Progress
