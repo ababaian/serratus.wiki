@@ -5,7 +5,7 @@
 ### Data
 
 - **[[Data Hosted on AWS S3]]**
-- **[[Containers|container]]**
+- **[[Containers]]**
 - **[[Reference Genomes]]**
 
 ### Contributing
