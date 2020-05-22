@@ -1,5 +1,3 @@
-# Serratus Data
-
 **Serratus Bucket(`~`)**: `s3://serratus-public/`
 
 All data files are stored on our AWS S3 bucket. To access:
