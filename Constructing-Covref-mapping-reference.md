@@ -1,7 +1,11 @@
 ## Input and output
 Input is 1. Cov0, Artem's catch-all set, and 2. the current set of Cov Refseq records.
 
-All Refseq sequences must be included.
+Primary output is a FASTA file with the mapping reference, also called pan-genome (if one family) or mega-genome (if many families).
+
+Meta-data files are also generated to document the procedure and assist in downstream analysis of alignments.
+
+All Refseq sequences must be included in the output.
 
 Every accession in Cov0 must be included or excluded for an explicit reason. As a check on the protocol it must generate a master.tsv file with at least two fields: 1. accession and 2. reason. Every accession must appear exactly once in master.tsv.
 
