@@ -1,5 +1,3 @@
-# Protocol for constructing Covref, the Coronavirus sector of the mapping reference
-
 ## Input and output
 Input is 1. Cov0, Artem's catch-all set, and 2. the current set of Cov Refseq records.
 
