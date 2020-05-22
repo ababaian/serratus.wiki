@@ -49,7 +49,7 @@ git checkout sally
 ```
 
 ### _Name_ Branch
-For [[Running an Experiment | exp]] you should work on your own branch named with your initials/id.
+For [[Running an Experiment]] you should work on your own branch named with your initials/id.
 
 ### _feature_-dev Branch
 If you're developing a feature for integration into the `Serratus` codebase, you should name your branch `<feature_your_developing>-dev` or `<name>-dev` if it's multiple things.
