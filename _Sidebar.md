@@ -14,7 +14,7 @@
 - **[[Running Serratus on AWS]]**
 - **[[Electronic Notebook|notebook]]**
 - **[[Running an Experiment]]**
-- **[[Working with the repository|git]]**
+- **[[Using the Repository]]**
 
 ### Work in Progress
 
