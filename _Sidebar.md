@@ -11,7 +11,7 @@
 ### Contributing
 
 - **[CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)**
-- **[[Running Serratus|usage]]**
+- **[[Running Serratus on AWS]]**
 - **[[Electronic Notebook|notebook]]**
 - **[[Running an Experiment]]**
 - **[[Working with the repository|git]]**
