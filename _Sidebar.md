@@ -14,6 +14,7 @@
 - **[[Running Serratus on AWS]]**
 - **[[Running an Experiment]]**
 - **[[Using the Repository]]**
+- **[[Serratus Website]]**
 
 ### Work in Progress
 
