@@ -1,5 +1,3 @@
-# Notebook Table of Contents
-
 Thematic organization of completed experiments. Update when you're done.
 
 (Under Construction) See: [Repo Notebook](../blob/master/notebook)
