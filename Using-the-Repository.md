@@ -1,10 +1,10 @@
 Serratus requires [`git`](https://guides.github.com/introduction/git-handbook/) for version control and to manage contributions from many authors.
 
-To download or clone the `serratus` repository locally, run:
+To clone the `serratus` repository locally, run:
+
 ```
 git clone https://github.com/ababaian/serratus.git
 ```
-
 
 # Repository organization
 
