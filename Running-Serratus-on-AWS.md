@@ -1,7 +1,4 @@
-
-# Setting up and running Serratus
-
-Serratus is under active develpoment, these steps are the most recent but subject to change.
+Serratus is under active development, these steps are the most recent but subject to change.
 
 ### 0) Dependencies
 
