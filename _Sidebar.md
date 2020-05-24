@@ -12,16 +12,16 @@
 
 - **[CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)**
 - **[[Running Serratus on AWS]]**
-- **[[Electronic Notebook|notebook]]**
 - **[[Running an Experiment]]**
 - **[[Using the Repository]]**
 
 ### Work in Progress
 
-- [[Annotation|Serratus-Annotation]]
-- [[Assembly|Serratus-Assembly]]
-- [[FLOM-reference]]
-- [[Proteome-guided-assembly-for-high-divergence---low-coverage-genomes]]
-- [[PRICE-de-novo-assembly]]
-- [[Summarizer-usage]]
-- [[Constructing-Covref-mapping-reference]]
+- [[Serratus Annotation]]
+- [[Serratus Assembly]]
+- [[Summary of Experiment Notebooks]]
+- [[FLOM reference]]
+- [[Proteome guided assembly for high divergence   low coverage genomes]]
+- [[PRICE de novo assembly]]
+- [[Summarizer usage]]
+- [[Constructing Covref mapping reference]]
