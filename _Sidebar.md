@@ -20,6 +20,7 @@
 
 - [[Serratus Annotation]]
 - [[Serratus Assembly]]
+- [[Summarizer reports]]
 - [[Summary of Experiment Notebooks]]
 - [[FLOM reference]]
 - [[Proteome guided assembly for high divergence   low coverage genomes]]
