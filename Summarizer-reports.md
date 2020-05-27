@@ -20,7 +20,7 @@ A symbol represents the number of reads in its bin as a fraction of the maximum.
 
 The coverage of family F's pan-genome is calculated by projecting all sequences in family F onto one set of 25 bins. If a full-length sequence in F has a read in bin 3, the pan-genome also has a read in bin 3. The pan-genome bin for a fragment is determined by its alignment to a full-length sequence. For example, if a fragment aligns to position 15,000 in a full-length sequence of length 30,000, then bin 1 in the fragment maps half way along the pan-genome, i.e. to bin 25/2 = 12.
 
-The coverage fraction (covpct) of a family is the fraction of bins which have at least one read. For example, if covpct=92% then 23/25 of the bins have a read and 2/25 = 8% are empty.
+The coverage fraction (cvgpct) of a family is the fraction of bins which have at least one read. For example, if cvgpct=92% then 23/25 of the bins have a read and 2/25 = 8% are empty.
 
 ### SRA dataset classification and virus detection
 In addition to proving a compact summary of the alignments, the summarizer is designed to automate detection of viruses in the SRA. It includes a binary classifier which gives a high score to a dataset if it contains virus family F and a low score if it does not. Setting a threshold on the score divides datasets into predicted positive and negative detections of family F. Sorting by decreasing score ranks datasets in decreasing order of confidence that the family is present in the data.
