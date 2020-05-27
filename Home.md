@@ -2,6 +2,6 @@
 
 This wiki is the main source of documentation for contributors and interested parties. Navigate to a page in the sidebar for more information.
 
-![Frank and Ginger](FnG.png)
+![Frank and Ginger](img/FnG.png)
 
 *Frank and Ginger the Serratus Mascots*
