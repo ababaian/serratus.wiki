@@ -28,4 +28,4 @@ Fragments are aligned to CovFL. If a fragment has a local nt alignment with >=99
 
 If a Straggler fragment has a tblastx alignment with no stop codons of length at least 64 a.a.'s to a CovFL sequence, it is kept. Otherwise, it is discarded.
 
-![CovRef workflow](https://github.com/ababaian/serratus/blob/master/img/covref.JPG)
+![CovRef workflow](img/covref.JPG)
