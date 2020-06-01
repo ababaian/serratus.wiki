@@ -15,6 +15,7 @@
 - **[[Running an Experiment]]**
 - **[[Using the Repository]]**
 - **[[Serratus Website]]**
+- **[[Wiki Management]]**
 
 ### Work in Progress
 
