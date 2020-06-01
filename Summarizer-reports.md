@@ -24,7 +24,7 @@ The coverage fraction (cvgpct) of a family is the fraction of bins which have at
 
 ### FASTA section
 
-At the end of the report there is a section in FASTA format which captures read sequences assigned to Cov (>Cov.1, >Cov.2...) and non-Cov families (>Other.1, >Other.2...). For each bin 1 .. 25, the sequence of the first good read is captured. At the time of writing, "good" is defined as an alignment with no indels as a heuristic for selecting an alignment which is likely to be valid.
+At the end of the report there is a section in FASTA format which captures read sequences assigned to Cov (>Cov.1, >Cov.2...) and non-Cov families (>Other.1, >Other.2...). For each bin 1 .. 25, the sequence of the first good read is captured. At the time of writing, "good" is defined as an alignment with no indels as a heuristic for selecting an alignment which is likely to be valid. I've found this to be useful as a quick sanity check -- I copy/paste the sequences and BLAST them at NCBI and check if they primarily hit viruses in the Taxonomy tab.
 
 ### SRA dataset classification and virus detection
 In addition to proving a compact summary of the alignments, the summarizer is designed to automate detection of viruses in the SRA. It includes a binary classifier which gives a high score to a dataset if it contains virus family F and a low score if it does not. Setting a threshold on the score divides datasets into predicted positive and negative detections of family F. Sorting by decreasing score ranks datasets in decreasing order of confidence that the family is present in the data.
