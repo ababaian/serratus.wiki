@@ -3,6 +3,8 @@ See [https://github.com/ababaian/serratus/issues/130](https://github.com/ababaia
 
 Viral contigs are available in `s3://serratus-public/notebook/200526_assembly/RC/contigs`.
 
+A collection of scripts that were used to produce this benchmark is in `s3://serratus-public/notebook/200526_assembly/RC/scripts/`.
+
 Benchmark setup
 ----
 
