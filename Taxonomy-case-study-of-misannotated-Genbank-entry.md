@@ -6,7 +6,7 @@ Minunacovirus is highlighted in green. Reference sequences are labeled GgSsss.do
 
 This is a good illustration of the approach I'm trying to implement. The alignments and trees are generated automatically, this procedure will work for any full-length genome, fragment or contig. The final step is to automate classification from the trees, working on that now.
 
-It very difficult to align proteins across all of Cov, even pol. To mitigate this problem, the method selects a subset with the goal of including the closest sequences plus some outgroup, going no further than necessary to capture good outgroup.
+It difficult to align proteins across all of Cov, even pol. To mitigate this problem, the method selects a subset with the goal of including the closest sequences plus some outgroup, going no further than necessary to capture good outgroup.
 
 In this case Minu fell out of the pol selection because Minu pols are not particularly closer than the other subgenera to EU420137. They would not fall out if EU420137 really was a Minu.
 
