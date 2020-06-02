@@ -21,8 +21,8 @@ Results
 |------------------|-------------------|---------------|--------------|---------------------|
 | **Megahit**         | GCA_900205315.1  |  28530  |  101.4  |  97.55  |
 | Megahit         | GCA_000913415.1  |  583    |  2.0  |  62.7   |
-| **Minia-pipeline**  | GCA_900205315.1  |  21295  |  75.7   |  97.88  |
-| Minia-pipeline  | GCA_900205315.1  |  2553   |  9.1   |  98.2   |
+| **Minia-pipeline**  |  GCA_900205315.1  |  24266  |  86.3   |  97.72  |
+| Minia-pipeline  |  GCA_900205315.1  |  2650   |  9.5    |  96.26  |
 | **Minia k71**  | GCA_900205315.1  |  21295  |  75.7   |  97.88  |
 | Minia k71  |  GCA_900205315.1  |  2553   |  9.1    |  98.2   |
 | **Minia k31**  |  GCA_900205315.1  |  24280  |  86.4   |  97.72  |
@@ -54,6 +54,10 @@ Results
 | **Megahit**         |  GCA_000880055.1  |  460    |  1.7    |  93.8   |
 | Megahit          |  GCA_000880055.1  |  569    |  2.1    |  95.2   |
 | Megahit          |  GCA_000880055.1  |  790    |  2.9    |  87.4   |
+| **Minia-pipeline**   |  GCA_000880055.1  |  206    |  0.7    |  84.4   |
+| **Minia k31**    |  GCA_000880055.1  |  203    |  0.7    |  92.2   |
+| Minia k31     |  GCA_000862965.1  |  343    |  1.2    |  96.5   |
+| Minia k31  |  GCA_000880055.1  |  255    |  0.9    |  85.0   |
 
 `SRR10951660` : ~1x coverage to MH878976.1
 
@@ -67,7 +71,7 @@ Results
 | Method          | Detected virus | Contig length | CheckV estim. completeness | CheckV AA avg ID% |
 |------------------|-------------------|---------------|--------------|---------------------|
 | **Megahit**         |  GCA_000901155.1  |  7601   |  25.2   |  99.18  |
-| **Minia-pipeline**  |  GCA_000901155.1  |  6973   |  23.2   |  99.1   |
+| **Minia-pipeline**   |  GCA_000901155.1  |  6973   |  23.2   |  99.1   |
 | **Minia k71**        |  GCA_000901155.1  |  2502   |  8.3    |  100.0  |
 | Minia k71         |  GCA_000901155.1  |  760    |  2.5    |  100.0  |
 | Minia k71         |  GCA_000901155.1  |  285    |  1.0    |  100.0  |
@@ -100,10 +104,11 @@ Results
 | Megahit           |  GCA_000856025.1  |  1995   |  6.9    |  90.89  |
 | Megahit           |  GCA_000856025.1  |  2598   |  9.0    |  91.14  |
 | Megahit           |  GCA_000870985.1  |  3972   |  14.4   |  37.0   |
-| **Minia-pipeline**  |  GCA_000856025.1  |  13447  |  47.1   |  79.61  |
+| **Minia-pipeline**  |  GCA_000856025.1  |  11269  |  39.5   |  79.61  |
 | Minia-pipeline  |  GCA_000856025.1  |  6024   |  20.9   |  91.23  |
 | Minia-pipeline |  GCA_000856025.1  |  1058   |  3.7    |  68.1   |
-| Minia-pipeline   |  GCA_000856025.1  |  7500   |  26.1   |  91.3   |
+| Minia-pipeline     |  GCA_000856025.1  |  2288   |  7.9    |  90.61  |
+| Minia-pipeline     |  GCA_000856025.1  |  2291   |  7.9    |  91.14  |
 | **Minia k71**       |  GCA_000856025.1  |  10075  |  35.0   |  78.89  |
 | Minia k71  |  GCA_000856025.1  |  1000   |  3.4    |  89.4   |
 | Minia k71  |  GCA_000856025.1  |  843    |  3.0    |  90.8   |
@@ -140,10 +145,9 @@ On 4 threads, dataset `SRR10829957` (4 GB compressed)
 |**Minia-pipeline**    |  ~5h       | 
 |**Minia k61**         |  49m       | 1.8 |
 |**Minia k31**         |  42m       | 1.5 |
-|**MetaviralSpades**   |            |
+|**MetaviralSpades**   |  18h21m    | 21  |
 
 
-I will add the few remaining running times when they're done. Minia-pipeline/MetaviralSpades are slower than Megahit (but not by much). 
 
 Some thoughts
 ----------------
