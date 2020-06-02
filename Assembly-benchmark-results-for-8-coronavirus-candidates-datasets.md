@@ -142,7 +142,7 @@ On 4 threads, dataset `SRR10829957` (4 GB compressed)
 | Method           | Time  | Memory (GB) |
 |------------------|------------|--------------|
 |**Megahit**           |  2h59m     | 6.8 |
-|**Minia-pipeline**    |  ~5h       | 
+|**Minia-pipeline**    |  2h        | 3.8 | 
 |**Minia k61**         |  49m       | 1.8 |
 |**Minia k31**         |  42m       | 1.5 |
 |**MetaviralSpades**   |  18h21m    | 21  |
