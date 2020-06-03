@@ -28,3 +28,4 @@
 - [[PRICE de novo assembly]]
 - [[Summarizer usage]]
 - [[Constructing Covref mapping reference]]
+- [[Taxonomy case study of misannotated Genbank entry]]
