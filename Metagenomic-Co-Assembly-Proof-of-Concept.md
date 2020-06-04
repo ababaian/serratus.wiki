@@ -16,7 +16,7 @@ The entire workflow except for the Blast annotation was performed at a UBC compu
 
 ## Pipeline Performance
 
-Read filtering and trimming took approximately 45 minutes and <16 GB RAM. The combined QC'ed read pairs numbered 30,152,318, and took up 15.3 GB on disk. It took 127 minutes to run the co-assembly, with an approximate RAM utilization of 53 GB. The binning took 20 minutes. Running CheckV on all of the bins took <1 minute and <1 GB RAM per bin.
+Read filtering and trimming took approximately 45 minutes and <16 GB RAM. The combined QC'ed read pairs numbered 30,152,318, and took up 15.3 GB on disk. It took 127 minutes to run the co-assembly, with an approximate RAM utilization of 53 GB and resulted in XXXX contigs of length greater than XXXX. The binning took 20 minutes and generated XXXX bins. Running CheckV on all of the bins took <1 minute and <1 GB RAM per bin.
 
 ## Viral Findings
 
