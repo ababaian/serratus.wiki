@@ -24,6 +24,17 @@ Quality metric output from MegaHIT for the co-assembly:
 Time elapsed: 2346.165702 seconds
 ```
 
+Quality metric output from MegaHIT for run `SRR10951656`:
+```
+2020-06-04 06:37:36 - 62 contigs, total 48807 bp, min 501 bp, max 2010 bp, avg 787 bp, N50 760 bp
+2020-06-04 06:37:36 - ALL DONE. Time elapsed: 25.971600 seconds
+```
+
+Quality metric output from MegaHIT for run `SRR10951660`:
+```
+2020-06-04 06:39:34 - 49 contigs, total 38468 bp, min 502 bp, max 3121 bp, avg 785 bp, N50 783 bp
+2020-06-04 06:39:34 - ALL DONE. Time elapsed: 28.095327 seconds 
+```
 ## Viral Findings
 
 The following table lists the name of the organism, and the cumulative length of contigs with annotations to that organism, for organisms with a cumulative length greater than 1,000:
