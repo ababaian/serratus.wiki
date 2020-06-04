@@ -18,6 +18,12 @@ The entire workflow except for the Blast annotation was performed at a UBC compu
 
 Read filtering and trimming took approximately 45 minutes and <16 GB RAM. The combined QC'ed read pairs numbered 30,152,318, and took up 15.3 GB on disk. It took 127 minutes to run the co-assembly, with an approximate RAM utilization of 53 GB and resulted in XXXX contigs of length greater than XXXX. The binning took 20 minutes and generated XXXX bins. Running CheckV on all of the bins took <1 minute and <1 GB RAM per bin.
 
+Quality metric output from MegaHIT for the co-assembly:
+```
+2395 contigs, total 1818119 bp, min 500 bp, max 15999 bp, avg 759 bp, N50 702 bp
+Time elapsed: 2346.165702 seconds
+```
+
 ## Viral Findings
 
 The following table lists the name of the organism, and the cumulative length of contigs with annotations to that organism, for organisms with a cumulative length greater than 1,000:
