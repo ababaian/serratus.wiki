@@ -84,9 +84,15 @@ k119_5360       MK613068.1      1105379 Porcine astrovirus 4    6670    6733    
 
 So we recovered two high-quality genomes, one for Avian avulavirus 1 and one for Mamastrovirus 3, which have high identity to the reference database. And we recovered a third high-quality genome, Porcine astrovirus 4, which has 77.95 % identity to the closest reference sequence in the database.
 
-# Data Files
+# Code & Data Files
 
-The two individual assemblies and the co-assemblies, along with the binning & CheckV output for the co-assembly, and the Blast results for the co-assembly, can be found here:
+The following data files are available at the S3 URI below:
+* Two individual assemblies 
+* The co-assembly
+* Binning & CheckV output for the co-assembly
+* Blast results for the co-assembly
+* Rough shell script documenting all of the processing steps taken
+
 ```
 s3://serratus-public/notebook/200526_assembly/ta_cml_rm/
 ```
