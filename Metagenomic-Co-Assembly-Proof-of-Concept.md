@@ -12,7 +12,17 @@ The entire workflow except for the Blast annotation was performed at a UBC compu
 
 # Results
 
+## Pipeline Performance
+
 The combined read pairs numbered XXXX, and took up XXXX GB on disk. It took XXXX minutes to run the co-assembly, with an approximate RAM utilization of XXXX. The binning took XXXX minutes. Running CheckV on all of the bins took XXXX minutes.
+
+## Viral Findings
+
+### Infectious Bronchitis Virus
+
+We recovered a bin of IBV with 27,753 bp across three contigs of length 15,999, 8,971, 2,783, respectively. While the right target size for a coronavirus, CheckV declared the largest contig of medium-quality, and the other contigs of low quality.
+
+### 
 
 
 
