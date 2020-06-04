@@ -1,4 +1,6 @@
-By Tomer Altman, Connor Morgan-Lang, and Ryan McLaughlin
+By Tomer Altman, Connor Morgan-Lang, and Ryan McLaughlin**
+
+(** Big thanks to Ryan for doing a ton of work to put all the data together!)
 
 # Abstract
 
