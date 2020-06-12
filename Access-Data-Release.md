@@ -1,4 +1,6 @@
 # lovelywater: Serratus data-lake
+readme: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
+
 readme mirror: `s3://lovelywater/README.md`
 
 Serratus data releases or snapshots are hosted on AWS S3 in our data-lake, "lovelywater".
