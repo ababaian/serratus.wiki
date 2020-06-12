@@ -29,6 +29,7 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├ vert                # Mammalian RNAseq and metagenomics (excl. mamm/mouse/human)
 └ viro                # "Virome" data
 ```
+See also: [SRA Query Sets](https://github.com/ababaian/serratus/wiki/SRA-queries)
 
 ## Naming Convention
 All folders are flat, with files named `{sra_accession}.{ext}`
