@@ -1,12 +1,9 @@
 # Serratus SRA Seach Queries
-readme: `https://github.com/ababaian/serratus/wiki/SRA-queries`
-
-readme mirror: `s3://lovelywater/sra/README.md`
 
 These are the SRA search queries used to generate the `sraRunInfo.csv` files which have been completed. This is a de-facto manifest of the search space. 
 
 ```
-./sra
+s3://lovelywater/sra/
 ├ hu_SraRunInfo.csv.gz      # human (pulic)
 ├ hu_meta_SraRunInfo.csv.gz # human meta-genomic (public)
 ├ mu_SraRunInfo.csv.gz      # mouse
@@ -91,3 +88,7 @@ Search Term:
 SRA Accessed: `2020/05/28`
 
 Results: `8467`
+
+### README Mirrors
+- readme: `https://github.com/ababaian/serratus/wiki/SRA-queries`
+- readme mirror: `s3://lovelywater/sra/README.md`
