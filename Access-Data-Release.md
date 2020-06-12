@@ -28,7 +28,7 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 └ viro                # "Virome" data
 ```
 
-/## Naming Convention
+## Naming Convention
 All folders are flat, with files named `{sra_accession}.{ext}`
 
 For example, the SRA library `SRA123456` processed in the 'viro' query will have the files:
