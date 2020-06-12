@@ -1,9 +1,8 @@
-# lovelywater: Serratus data-lake
-readme: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
+# s3://lovelywater: Serratus data-lake
 
-readme mirror: `s3://lovelywater/README.md`
+Versioned data releases are freely hosted on AWS S3 in our data-lake: "lovelywater".
 
-Serratus data releases or snapshots are hosted on AWS S3 in our data-lake, "lovelywater".
+**Current Version**: v20200612
 
 ## Folder organization
 
@@ -57,4 +56,8 @@ To find or access a sub-set of data use the index file:
     `grep "SRR1234" INDEX.tsv > matches`
 
     `aws s3 cp --recursive -exclude "*" -include "SRR1234*" s3://lovelywater/summary/ ./SRR1234/`
+
+### README Mirror
+- Primary README: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
+- S3 mirror: `s3://lovelywater/README.md`
     
