@@ -5,6 +5,7 @@
 ### Data
 
 - **[[Access Data Release]]**
+   - [[SRA queries]]
 - **[[Working Data Dir]]**
 - **[[.summary Reports]]**
 - **[[Reference Genomes]]**
