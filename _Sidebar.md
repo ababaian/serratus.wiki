@@ -5,7 +5,7 @@
 ### Data
 
 - **[[Data Hosted on AWS S3]]**
-- **[[Summarizer reports]]**
+- **[[Summary Report File-Format]]**
 - **[[Containers]]**
 - **[[Reference Genomes]]**
 
