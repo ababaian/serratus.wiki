@@ -5,6 +5,7 @@
 ### Data
 
 - **[[Data Hosted on AWS S3]]**
+- **[[Summarizer reports]]**
 - **[[Containers]]**
 - **[[Reference Genomes]]**
 
@@ -21,7 +22,7 @@
 
 - [[Serratus Annotation]]
 - [[Serratus Assembly]]
-- [[Summarizer reports]]
+
 - [[Summary of Experiment Notebooks]]
 - [[FLOM reference]]
 - [[Proteome guided assembly for high divergence   low coverage genomes]]
