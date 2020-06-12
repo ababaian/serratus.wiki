@@ -1,5 +1,5 @@
 # lovelywater: Serratus data-lake
-mirror: `s3://lovelywater/README.md`
+readme mirror: `s3://lovelywater/README.md`
 
 Serratus data releases or snapshots are hosted on AWS S3 in our data-lake, "lovelywater".
 
