@@ -6,11 +6,11 @@
 
 - **[[Accessing Data]]**
 - **[[.summary Reports]]**
-- **[[Containers]]**
 - **[[Reference Genomes]]**
 
 ### Usage
 - **[[Running Serratus on AWS]]**
+- **[[Containers]]**
 - **[[Summarizer usage]]**
 
 ### Contributing
