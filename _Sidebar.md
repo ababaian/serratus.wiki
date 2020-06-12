@@ -9,10 +9,13 @@
 - **[[Containers]]**
 - **[[Reference Genomes]]**
 
+### Usage
+- **[[Running Serratus on AWS]]**
+- **[[Summarizer usage]]**
+
 ### Contributing
 
 - **[CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)**
-- **[[Running Serratus on AWS]]**
 - **[[Running an Experiment]]**
 - **[[Using the Repository]]**
 - **[[Serratus Website]]**
@@ -22,12 +25,10 @@
 
 - [[Serratus Annotation]]
 - [[Serratus Assembly]]
-
 - [[Summary of Experiment Notebooks]]
 - [[FLOM reference]]
 - [[Proteome guided assembly for high divergence   low coverage genomes]]
 - [[PRICE de novo assembly]]
-- [[Summarizer usage]]
 - [[Constructing Covref mapping reference]]
 - [[Taxonomy case study of misannotated Genbank entry]]
 - [[Taxonomy prediction]]
