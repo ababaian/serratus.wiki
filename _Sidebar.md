@@ -27,7 +27,7 @@
 
 - [[Serratus Annotation]]
 - [[Serratus Assembly]]
-- [[Summary of Experiment Notebooks]]
+- [[Index Table for Experiments]]
 - [[FLOM reference]]
 - [[Proteome guided assembly for high divergence   low coverage genomes]]
 - [[PRICE de novo assembly]]
