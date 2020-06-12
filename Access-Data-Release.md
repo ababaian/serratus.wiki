@@ -17,9 +17,9 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 │   └─── cov3ma/
 │   └─── ... 
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
-├── summary/          # .summary: Alignment summaries
-│   └─── README.md    # Search queries used to generate sra lists     
-├ INDEX.tsv           # Index file of completed SRA accesions
+│   └─── README.md    # Search queries used to generate sra lists
+├── summary/          # .summary: Alignment summaries  
+├ index.tsv           # Index file of completed SRA accessions
 └ README.md           # This README.md
 
 *Query Sets*
