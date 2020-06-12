@@ -1,12 +1,6 @@
-**Serratus Bucket(`~`)**: `s3://serratus-public/`
+**Serratus Working Bucket(`~`)**: `s3://serratus-public/`
 
-All data files are stored on our AWS S3 bucket. To access:
-
-1) Using `aws-cli` : `aws s3 cp s3://serratus-public/<file_path> ./`
-
-2) Using `wget` : `https://serratus-public.s3-us-east-1.amazonaws.com/<file_path> ./`
-
-To browse directory: `aws s3 ls s3://serratus-public/`
+All data files are stored on our AWS S3 bucket. This is the working directory for the project and contains raw/less organized data.
 
 ### `~/notebook` : Experiment associated data
 For each electronic lab notebook entry, data associated with that run can be stored in this directory. Each folder is a date (`YYMMDD`) corresponding to the date of the notebook file. For example
@@ -15,33 +9,17 @@ The data for the experiment [`serratus/notebook/200411_CoV_Divergence_Simulation
 
 
 ### `~/out` : Serratus alignment output
-Currently output from ~50 librarires using standard alignment
-- `~/out/bam` : Aligned output file + index, SRA accession named
-- `~/out/flagstat` : Flagstat files for bam files
+- `~/out/200525_viro/bam` : Aligned output file, SRA accession named
+- `~/out/200525_viro/summary` : .summary files for this experiment
 
-### `~/seq` : Coronavirus pan-genomes
-Reference genome sets and their associated index files.
+### `~/seq` : 
+Reference sequence sets and their associated index files. Includes pan-genomes, mega-genomes, nucleotide and protein.
 
+Examples:
 - `~/seq/cov0`  : All CoV sequences from NCBI
 	- NCBI search: `"(Coronaviridae) AND "viruses"[porgn:txid10239]"`
 	- Date Accessed: 2020/03/30
 	- Results: 33296
-
-- `~/seq/cov1r`  : Initial pan-coronavirus genome
-	- Based off of `cov0` with non-CoV accessions removed and polyA[10+] masked
-	- See: `~/serratus/notebook/200408_cov1_pangenome.ipynb` for make commands
-	- Date: 2020/04/08
-	- `cov01r` contains reverse non-compliment control sequences
-
-- `~/seq/cov2r`  : Refined pan-coronavirus genome
-	- Based off of `cov0`
-	- Removed poly-nt tracts of 10+
-	- Blacklisted 6 non-CoV accessions
-	- Pruned 
-	- See: `~/serratus/notebook/200420_cov2_pangenome.ipynb` notebook for commands
-	- Date: 2020/04/20
-	- `cov2.fa`  : Masked pan-genome 
-	- `cov2r.fa` : Masked pan-genome with reverse non-compliment controls
 
 - `~/seq/hgr1`  : Human rDNA testing sequence
 	- From [this publication](https://www.biorxiv.org/content/10.1101/118760v2)
