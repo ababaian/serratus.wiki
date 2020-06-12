@@ -4,7 +4,8 @@
 
 ### Data
 
-- **[[Accessing Data]]**
+- **[[Access Data Release]]**
+- **[[Working Data Dir]]**
 - **[[.summary Reports]]**
 - **[[Reference Genomes]]**
 
