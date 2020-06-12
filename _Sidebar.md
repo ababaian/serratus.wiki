@@ -4,7 +4,7 @@
 
 ### Data
 
-- **[[Data Hosted on AWS S3]]**
+- **[[Accessing Data]]**
 - **[[.summary Reports]]**
 - **[[Containers]]**
 - **[[Reference Genomes]]**
