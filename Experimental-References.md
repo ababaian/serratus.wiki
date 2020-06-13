@@ -31,12 +31,21 @@ Reference sequences used in experiments and their associated files are stored in
 	- See: [`~/serratus/notebook/200509_cov2m_CoVpan_and_mega_genome.ipynb`](https://github.com/ababaian/serratus/blob/master/notebook/200509_cov2m_CoVpan_and_mega_genome.ipynb) notebook for generation script
 	- Date: 2020/05/09
 	- `cov2m.fa`  : Hard masked pan-genome 
-	- `cov2m.unmasked.fa`  : Unmasked pan-genome 
+	- `cov2m.unmasked.fa`  : Unmasked pan-genome
+
+- `~/seq/cov3`  : Pan-Coronavirus genome
+	- Major revision from `cov2`
+       - `CovRef2` : RefSeq representative genomes for CoV
+       - `cov0` : 
+       - Removed poly-nt tracts of 10+
+	- Blacklisted 6 non-CoV accessions + additional false-positive regions
+	- See: [``](https://github.com/ababaian/serratus/blob/master/notebook/200509_cov2m_CoVpan_and_mega_genome.ipynb) notebook for generation script
+	- Date: 2020/05/09
 
 
-# FLOM Series
+## FLOM Series
 See: (Full Length Only Mega-Reference](https://github.com/ababaian/serratus/wiki/FLOM-reference)
 
-# Other
+## Other
 - `~/seq/hgr1`  : Human rDNA testing sequence
 - From [this publication](https://www.biorxiv.org/content/10.1101/118760v2)
