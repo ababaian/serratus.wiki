@@ -89,12 +89,12 @@ Open a web browser for UI: [Status Page: http://localhost:8000/jobs/](http://loc
 
 May take a few minutes to boot. Make tea.
 
-### 5) Loading SRA Accesions into Serratus
+### 5) Loading SRA Accessions into Serratus
 
-Once the scheduler is online, you can curl SRA accession data in the form of a `SraRunInfo.csv` file (NCBI SRA > `Send to: File`).
+Once the scheduler is online, you can load SRA accession data in the form of a `SraRunInfo.csv` file (NCBI SRA > `Send to: File`) with the upload script
 
 ```
-curl -s -X POST -T /path/to/SraRunInfo.csv localhost:8000/jobs/add_sra_run_info/
+./uploadSRA.sh my_SraRunInfo.csv
 ```
 
 This should respond with a short JSON indicating the number of rows inserted, and the total number in the scheduler.
@@ -103,14 +103,20 @@ In your web browser, refresh the status page.  You should now see a list of acce
 
 ### 6) Launch cluster nodes
 
-With data loaded into the scheduler, manually set the number of `serratus-dl`, `serratus-align` and `serratus-merge`nodes to process the data. You can adjust the number of each node with these scripts.
+With data loaded into the scheduler, get the `config.json` which controls cluster size via the scheduler.
 
 ```
-terraform/main/dl_set_capacity.sh 10
-terraform/main/align_set_capacity.sh 10
-terraform/main/merge_set_capacity.sh 1
+curl localhost:8000/config | jq > serratus-config.json
 ```
+
+You can control the number of `serratus-dl`, `serratus-align` and `serratus-merge` instances and the rate at which they are created with this file. Once updated with the parameters you would like to run upload it back into the scheduler 
+
+```
+# Re-upload config file
+curl -T serratus-config.json localhost:8000/config
+```
+Monitor the performance and throughput of the cluster with the Grafana interface (localhost:3000). You can adjust cluster metrics with the config file and re-upload it to update the cluster.
 
 ### Example
 - Example run template is here: [Run template](../blob/master/notebook/200401_Run_template.ipynb)
-- Example run with data is here: [cov2r test run](../blob/master/notebook/200423_Run_cov2r_pilot_test_data.ipynb)
+- Example run with data is here: [cov2r test run](../blob/master/notebook/https://github.com/ababaian/serratus/blob/master/notebook/200612_Run_Phase1_Cleanup.ipynb)
