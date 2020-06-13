@@ -1,6 +1,8 @@
-Reference genomes and their associated files are stored in `s3://serratus-public/seq/`
+# Experimental and in-development sequence references
 
-# CoV Pan-Genome Series
+Reference sequences used in experiments and their associated files are stored in the working directory: `s3://serratus-public/seq/`
+
+## CoV Pan-Genome Series
 - `~/seq/cov0`  : All CoV sequences from NCBI
 	- NCBI search: `"(Coronaviridae) AND "viruses"[porgn:txid10239]"`
 	- Date Accessed: 2020/03/30
