@@ -12,7 +12,7 @@
    - [[Experimental References]]
 
 ### Usage
-- **[[Running Serratus on AWS]]**
+- **[[Running Serratus]]**
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 
