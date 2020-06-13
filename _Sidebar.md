@@ -8,7 +8,8 @@
    - [[SRA queries]]
 - **[[Working Data Dir]]**
 - **[[.summary Reports]]**
-- **[[Reference Genomes]]**
+- **[[Sequence References]]**
+   - [[Experimental References]]
 
 ### Usage
 - **[[Running Serratus on AWS]]**
