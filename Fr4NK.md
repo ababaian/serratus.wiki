@@ -4,6 +4,8 @@ In a metagenomic sequencing library from a Peruvian vampire bat (_Desmodus rotun
 
 Assembly of this sequencing library with _coronaSPAdes_ yielded a [29264 nt viral genome](assets/Fr4NK.fa). This is a new species of coronavirus based on RdRP, Nucleprotein, Membrane protein and Replicase 1a, which all classify this virus an Alphacoronavirus most similar to a Pedacovirus.
 
+This is a clear example of a novel CoV within the _Serratus_ data, there are likely scores more of these cases which we are actively working to uncover. It follows that other (non-CoV) can be identified with this workflow as well.
+
 #### Summary Report (partial)
 ```
 SUMZER_COMMENT=sra=ERR2756788,genome=cov3ma,date=200607-01:47;
@@ -31,6 +33,7 @@ Generated with _Serratax_, the green arrow indicates the 'query' sequence, which
 - [Fr4NK sequence assembly](assets/Fr4NK.fa)
 - [ERR2756788.summary](https://lovelywater.s3.amazonaws.com/summary/ERR2756788.summary) 
 - [ERR2756788.bam alignment](https://lovelywater.s3.amazonaws.com/summary/ERR2756788.bam)
+- [BLAST of Fr4NK (may expire)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&RID=EFN2SDJS014)
 
 --- 
 
