@@ -25,5 +25,6 @@ acc=MG923571.2;pctid=81.7;aln=170;glb=5;len=14035;cvgpct=16;len=14035;depth=1.52
 #### Fr4NK classification (RdRP)
 
 ![RdRP classification for Fr4NK](img/Fr4NK_RdRP.png)
+
 Generated with _Serratax_, the green arrow indicates the 'query' sequence, which in this case is Fr4NK.
 
