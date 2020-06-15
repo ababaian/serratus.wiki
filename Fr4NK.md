@@ -2,7 +2,7 @@
 
 In a metagenomic sequencing library from a Peruvian vampire bat (_Desmodus rotundus_., SRA:[ERR2756788](https://www.ncbi.nlm.nih.gov/sra/?term=ERR2756788)), we identified an alphoacoronavirus, designated "Fr4NK", via a partial sequence match at 93.4% identity to the RdRP of Bat coronavirus Trinidad/1CO7BA/2007 ([EU769558](https://www.ncbi.nlm.nih.gov/nucleotide/EU769558.1?report=genbank)).
 
-Assembly of this sequencing library with _coronaSPAdes_ yielded a [29264 nt viral genome](assets/Fr4NK.fa). This is a new species of coronavirus based on RdRP, Nucleprotein, Membrane protein and Replicase 1a all classify this virus an Alphacoronavirus, most similar to a Pedacovirus.
+Assembly of this sequencing library with _coronaSPAdes_ yielded a [29264 nt viral genome](assets/Fr4NK.fa). This is a new species of coronavirus based on RdRP, Nucleprotein, Membrane protein and Replicase 1a, which all classify this virus an Alphacoronavirus most similar to a Pedacovirus.
 
 #### Summary Report (partial)
 ```
