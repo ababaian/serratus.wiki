@@ -6,6 +6,7 @@
 
 - **[[Access Data Release]]**
    - [[SRA queries]]
+   - [Case study: Fr4NK](Fr4NK)
 - **[[Working Data Dir]]**
 - **[[.summary Reports]]**
 - **[[Sequence References]]**
