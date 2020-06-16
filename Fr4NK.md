@@ -14,7 +14,7 @@ This is a clear example of a novel CoV within the `Serratus` data, there are lik
 
 ![RdRP classification for Fr4NK](img/Fr4NK_RdRP.png)
 
-Generated with `Serratax`, the Serratus taxonomy prediction module[Serratus taxonomy prediction module](https://github.com/ababaian/serratus/wiki/Taxonomy-prediction), the green arrow indicates the 'query' sequence, which in this case is Fr4NK.
+Generated with `Serratax`, the [Serratus taxonomy prediction module](https://github.com/ababaian/serratus/wiki/Taxonomy-prediction), the green arrow indicates the 'query' sequence, which in this case is Fr4NK.
 
 ### See also:
 
