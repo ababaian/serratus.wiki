@@ -12,6 +12,8 @@ Reads were given as-is to each assembler (no quality/adapter trim). I ran the as
 
 MetaviralSpades did not detect anything in its regular output so I used `K*/before_chromosome_removal.fasta` (the unfiltered final assembly), and I couldn't run it on single-end reads (`SRR1168901.fastq.gz, SRR10951660.fastq.gz, SRR10951656.fastq.gz`).
 
+For coronaSPAdes, I ran CheckV on the `gene_clusters.fasta` file.
+
 Results
 -----
 
@@ -30,6 +32,8 @@ Results
 | Minia k31  |  GCA_900205315.1  |  1003   |  3.6    |  93.0   |
 | **MetaViralSPAdes** | GCA_900205315.1  |  18984  |  67.5   |  97.51  |
 | MetaViralSPAdes | GCA_900205315.1  |  8808   |  31.4   |  96.9   |
+| **coronaSPAdes** |  GCA_900205315.1  |  27973  |  99.5   |  97.5   |
+
 
 `SRR10829957` : ~195K reads to KP728470.1
 
@@ -46,6 +50,8 @@ Results
 | Minia k31   |  GCA_900205315.1  |  5041   |  17.9   |  95.0   |
 | Minia k31   |  GCA_900205315.1  |  1451   |  5.2    |  98.1   |
 | **MetaViralSPades** | GCA_900205315.1  |  28060  |  99.8   |  97.55  |
+| **coronaSPAdes** | GCA_900205315.1  |  27994  |  99.6   |  97.55  |
+
 
 `SRR10951656` : ~4x coverage to MH878976.1
 
@@ -78,6 +84,8 @@ Results
 | **Minia k31**        |  GCA_000901155.1  |  5691   |  19.0   |  100.0  |
 | **MetaViralSPAdes** | GCA_000901155.1  |  3180   |  10.6   |  100.0  |
 | MetaViralSPAdes |  GCA_000901155.1  |  2952   |  9.8    |  100.0  |
+| **coronaSPAdes** | GCA_000901155.1  |  7601   |  25.3   |  99.18  |
+
 
 `ERR2756788` : Frank, ~8K mapped coverage, closest hit is fragment EU769558.1
  
@@ -95,6 +103,8 @@ Results
 | **MetaViralSPAdes** |   GCA_000899495.1  |  26406  |  95.1   |  55.75  |
 | MetaViralSPAdes |  GCA_003972065.1  |  1337   |  4.7    |  46.9   |
 | MetaViralSPAdes  |  GCA_000872845.1  |  1185   |  3.7    |  32.2   |
+| **coronaSPAdes** |  GCA_003972065.1  |  29264  |  102.1  |  54.84  |
+
 
 `SRR7287110` : Ginger, ~46k mapped coverage to various Feline Cov, cloest hit is MN165107.1
 
@@ -129,6 +139,8 @@ Results
 | MetaViralSPAdes| GCA_000856025.1  |  8785   |  30.5   |  95.9   |
 | MetaViralSPAdes| GCA_000856025.1  |  858    |  3.0    |  95.5   |
 | MetaViralSPAdes| GCA_000856025.1  |  9000   |  31.4   |  91.3   |
+| **coronaSPAdes** | GCA_000856025.1  |  29277  |  103.6  |  85.58  |
+| coronaSPAdes | GCA_000870985.1  |  3523   |  12.5   |  35.2   |
 
 `SRR1168901`
 
