@@ -158,6 +158,7 @@ On 4 threads, dataset `SRR10829957` (4 GB compressed)
 |**Minia k61**         |  24m       | 1.7 |
 |**Minia k31**         |  34m       | 1.7 |
 |**MetaviralSpades**   |  18h21m    | 21  |
+|**coronaSPAdes**      |  6h03m     | 23  |
 
 
 
