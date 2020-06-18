@@ -1,4 +1,4 @@
-I dumped some data from my Linux server at home to S3. This a snapshot of work in progress, it is not well organized or documented. You can access s3:// URLs using the aws cli, or with wget/curl by replacing s3:// by https://.
+I dumped some data from my Linux server at home to S3. This a snapshot of work in progress, it is not well organized or documented. You can access s3:// URLs using the aws cli, or with wget/curl by replacing `s3://` by `https://serratus-public.s3.amazonaws.com/`.
 
 There are two top-level directories:
 
