@@ -6,6 +6,9 @@
 * FragGeneScan:
 https://academic.oup.com/nar/article/38/20/e191/1317565
 
+* VIGOR
+https://www.jcvi.org/research/vigor
+
 ## Genome submission requirements & documentation
 
 NCBI Submission instructions for viruses:
