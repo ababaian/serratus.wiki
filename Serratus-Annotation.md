@@ -1,5 +1,11 @@
 # Resources to Evaluate
 
+## Gene-Calling 
+(with emphasis on methods able to handle frameshifts/indels/ribosome slippage)
+
+* FragGeneScan:
+https://academic.oup.com/nar/article/38/20/e191/1317565
+
 ## Genome submission requirements & documentation
 
 NCBI Submission instructions for viruses:
