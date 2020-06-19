@@ -6,8 +6,13 @@
 * FragGeneScan:
 https://academic.oup.com/nar/article/38/20/e191/1317565
 
+## Lightweight Annotation Pipelines
+
 * VIGOR
 https://www.jcvi.org/research/vigor
+
+* GATU (U of Victoria!)
+https://4virology.net/virology-ca-tools/gatu/
 
 ## Genome submission requirements & documentation
 
