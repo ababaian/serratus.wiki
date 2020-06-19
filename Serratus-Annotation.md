@@ -1,6 +1,11 @@
 # Resources to Evaluate
 
-From Steven Hallam:
+## Genome submission requirements & documentation
+
+NCBI Submission instructions for viruses:
+https://www.ncbi.nlm.nih.gov/labs/virus/vssi/docs/submit/#submit_other_viruses
+
+## From Steven Hallam:
 > Here are some specific viral annotation resources to consider:
 
 > https://www.viprbrc.org/brc/home.spg?decorator=vipr [a nexus for virus pathogen resources]
