@@ -85,3 +85,20 @@ SRA Accession and Run Information master tables. Accessed via SRA website and th
 - `../out` : Example output data of re-aligned reads
 
 ### `~/var/` : Assorted nuts and bolts
+
+### `~/assemblies/` : Assemblies of the CoV+ identified datasets
+
+in `assemblies/contigs/`:
+- `SRRxxx.minia.checkv_filtered.fa` Minia k31 contigs filtered by CheckV, keeping only coronavirus hits
+- `SRRxxx.coronaspades.checkv_filtered.fa` coronaSPAdes scaffolds filtered by CheckV, keeping only coronavirus hits
+- `SRRxxx.coronaspades.gene_clusters.fa` coronaSPAdes' `gene_clusters.fasta` (you can think of them as contigs obtained by matching to a coronavirus HMM but the construction process is more complex than that!)
+- `SRRxxx.coronaspades.gene_clusters.checkv_filtered.fa` coronaSPAdes `gene_clusters.fasta` further filtered by CheckV
+
+in `assemblies/other/SRRxxx.[assembler]/`:
+- `SRRxxx.[assembler].contigs.fa.mfc` unfiltered, straight out-of-the-assembler, [MFCompress](http://bioinformatics.ua.pt/software/mfcompress/)'d contigs (Minia) or scaffolds (coronaSPAdes) file. This file contains the whole assembly of the dataset, hence host contigs too, and also other viruses.
+- `SRRxxx.inputdata.txt` some statistics about the reads (number of reads, FASTQ file size)
+- `SRRxxx.[assembler].checkv.[completeness|contamination|quality_summary].tsv.gz` output of CheckV on the whole assembly file (i.e. `contigs.fa.mfc`)
+- `SRRxxx.coronaspades.gene_clusters.checkv.[completeness|contamination|quality_summary].tsv.gz` output of CheckV on the `gene_clusters.fasta` file  (for coronaSPAdes)
+- `SRRxxx.[assembler].txt` output log of the assembler
+
+the magic that performed this is https://gitlab.pasteur.fr/rchikhi_pasteur/serratus-batch-assembly
