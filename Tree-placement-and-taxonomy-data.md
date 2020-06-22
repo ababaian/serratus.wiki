@@ -1,3 +1,15 @@
+Current best pol alignment:  
+
+[pol.muscle.afa](https://serratus-public.s3.amazonaws.com/rce/uniprot_genes/pol_msas/pol.muscle.afa)
+
+Raxml pol tree from this alignment:  
+
+[RAxML_bestTree.pol.muscle.raxml](https://serratus-public.s3.amazonaws.com/rce/uniprot_genes/raxml/pol.muscle/RAxML_bestTree.pol.muscle.raxml)  
+
+Radial visualization of pol tree colored by genus:
+
+[pol.svg](https://drive5.com/tmp/pol.svg)
+
 I dumped some data from my Linux server at home to S3. This a snapshot of work in progress, it is not well organized or documented. You can access s3:// URLs using the aws cli, or with wget/curl by replacing `s3://serratus-public/` by `https://serratus-public.s3.amazonaws.com/`.
 
 There are two top-level directories:
