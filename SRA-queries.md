@@ -90,6 +90,7 @@ SRA Accessed: `2020/05/28`
 Results: `8467`
 
 ### Single-Cell RNA-seq
+Note: This is a 'negative' filter, this data-set was not analyzed it is used to separate single-cell RNA-seq from other RNA-seq libraries in downstream analysis. 
 
 - File: `scRNA_SraRunInfo.csv`
 
