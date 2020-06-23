@@ -89,6 +89,19 @@ SRA Accessed: `2020/05/28`
 
 Results: `8467`
 
+### Single-Cell RNA-seq
+
+- File: `scRNA_SraRunInfo.csv`
+
+Search Term: 
+```
+"single-cell" OR "single cell" OR "scRNA-seq" OR "scRNAseq" OR "scRNAseq"
+```
+
+SRA Accessed: `2020/06/22`
+
+Results: `770828`
+
 ### README Mirrors
 - readme: `https://github.com/ababaian/serratus/wiki/SRA-queries`
 - readme mirror: `s3://lovelywater/sra/README.md`
