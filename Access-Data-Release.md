@@ -2,7 +2,7 @@
 
 Versioned data releases are freely hosted on AWS S3 in our data-lake: "lovelywater".
 
-**Current Version**: v20200612
+**Current Version**: v20200623
 
 ## Folder organization
 
@@ -11,7 +11,7 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├── bam/              # .bam    : Aligned files
 ├── contig/           # .fasta  : Assembled contig sequences (under dev)
 ├── graph/            # .*      : graphs data from assembly (under dev)
-├── R/                # .Rdata  : Tantalus R-objects (per query)
+├── R/                # .Rdata  : Tantalus R-objects (under dev)
 ├── seq/              # Reference sequences used in data-releases      
 │   └─── cov3ma/
 │   └─── ... 
@@ -60,4 +60,7 @@ To find or access a sub-set of data use the index file:
 ### README Mirror
 - Primary README: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
 - S3 mirror: `s3://lovelywater/README.md`
-    
+ 
+### LICENSE
+
+All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license as defined in `s3://lovelywater/LICENSE.md`.

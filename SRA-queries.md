@@ -76,18 +76,44 @@ SRA Accessed: `2020/05/25`
 
 Results: `86934`
 
+### Invertebrate
+
+- File: `inv_SraRunInfo.csv`
+
+Search Term: 
+```
+("type_rnaseq"[Filter] OR "metagenomic"[Filter] OR "metatranscriptomic"[Filter])  NOT "Vertebrata"[Organism] AND cluster_public[prop] AND "platform illumina"[Properties]
+```
+
+SRA Accessed: `2020/06/12`
+
+Results: `2058661`
+
+### Bat (update + wgs)
+
+- File: `bat_SraRunInfo.csv`
+
+Search Term: 
+```
+txid9397[Organism:exp] AND "platform illumina"[Properties]
+```
+
+SRA Accessed: `2020/06/20`
+
+Results: `2716`
+
 ### Virome
 
 - File: `viro_SraRunInfo.csv`
 
 Search Term: 
 ```
-(virome) AND cluster_public[prop] AND "platform illumina"[Properties]
+"virome" OR "viral metagenome" OR "viral metagenomics" AND cluster_public[prop]
 ```
 
-SRA Accessed: `2020/05/28`
+SRA Accessed: `2020/06/12`
 
-Results: `8467`
+Results: `21858`
 
 ### Single-Cell RNA-seq
 Note: This is a 'negative' filter, this data-set was not analyzed it is used to separate single-cell RNA-seq from other RNA-seq libraries in downstream analysis. 
