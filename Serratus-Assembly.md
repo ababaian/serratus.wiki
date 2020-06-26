@@ -19,8 +19,10 @@ https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.fa : multiF
 ## multiFASTA headers format:
 
 ```
->[accession name].coronaspades.[contig identifier given by coronaSPADES ]
+>[accession name].coronaspades.[contig identifier given by coronaSPAdes]
 ```
+
+
 
 # Components
 
