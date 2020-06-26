@@ -8,11 +8,12 @@
 
 https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.txt : list of assemblies
 
-multiFASTA file (1 FASTA entry = 1 assembly): : https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.fa
+https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.fa : multiFASTA file (1 FASTA entry = 1 assembly)
 
 ### Category B: multi-contig assemblies of total length > 25 Kbp
 
 https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.txt : list of assemblies
+
 https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.fa : multiFASTA file (1 FASTA entry = 1 contig, each assembly therefore is in multiple entries)
 
 ## multiFASTA headers format:
