@@ -1,8 +1,32 @@
 # Introduction
 
+# coronaSPAdes assemblies
+
+Latest assemblies:
+
+## Category A: single-contig assemblies of length > 25 Kbp
+
+list of assemblies: https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.txt
+multiFASTA file (1 FASTA entry = 1 assembly): https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.fa
+
+## Category B: multi-contig assemblies of total length > 25 Kbp
+
+list of assemblies: https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.txt
+multiFASTA file (1 FASTA entry = 1 contig, each assembly therefore is in multiple entries): https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.fa
+
+## multiFASTA headers format:
+
+```
+>[accession name].coronaspades.[contig identifier given by coronaSPADES ]
+```
+
 # Components
 
 ## Read QC
+
+Fastp was used.
+
+BBduk was also considered and implemented but ended up not being used.
 
 ## Pipelines
 [Broad's Viral NGS](https://viral-ngs.readthedocs.io/en/latest/description.html)
