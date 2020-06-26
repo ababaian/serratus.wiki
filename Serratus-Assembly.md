@@ -33,6 +33,9 @@ Fastp was used.
 BBduk was also considered and implemented but ended up not being used.
 
 ## Pipelines
+
+Ours: https://gitlab.pasteur.fr/rchikhi_pasteur/serratus-batch-assembly
+
 [Broad's Viral NGS](https://viral-ngs.readthedocs.io/en/latest/description.html)
 
 [V-pipe](https://cbg-ethz.github.io/V-pipe/sars-cov-2/)
