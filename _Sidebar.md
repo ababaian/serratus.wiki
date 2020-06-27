@@ -36,4 +36,5 @@
 - [[Constructing Covref mapping reference]]
 - [[Taxonomy case study of misannotated Genbank entry]]
 - [[Taxonomy prediction]]
-- [[Tree-placement-and-taxonomy-data]]
+- [[Tree placement and taxonomy data]]
+- [[Data for Fig 1]]
