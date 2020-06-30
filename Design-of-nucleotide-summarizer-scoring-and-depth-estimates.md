@@ -12,7 +12,7 @@ There is a score for each virus family and each reference sequence (`score=xxx` 
 
 * Coverage across the pan-genome or reference sequence is the best signal for presence / absence.
 
-* Very low coverage should be down-weighted because presence has less value if assembly is not possible.
+* Very low coverage and/or very low depth should be down-weighted because presence has less value if assembly is not possible.
 
 * Low identity should be up-weighted because coverage and depth may be under-estimated due to reduced sensitivity of alignments.
 
