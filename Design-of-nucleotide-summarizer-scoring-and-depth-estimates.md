@@ -8,7 +8,7 @@ There is a score for each virus family and each reference sequence (`score=xxx` 
 
 * Zero if no alignments, greater than zero if at least one target alignment is found.
 
-* Conceptually, the score design should maximize area under a ROC curve (SUC), though this cannot be measured in practice. This leaves some flexibility, because any monotonic re-scaling of the score has the same AUC. This flexibility can be used to up-weight the most interesting / assemblable candidates and down-weight what is most likely junk.
+* Conceptually, the score design should maximize area under a ROC curve (AUC), though this cannot be measured in practice. This leaves some flexibility, because any monotonic re-scaling of the score has the same AUC. This flexibility can be used to up-weight the most interesting / assemblable candidates and down-weight what is most likely junk.
 
 ### Heuristics for scoring
 
