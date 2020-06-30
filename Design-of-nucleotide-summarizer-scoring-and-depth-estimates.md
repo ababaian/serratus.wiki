@@ -24,7 +24,7 @@ Divide the reference sequence or pan-genome into 25 equal-sized bins. Count the 
 
 `Cvg1` = number of bins with 1 to 7 alignments.
 
-`raw_score = Cvg1 + Cvg8*4`.  
+`raw_score = Cvg8*4 + Cvg1`.  
 
 The `raw_score` value is in range 0 to 100. It is always > 0 if there is an alignment. Maximum value is 100 when all bins have at least 8 alignments.
 
