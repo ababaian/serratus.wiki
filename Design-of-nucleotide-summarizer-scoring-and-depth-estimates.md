@@ -24,11 +24,13 @@ Divide the reference sequence or pan-genome into 25 equal-sized bins. Count the 
 
 `Cvg1` = number of bins with 1 to 7 alignments.
 
-`raw_score = Cvg1 + Cvg8*4`. This is in range 0 to 100. It is always > 0 if there is an alignment. Maximum value is 100 when all bins have at least 8 alignments.
+`raw_score = Cvg1 + Cvg8*4`.  
+
+The `raw_score` value is in range 0 to 100. It is always > 0 if there is an alignment. Maximum value is 100 when all bins have at least 8 alignments.
 
 `identity_weight = 100 / ((pctid/100)^3)`.  
 
-The identity weight is a number >= 1.0 which increases with lower pctid, increasing slowly at identities close to 100% and rapidly below 80%id. This is used to up-weight `raw_score` at lower identities. For example, at 90%id `identity_weight = 1.4` and at 80%id `identity_weight = 2.0`. This is a simple model of the sensitivity of bowtie2 as a function of identity.
+The `identity_weight` value is >= 1.0, increasing with lower pctid. The increase is slow at identities close to 100%, fast below 80%id. This is used to up-weight `raw_score` at lower identities. For example, at 90%id `identity_weight = 1.4` and at 80%id `identity_weight = 2.0`. This is a simple model of the sensitivity of bowtie2 as a function of identity.
 
 `score = raw_score * identity_weight`, pegged at 100 (i.e., if the value is > 100 set to 100).
 
