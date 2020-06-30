@@ -34,7 +34,7 @@ The identity weight is a number >= 1.0 which increases with lower pctid, increas
 
 ### Depth estimate
 
-The goal is to estimate **typical** depth over a **recoverable contig that is long enough to be useful**. We don't want to require that the entire target can be assembled because a long contig often has value. We don't want mean or median depth over the complete target sequence because of outlier bins. Commonly observed outliers include (a) empty bins due to low coverage or missing gene, and (b) highly abundant genes due to false-positive alignments and expression artifacts (e.g., leaders).
+The goal is to estimate **typical** depth over a **recoverable contig that is long enough to be useful**. We don't want to require that the entire target can be assembled because a long contig often has value. We don't want mean or median depth over the complete target sequence because of outlier bins. Commonly observed outliers include (a) empty bins due to low coverage or missing gene, and (b) highly abundant bins due to false-positive alignments and expression artifacts (e.g., leaders).
 
 `typical_depth` is calculated by discarding the two most abundant and two least abundant bins, and taking the mean number of reads from the remaining 21 bins. Similarly to coverage, depth will be under-estimated at low identities.  
 
