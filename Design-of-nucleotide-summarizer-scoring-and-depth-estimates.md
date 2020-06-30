@@ -28,7 +28,7 @@ Divide the reference sequence or pan-genome into 25 equal-sized bins. Count the 
 
 `identity_weight = 100 / (pctid^3)`.  
 
-The identity weight is a number >= 1.0 which increases with lower pctid, increasing slowly at identities close to 100% and rapidly below 80%id. This is used to up-weight `raw_score` at lower identities. For example, at 90%id `identity_weight = 1.6` and at 80%id `identity_weight = 2.0`. This is a simple model of the sensitivity of bowtie2 as a function of identity.
+The identity weight is a number >= 1.0 which increases with lower pctid, increasing slowly at identities close to 100% and rapidly below 80%id. This is used to up-weight `raw_score` at lower identities. For example, at 90%id `identity_weight = 1.4` and at 80%id `identity_weight = 2.0`. This is a simple model of the sensitivity of bowtie2 as a function of identity.
 
 `score = raw_score * identity_weight`, pegged at 100 (i.e., if the value is > 100 set to 100).
 
