@@ -88,6 +88,11 @@ SRA Accession and Run Information master tables. Accessed via SRA website and th
 
 ### `~/assemblies/` : Assemblies of the CoV+ identified datasets
 
+in `assemblies/analysis/`:
+- `catA-v[XXX].txt` list of assemblies of category A: single contig, longer than 25 Kbp
+- `catB-v[XXX].txt` list of assemblies of category B: > 1 contigs, total length longer than 25 Kbp
+- `cat[A/B]-v[XXX].fa` multifasta files of the lists above
+
 in `assemblies/contigs/`:
 - `SRRxxx.minia.checkv_filtered.fa` Minia k31 contigs filtered by CheckV, keeping only coronavirus hits
 - `SRRxxx.coronaspades.checkv_filtered.fa` coronaSPAdes scaffolds filtered by CheckV, keeping only coronavirus hits

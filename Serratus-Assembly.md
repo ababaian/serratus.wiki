@@ -1,10 +1,41 @@
 # Introduction
 
+# coronaSPAdes assemblies
+
+## Latest assemblies:
+
+### Category A: single-contig assemblies of length > 25 Kbp
+
+https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.txt : list of assemblies
+
+https://serratus-public.s3.amazonaws.com/assemblies/analysis/catA-v3.fa : multiFASTA file (1 FASTA entry = 1 assembly)
+
+### Category B: multi-contig assemblies of total length > 25 Kbp
+
+https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.txt : list of assemblies
+
+https://serratus-public.s3.amazonaws.com/assemblies/analysis/catB-v3.fa : multiFASTA file (1 FASTA entry = 1 contig, each assembly therefore is in multiple entries)
+
+## multiFASTA headers format:
+
+```
+>[accession name].coronaspades.[contig identifier given by coronaSPAdes]
+```
+
+
+
 # Components
 
 ## Read QC
 
+Fastp was used.
+
+BBduk was also considered and implemented but ended up not being used.
+
 ## Pipelines
+
+Ours: https://gitlab.pasteur.fr/rchikhi_pasteur/serratus-batch-assembly
+
 [Broad's Viral NGS](https://viral-ngs.readthedocs.io/en/latest/description.html)
 
 [V-pipe](https://cbg-ethz.github.io/V-pipe/sars-cov-2/)
