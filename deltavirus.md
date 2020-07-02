@@ -10,7 +10,7 @@ In a quick search of [.summary](https://github.com/ababaian/serratus/wiki/.summa
 
 ##  Serratus Protein Search
 
-A recent develpoment to `Serratus` is the use of [diamond](https://pubmed.ncbi.nlm.nih.gov/25402007/) for searching reads against an protein amino acid sequence reference as opposed to nucleotide alignment by `bowtie2`. This enables the detection of more highly diverged viruses. The pilot search reference included viral UniProt sequences and all known deltavirus antigen proteins, as well as two representative dAg from vampire bats provided by Streiker and collegues, and dAg from the bambi sample. 100K sequencing libraries from non-human mammals were selected as the pilot search space [mamm_SraRunInfo.csv](SRA-queries).
+A recent develpoment to `Serratus` is the use of [diamond](https://pubmed.ncbi.nlm.nih.gov/25402007/) for searching reads against reference database containing protein amino acid sequences to complement nucleotide alignments by `bowtie2`. This enables the detection of more highly diverged viruses. The pilot search reference included viral UniProt sequences and all known deltavirus antigen proteins, as well as two representative dAg from vampire bats provided by Streiker and collegues, and dAg from the bambi sample. 100K sequencing libraries from non-human mammals were selected as the pilot search space [mamm_SraRunInfo.csv](SRA-queries).
 
 With this we were able to identify two novel deltaviruses; Murray (`SRR2136906`) in _Marmota monax_ (Eastern woodchuck) and Lassie (`SRR7910143`) in _Peropteryx macrotis_ (Lesser dog-like bat).
 
