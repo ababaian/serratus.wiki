@@ -7,7 +7,6 @@ To aid in reproducibility, each work-module in serratus is containerized by job.
 # serratus-base
 # |    |--serratus-dl
 # |    |--serratus-align
-# |    |     |--serratus-align-hgr1
 # |    |     |--...
 # |    |--serratus-merge
 # serratus-scheduler
@@ -36,8 +35,12 @@ sudo docker login # optional
 ./build_containers.sh
 
 ```
+### Run interactive an serratus-dl
+```
+sudo docker run --rm --entrypoint /bin/bash -it serratus-align:latest
+```
 
-### Uploading container images to AWS ECR
+### Uploading container images to AWS ECR (Deprecated)
 Paste resulting command in terminal to authenticate (not implemented)
 
 ```
@@ -57,11 +60,6 @@ Paste resulting command in terminal to authenticate (not implemented)
 # sudo docker push 797308887321.dkr.ecr.us-east-1.amazonaws.com/serratus-dl
 # sudo docker push 797308887321.dkr.ecr.us-east-1.amazonaws.com/serratus-align
 # sudo docker push 797308887321.dkr.ecr.us-east-1.amazonaws.com/serratus-merge
-```
-
-### Run interactive an serratus-dl
-```
-sudo docker run --rm --entrypoint /bin/bash -it serratus-merge:latest
 ```
 
 ### Testing scheduler
