@@ -1,6 +1,6 @@
 ### Background
 
-The goal is to assess agreement between a tree and Cov taxonomy by measuring the degree of monophylicity. In an optimal tree, all species would be monophyletic. Given a number of candidate trees, we would pick the tree with most monophyletic species, or possible the tree where more important species are monophyletic (e.g SARS).
+The goal is to assess agreement between a tree and Cov taxonomy by measuring the degree of monophylicity. In an optimal tree, all species would be monophyletic. Given a number of candidate trees, we would pick the tree with most monophyletic species, or possibly a tree where more important species are monophyletic (e.g SARS).
 
 ### Example report
 <pre>
