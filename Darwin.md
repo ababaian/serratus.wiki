@@ -4,6 +4,8 @@ In the pilot search of `vertebrate` SRA libraries for CoV and deltavirus (DV) th
 
 These libraries were identified via protein-level search and assembled with `coronaSPAdes`
 
+!(Darwin mfold)[img/darwin_mfold.png]
+
 ### Cluster 1 -  Zebra Finch
 From: Smithsonian Tropical Research Institute, Panama
 
@@ -58,13 +60,12 @@ Part of this [study](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA558524) on RNA
 Animal Source: Unknown
 
 
-## Molecular Genetics
+## Sequence analysis
 
 [Darwin](assets/darwin.fa) DV sequence assemblies from each of the above libraries are available. Unclear if a whole genome has been acquired as the assembly from SRR7244693 did not over overlapping ends and the graph was isolated.
 
-The available sequence shows characteristic folding for a deltavirus.
+The available sequence shows characteristic folding for a deltavirus. (see above)
 
-![img/darwin_mfold.png]
 
 Each contig has a complete or near-complete dAg and these are invariable among samples (confirm this?).
 
@@ -72,4 +73,4 @@ What is perhaps the most surprsing is that sequence alignment of the available f
 
 This is also a clear example of zoonotic spillover between related species, Zebra Finch, Yellow-belly Tits, Gouldian Finch and Black Headed Bunting.
 
-![img/darwin_msa.png]
+!(Darwin MSA)[img/darwin_msa.png]
