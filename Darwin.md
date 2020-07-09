@@ -4,7 +4,7 @@ In the pilot search of `vertebrate` SRA libraries for CoV and deltavirus (DV) th
 
 These libraries were identified via protein-level search and assembled with `coronaSPAdes`
 
-!(Darwin mfold)[img/darwin_mfold.png]
+![Darwin mfold](img/darwin_mfold.png)
 
 ### Cluster 1 -  Zebra Finch
 From: Smithsonian Tropical Research Institute, Panama
@@ -73,4 +73,4 @@ What is perhaps the most surprsing is that sequence alignment of the available f
 
 This is also a clear example of zoonotic spillover between related species, Zebra Finch, Yellow-belly Tits, Gouldian Finch and Black Headed Bunting.
 
-!(Darwin MSA)[img/darwin_msa.png]
+![Darwin MSA](img/darwin_msa.png)
