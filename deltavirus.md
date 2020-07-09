@@ -42,6 +42,7 @@ See also:
 - [Detailed review article on HDV infection](https://www.mdpi.com/1999-4915/12/6/648/htm)
 - [Ponzetto et al., 1984. Human deltavirus infection worsens WHV pathology in groundhogs](https://www.pnas.org/content/81/7/2208.short)
 - [Human Deltavirus Wiki](https://en.wikipedia.org/wiki/Hepatitis_D)
+- [Woodchuck adaptation](https://jvi.asm.org/content/80/13/6469.short)
 
 ### Lassie
 
