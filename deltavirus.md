@@ -14,18 +14,19 @@ A recent develpoment to `Serratus` is the use of [diamond](https://pubmed.ncbi.n
 
 With this we were able to identify two novel deltaviruses; Murray (`SRR2136906`) in _Marmota monax_ (Eastern woodchuck) and Lassie (`SRR7910143`) in _Peropteryx macrotis_ (Lesser dog-like bat).
 
+In an expanded search including non-mammal vertebrates we identified Pete (`SRR8954566`) in the frog, _Indira chiravasi_, Darwin in several Zebra Finch and songbirds (`SRR5001850`) _Taeniopygia guttata_ and a partial genome for Andy (`SRR8242383`) in the lantern fish _Benthosema glaciale_.
 
-# Viral Characterization
+ # Viral Characterization
 
-### Bambi
+### Bambi - white tailed deer
 
 - [SRR4256033.summary](https://lovelywater.s3.amazonaws.com/summary/SRR4256033.summary) 
 - [SRR4256033.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR4256033.bam)
 - [SRR4256033.psummary](https://serratus-public.s3.amazonaws.com/out/200628_pmamm/psummary/SRR4256033.psummary)
 
 
-### Murray
-The murray virus was assembled from `SRR2136906` to yield [a 1753 nt](assets/murray.fa) circular genome. The virus has the characteristic 'bar' folding of a deltavirus.
+### Murray - woodchuck
+The murray virus was assembled from `SRR2136906` to yield [a 1712 nt](assets/murray.fa) circular genome. The virus has the characteristic 'bar' folding of a deltavirus.
 
 ![Figure 2: Mfold base-pairing of Murray Virus](img/murray_mfold.png)
 
@@ -44,8 +45,24 @@ See also:
 - [Human Deltavirus Wiki](https://en.wikipedia.org/wiki/Hepatitis_D)
 - [Woodchuck adaptation](https://jvi.asm.org/content/80/13/6469.short)
 
-### Lassie
+### Lassie - Lesser dog-like bat
 
 - [SRR7910143.summary](https://lovelywater.s3.amazonaws.com/summary/SRR7910143.summary) 
 - [SRR7910143.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR7910143.bam)
-- [SRR7910143.psummary](https://serratus-public.s3.amazonaws.com/out/200628_pmamm/psummary/SRR7910143.psummary) 
+- [SRR7910143.psummary](https://serratus-public.s3.amazonaws.com/out/200628_pmamm/psummary/SRR7910143.psummary)
+
+### Pete - Amboli jumping frog
+
+- [SRR8954566.summary](https://lovelywater.s3.amazonaws.com/summary/SRR8954566.summary) 
+- [SRR8954566.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR8954566.bam)
+- [SRR7910143.psummary](https://serratus-public.s3.amazonaws.com/out/200706_pvert3/psummary/SRR8954566.psummary)
+
+### Andy - Glacier fish
+
+- [SRR8242383.summary](https://lovelywater.s3.amazonaws.com/summary/SRR8242383.summary) 
+- [SRR8242383.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR8242383.bam)
+- [SRR8242383.psummary](https://serratus-public.s3.amazonaws.com/out/200706_pvert3/psummary/SRR8242383.psummary)
+
+### Darwin - Zebra finch & co
+
+See: [[Darwin]]
