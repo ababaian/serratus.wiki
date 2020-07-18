@@ -9,7 +9,9 @@ s3://lovelywater/sra/
 ├ mu_SraRunInfo.csv.gz      # mouse
 ├ mamm_SraRunInfo.csv.gz    # mammalian
 ├ vert_SraRunInfo.csv.gz    # vertebrate
+├ inv_SraRunInfo.csv.gz    # invertebrate
 ├ viro_SraRunInfo.csv.gz    # virome
+├ meta_SraRunInfo.csv.gz    # metagenomes
 └ sra.md5                   # md5sum for SraRunInfo.csv files 
 ```
 
@@ -23,7 +25,7 @@ Search Term:
 ```
 SRA Accessed: `2020/05/30`
 
-Results: `572215`
+Results: `672656`
 
 **AND** 
 
@@ -35,7 +37,7 @@ Search Term:
 ```
 SRA Accessed: `2020/05/30`
 
-Results: `36052` 
+Results: `36103` 
 
 
 ### Mouse
@@ -49,7 +51,7 @@ Search Term:
 
 SRA Accessed: `2020/06/06` 
 
-Results: `594949`
+Results: `890746`
 
 ### Mammalian
 
@@ -61,7 +63,7 @@ Search Term:
 ```
 SRA Accessed: `2020/06/06`
 
-Results: `82367`
+Results: `100798`
 
 ### Vertebrate
 
@@ -74,7 +76,7 @@ Search Term:
 
 SRA Accessed: `2020/05/25`
 
-Results: `86934`
+Results: `94908`
 
 ### Invertebrate
 
@@ -87,7 +89,7 @@ Search Term:
 
 SRA Accessed: `2020/06/12`
 
-Results: `2058661`
+Results: `2193740`
 
 ### Bat (update + wgs)
 
@@ -100,7 +102,7 @@ txid9397[Organism:exp] AND "platform illumina"[Properties]
 
 SRA Accessed: `2020/06/20`
 
-Results: `2716`
+Results: `2823`
 
 ### Virome
 
@@ -113,7 +115,20 @@ Search Term:
 
 SRA Accessed: `2020/06/12`
 
-Results: `21858`
+Results: `22251`
+
+### Metagenomes
+
+- File: `meta_SraRunInfo.csv`
+
+Search Term: 
+```
+txid256318[Organism:noexp]
+```
+
+SRA Accessed: `2020/07/12`
+
+Results: `163659`
 
 ### Single-Cell RNA-seq
 Note: This is a 'negative' filter, this data-set was not analyzed it is used to separate single-cell RNA-seq from other RNA-seq libraries in downstream analysis. 
