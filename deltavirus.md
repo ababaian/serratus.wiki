@@ -20,6 +20,7 @@ In an expanded search including non-mammal vertebrates we identified Pete (`SRR8
 
 ### Bambi - white tailed deer
 
+- [Bambie Genome](assets/bambi.fa)
 - [SRR4256033.summary](https://lovelywater.s3.amazonaws.com/summary/SRR4256033.summary) 
 - [SRR4256033.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR4256033.bam)
 - [SRR4256033.psummary](https://serratus-public.s3.amazonaws.com/out/200628_pmamm/psummary/SRR4256033.psummary)
@@ -34,6 +35,7 @@ The groundhog samples from this study by [Fletcher et al., 2015](https://journal
 
 Similiar to how human deltavirus (HDV) is a satellite virus that requires hepetitis virus B (HBV) for it's replication, it is likely that Murray is a satellite virus requiring WHV for it's replication, although this will have to be tested experimentally to be validated. The woodchuck is a model organism for hepatocellular carcionoma (HCC) caused by WHV, the inconsistent precence of Murray virus and it's possible effects on HCC development in this model system may be a confounding variable complicating studies using this model system.
 
+- [Murray Genome](assets/murray.fa)
 - [SRR2136906.summary](https://lovelywater.s3.amazonaws.com/summary/SRR2136906.summary) 
 - [SRR2136906.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR2136906.bam)
 - [SRR2136906.psummary](https://serratus-public.s3.amazonaws.com/out/200628_pmamm/psummary/SRR2136906.psummary)
@@ -47,18 +49,21 @@ See also:
 
 ### Lassie - Lesser dog-like bat
 
+- [Lassie Genome](assets/lassie.fa)
 - [SRR7910143.summary](https://lovelywater.s3.amazonaws.com/summary/SRR7910143.summary) 
 - [SRR7910143.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR7910143.bam)
 - [SRR7910143.psummary](https://serratus-public.s3.amazonaws.com/out/200628_pmamm/psummary/SRR7910143.psummary)
 
 ### Pete - Amboli jumping frog
 
+- [Pete Genome](assets/pete.fa)
 - [SRR8954566.summary](https://lovelywater.s3.amazonaws.com/summary/SRR8954566.summary) 
 - [SRR8954566.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR8954566.bam)
 - [SRR7910143.psummary](https://serratus-public.s3.amazonaws.com/out/200706_pvert3/psummary/SRR8954566.psummary)
 
 ### Andy - Glacier fish
 
+- [Andi Partial Genome](assets/andy.fa)
 - [SRR8242383.summary](https://lovelywater.s3.amazonaws.com/summary/SRR8242383.summary) 
 - [SRR8242383.bam alignment](https://lovelywater.s3.amazonaws.com/summary/SRR8242383.bam)
 - [SRR8242383.psummary](https://serratus-public.s3.amazonaws.com/out/200706_pvert3/psummary/SRR8242383.psummary)

@@ -62,7 +62,7 @@ Animal Source: Unknown
 
 ## Sequence analysis
 
-[Darwin](assets/darwin.fa) DV sequence assemblies from each of the above libraries are available. Unclear if a whole genome has been acquired as the assembly from SRR7244693 did not over overlapping ends and the graph was isolated.
+[Darwin DV sequence assemblies from each of the above libraries](assets/darwin_msa.fa) are available as well as [complete genome](assets/darwin.fa). Unclear if a whole genome has been acquired as the assembly from SRR7244693 did not over overlapping ends and the graph was isolated.
 
 The available sequence shows characteristic folding for a deltavirus. (see above)
 
