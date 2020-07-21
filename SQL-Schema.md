@@ -17,9 +17,9 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 
 ### FamilySections
 
-'FamilySections' corresponds to the next section of the summary report, where the data for the pan-genome is present. The columns present on this table are as follows: 
-- FamilySectionId: PK for the table, auto-generated when entered into the database.
-- FamilySectionLineId: Number indicating the position of the family line in the summary file.
+'FamilySections' corresponds to the next section of the summary report, where the data for the pan-genome is sorted by the number of hits. The columns present on this table are as follows: 
+- FamilySectionId: PK for the table, auto-generated when entered into the database
+- FamilySectionLineId: Number indicating the position of the family line in the summary file
 - RunId: FK linking back to the Runs table
 - Sra: FK linking back to the Runs table, added here for easier query construction
 - Family: Name of the family of the pan-genome that is being analyzed
@@ -34,6 +34,24 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 - TopName: Study name linking to the top accession
 
 ### AccessionSections
+
+'AccessionSections' corresponds to the next section of the summary file, where each line is a reference sequence sorted by hits. The columns present on this table are as follows:
+
+- AccessionSectionId: PK for the table, auto-generated when entered into the database
+- AccessionSectionLineId: Number indicating the position of the accession line in the summary file
+- RunId: FK linking back to the Runs table
+- Sra: FK linking back to the Runs table, added here for easier query construction
+- Fam: Name of the family of the pan-genome that is being analyzed
+- Acc: Name of the accession 
+- PctId: Percent identity of the sequences aligned (wrt the reference genome)
+- Aln: Number of aligned reads
+- Glb: Number of global aligned reads
+- Len: Length of accession
+- CvgPct: Coverage percentage of mapping
+- Cvg: Coverage cartoon generated, giving a picture of the quality of alignment throughout the specific sequence
+- Name: Study name linking to the accession
+
+
 
 
 
