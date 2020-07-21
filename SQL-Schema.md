@@ -48,6 +48,7 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 - Glb: Number of global aligned reads
 - Len: Length of accession
 - CvgPct: Coverage percentage of mapping
+- Depth: Depth of the sequence
 - Cvg: Coverage cartoon generated, giving a picture of the quality of alignment throughout the specific sequence
 - Name: Study name linking to the accession
 
