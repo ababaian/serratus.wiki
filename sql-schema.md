@@ -1,0 +1,1 @@
+![Summary report example](img/summary_report_figure.png)
