@@ -19,7 +19,7 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 
 'FamilySections' corresponds to the next section of the summary report, where the data for the pan-genome is sorted by the number of hits. The columns present on this table are as follows: 
 - FamilySectionId: PK for the table, auto-generated when entered into the database
-- FamilySectionLineId: Number indicating the position of the family line in the summary file
+- FamilySectionLineId: Number indicating the position of the family line in the family section of the summary file
 - RunId: FK linking back to the Runs table
 - Sra: FK linking back to the Runs table, added here for easier query construction
 - Family: Name of the family of the pan-genome that is being analyzed
@@ -38,7 +38,7 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 'AccessionSections' corresponds to the next section of the summary file, where each line is a reference sequence sorted by hits. The columns present on this table are as follows:
 
 - AccessionSectionId: PK for the table, auto-generated when entered into the database
-- AccessionSectionLineId: Number indicating the position of the accession line in the summary file
+- AccessionSectionLineId: Number indicating the position of the accession line in the accession section of the summary file
 - RunId: FK linking back to the Runs table
 - Sra: FK linking back to the Runs table, added here for easier query construction
 - Fam: Name of the family of the pan-genome that is being analyzed
@@ -51,7 +51,16 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 - Cvg: Coverage cartoon generated, giving a picture of the quality of alignment throughout the specific sequence
 - Name: Study name linking to the accession
 
+### FastaSections
 
+'FastaSections' corresponds to the final section of the summary report, where sequences with good scores assigned to cov and non-cov(Other) and are listed. The columns on this table are as follows:
+
+- FastaSectionId: PK for the table, auto-generated when entered into the database
+- FastaSectionLineId: Number indicating the position of the fasta line in the fasta section of the summary file
+- RunId: FK linking back to the Runs table
+- Sra: FK linking back to the Runs table, added here for easier query construction
+- SequenceId: Identifier of the shorthand for the fasta sequence in the fasta section (>Cov.2, >Other.12, etc.)
+- Sequence: Nucleotide sequence of the read 
 
 
 
