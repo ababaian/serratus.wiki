@@ -9,6 +9,7 @@
    - [Case study: Fr4NK](Fr4NK)
 - **[[Working Data Dir]]**
 - **[[.summary Reports]]**
+   - [[SQL Schema]]
 - **[[Sequence References]]**
    - [[Experimental References]]
 
