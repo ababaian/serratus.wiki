@@ -31,6 +31,7 @@ The SQL Schema for accessing each summary report is made up of four tables: Runs
 - Cvg: Coverage cartoon generated, giving a picture of the quality of alignment throughout the specific sequence
 - Top: Top accession
 - TopAln: Top accession aligned reads
+- TopLen: Length of the top accession
 - TopName: Study name linking to the top accession
 
 ### AccessionSections
