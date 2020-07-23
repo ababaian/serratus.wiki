@@ -9,7 +9,7 @@ s3://lovelywater/sra/
 ├ mu_SraRunInfo.csv.gz      # mouse
 ├ mamm_SraRunInfo.csv.gz    # mammalian
 ├ vert_SraRunInfo.csv.gz    # vertebrate
-├ inv_SraRunInfo.csv.gz    # invertebrate
+├ inv_SraRunInfo.csv.gz     # invertebrate
 ├ viro_SraRunInfo.csv.gz    # virome
 ├ meta_SraRunInfo.csv.gz    # metagenomes
 └ sra.md5                   # md5sum for SraRunInfo.csv files 
