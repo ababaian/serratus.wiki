@@ -18,6 +18,8 @@ dbname: postgres
 
 The SQL Schema for accessing each summary report is made up of four tables: `Runs`, `FamilySections`, `AccessionSections`, and `FastaSections`. 
 
+***
+
 ### `Runs`
 
 `Runs` is the first line of the summary file, where the data for the SRA, reference genome, and date is present. This table has a one to many relationship with the three following tables, all linked by the SRA and auto-generated `RunId`. The columns present on this table are as follows:
@@ -27,6 +29,8 @@ The SQL Schema for accessing each summary report is made up of four tables: `Run
 - `FileName`: File name of the summary file in the S3 Bucket ex: "summary/DRR000231.summary"
 - `Genome`: Name of the reference genome used for analysis
 - `Date`: Date the summary file was generated
+
+***
 
 ### `FamilySections`
 
@@ -48,6 +52,8 @@ The SQL Schema for accessing each summary report is made up of four tables: `Run
 - `TopLen`: Length of the top accession
 - `TopName`: Study name linking to the top accession
 
+***
+
 ### `AccessionSections`
 
 `AccessionSections` corresponds to lowest level of sequence-matches. Each reference sequence with mapped reads is an entry. Column schema:
@@ -67,7 +73,9 @@ The SQL Schema for accessing each summary report is made up of four tables: `Run
 - `Cvg`: Coverage cartoon generated, giving a picture of the quality of alignment throughout the specific sequence
 - `Name`: Study name linking to the accession
 
-### FastaSections
+***
+
+### `FastaSections`
 
 `FastaSections` corresponds to the final section of the summary report, where sequences with good scores assigned to cov and non-cov (Other) and are listed. Great for a quick/dirty BLAST. The columns on this table are as follows:
 
