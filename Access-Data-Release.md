@@ -25,9 +25,12 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├ human               # Human (public) RNAseq and metagenomics
 ├ mouse               # Mouse RNAseq and metagenomics
 ├ mamm                # Mammalian RNAseq and metagenomics (excl. mouse/human)
-├ vert                # Mammalian RNAseq and metagenomics (excl. mamm/mouse/human)
+├ vert                # Vertebrate RNAseq and metagenomics (excl. Mammals)
+├ inv                 # Invertebrate RNAseq and metagenomics (excl. Vertebrates)
+├ meta                # Metagenomes
 └ viro                # "Virome" data
 ```
+
 See also: [SRA Query Sets](https://github.com/ababaian/serratus/wiki/SRA-queries)
 
 ## Naming Convention
@@ -46,7 +49,7 @@ The S3 bucket has public read-only permissions. All files can be downloaded via 
 
 * `aws-cli` : `aws s3 cp s3://lovelywater/<file_path>`.
 
-* `wget`/`curl` : `wget https://lovelywater.s3-us-east-1.amazonaws.com/<file_path>`
+* `wget`/`curl` : `wget https://lovelywater.s3.amazonaws.com/<file_path>`
 
 
 To find or access a sub-set of data use the index file:
