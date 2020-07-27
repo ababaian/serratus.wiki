@@ -1,6 +1,6 @@
 # Data on S3
 
-## GenkBank genomes
+## GenBank genomes
 
 All darth annotations are in :
 
