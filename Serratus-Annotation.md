@@ -4,7 +4,7 @@
 
 All darth annotations are in :
 
-`s3://serratus-public/seq/cov5/annotations.nt_otus.id99`
+`s3://serratus-public/seq/cov5/annotations.nt_otus.id99/`
 
 For PFAM alignments, make sure to only download `*.darth.alignments.fasta` and disregard the `*.pfam.alignments.fasta` and `*.transeq.alignments.fasta`. The `.darth.alignments.fasta` files correspond to the `transeq/alignments.fasta` file inside the Darth folder, when it exists, and otherwise `pfam/alignments.fasta`. The `.darth.alignments.fasta` file handles multi-contig assemblies.
 
