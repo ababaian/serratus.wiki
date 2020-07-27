@@ -1,3 +1,27 @@
+# Data on S3
+
+## GenkBank genomes
+
+All darth annotations are in :
+
+`s3://serratus-public/seq/cov5/annotations.nt_otus.id99`
+
+For PFAM alignments, make sure to only download `*.darth.alignments.fasta` and disregard the `*.pfam.alignments.fasta` and `*.transeq.alignments.fasta`. The `.darth.alignments.fasta` files correspond to the `transeq/alignments.fasta` file inside the Darth folder, when it exists, and otherwise `pfam/alignments.fasta`. The `.darth.alignments.fasta` file handles multi-contig assemblies.
+
+Date of full run: 26-07-2020
+
+## Assemblies
+
+All darth/serratax/serraplace annotations for the master table assemblies are in 
+
+`s3://serratus-public/assemblies/annotations/`
+
+Same remark as above. For alignments, take `*.darth.alignments.fasta`.
+
+Date of full run: 27-07-2020
+
+_Note_: some annotations are also present in `s3://serratus-public/assemblies/other/[accession].coronaspades/`. Please disregard those, as they're only for Checkv-filtered assemblies, not the for BGC-filtered assemblies present in the master table.
+
 # Resources to Evaluate
 
 ## Gene-Calling 
