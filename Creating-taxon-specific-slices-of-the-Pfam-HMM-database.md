@@ -54,6 +54,10 @@ Profiles (MSV part) pressed into:  Nido-Pfam-A.hmm.h3f
 Profiles (remainder) pressed into: Nido-Pfam-A.hmm.h3p
 ```
 
+Here is the Nidovirales-specific set of HMMs that I created from the latest release of  Pfam-A: 
+`s3://serratus-taltman/scratch/nido-pfam.tar.gz`
+
+
 # Results
 
 Looking at a specific example, I worked on `SRR5234495`, which is the most-distant assembly that we have recovered so far. Using the stock CoV Pfam DB, and stock `hmmsearch` parameters, we were getting just three domains (RdRP_1, CoV_NSP15_C, and Viral_helicase1).
