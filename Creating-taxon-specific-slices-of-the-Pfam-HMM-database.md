@@ -55,7 +55,7 @@ Profiles (remainder) pressed into: Nido-Pfam-A.hmm.h3p
 ```
 
 Here is the Nidovirales-specific set of HMMs that I created from the latest release of  Pfam-A: 
-`s3://serratus-taltman/scratch/nido-pfam.tar.gz`
+`https://serratus-public.s3.amazonaws.com/tmp/Nido-Pfam-A.hmm`
 
 
 # Results
