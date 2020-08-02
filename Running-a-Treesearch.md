@@ -1,5 +1,5 @@
 1) go to [the instance dashboard](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=instanceState)
-2) Launch an instance -> My AMIs -> select `treesearch-ami-2`
+2) Launch an instance -> My AMIs -> select `treesearch-ami`
 3) ssh into it
 4) download the alignment(s) (either with `aws s3 cp` which requires credentials, or you `scp` them from your host), lets call it aln.afa and aln2.afa
 5) make a `tmux` or `screen` session, whatever you're comfy with
