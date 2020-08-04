@@ -15,7 +15,7 @@ s3://lovelywater/sra/
 └ sra.md5                   # md5sum for SraRunInfo.csv files 
 ```
 
-### Human (public)
+### Human (non-controlled/dbGAP data)
 
 - File: `hu_SraRunInfo.csv`
 
