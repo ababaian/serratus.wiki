@@ -48,5 +48,6 @@ These are some convenience commands for LaTeX-editing authors to leave one anoth
 * Want to put in a tilde to avoid writing the word "approximately"? Use `\textapprox`, not a literal `~`.
 * Want to put in an underscore? Escape it: `\_`
 * Want to write 5' or 3'? Do this: `$5\prime$`
+* Want to emphasize some word as very imporant? Do this: `This word is \emph{very} important!`
 * Putting in a raw URL? Put it inside of a `\url` command.
 * Please put a literal `~` preceding references and citations instead of a single whitespace, so that they don't break across from the word that they are associated with: `Figure~\ref{eight}`, or `amazing results~\cite{BozoTheClown}`.
