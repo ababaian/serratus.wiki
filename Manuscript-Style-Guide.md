@@ -1,4 +1,4 @@
-# Scientific Names
+# Organism Scientific Names
 
 Follow the [Wikipedia Manual of Style](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Organisms#Scientific_names) unless there is a more authoritative source that overrides their guidelines.
 
