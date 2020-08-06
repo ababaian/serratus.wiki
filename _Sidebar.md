@@ -8,6 +8,7 @@
    - [[SRA queries]]
    - [[SQL-Schema]]
    - [Case study: Fr4NK](Fr4NK)
+   - [Case study: Deltaviruses](deltavirus)
 - **[[Working Data Dir]]**
 - **[[.summary Reports]]**
 - **[[Sequence References]]**
