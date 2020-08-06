@@ -22,7 +22,7 @@ Generated with `Serratax`, the [Serratus taxonomy prediction module](https://git
 
 - [Fr4NK sequence assembly](assets/Fr4NK.fa)
 - [ERR2756788.summary](https://lovelywater.s3.amazonaws.com/summary/ERR2756788.summary) 
-- [ERR2756788.bam alignment](https://lovelywater.s3.amazonaws.com/summary/ERR2756788.bam)
+- [ERR2756788.bam alignment](https://lovelywater.s3.amazonaws.com/bam/ERR2756788.bam)
 - [BLAST of Fr4NK (may expire)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&RID=EFN2SDJS014)
 
 --- 
