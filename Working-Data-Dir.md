@@ -2,6 +2,14 @@
 
 All data files are stored on our AWS S3 bucket. This is the working directory for the project and contains raw/less organized data. If you're interested in data from here your best bet will be to join the slack and ask and the right person can point you to it.
 
+## Accessing Data
+
+The S3 bucket has public read-only permissions. All files can be downloaded via `aws cli` or `wget/curl`.
+
+* `aws-cli` : `aws s3 cp s3://serratus-public/<file_path>`.
+
+* `wget`/`curl` : `wget https://serratus-public.s3.amazonaws.com/<file_path>`
+
 ### `~/notebook` : Experiment associated data
 For each electronic lab notebook entry, data associated with that run can be stored in this directory. Each folder is a date (`YYMMDD`) corresponding to the date of the notebook file. For example
 
