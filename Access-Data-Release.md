@@ -69,7 +69,7 @@ All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license
 
 # Genomes and Contigs
 
-- (Coronavirus master table assemblies)[https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz]
+- [Coronavirus master table assemblies](https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz)
 - [MmonDV: _Marmota monax_ Deltavirus](assets/murray.fa)
 - [OvirDV: _Odocoileus virginianus_ Deltavirus](assets/bambi.fa)
 - [PmacDV: _ Peropteryx macrotis_ Deltavirus](assets/lassie.fa)
