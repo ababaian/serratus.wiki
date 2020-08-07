@@ -1,6 +1,6 @@
-# s3://lovelywater: Serratus data-lake
+# s3://lovelywater: Serratus data-warehouse
 
-Versioned data releases are freely hosted on AWS S3 in our data-lake: "lovelywater".
+Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "lovelywater".
 
 **Current Version**: v20200623
 
@@ -65,5 +65,14 @@ To find or access a sub-set of data use the index file:
 - S3 mirror: `s3://lovelywater/README.md`
  
 ### LICENSE
-
 All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license as defined in `s3://lovelywater/LICENSE.md`.
+
+# Genomes and Contigs
+
+- (Coronavirus master table assemblies)[https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz]
+- [MmonDV: _Marmota monax_ Deltavirus](assets/murray.fa)
+- [OvirDV: _Odocoileus virginianus_ Deltavirus](assets/bambi.fa)
+- [PmacDV: _ Peropteryx macrotis_ Deltavirus](assets/lassie.fa)
+- [TgutDV: _Taeniopygia guttata_ Deltavirus](assets/darwin.fa)
+- [BglaDV: _Benthosema glaciale_ Deltavirus](assets/andy.fa)
+- [IchiDV: _Indirana chiravasi_ Deltavirus](assets/pete.fa)
