@@ -2,7 +2,7 @@
 
 Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "lovelywater".
 
-**Current Version**: v20200623
+**Current Version**: v20200821
 
 ## Folder organization
 
@@ -11,13 +11,13 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├── bam/              # .bam    : Aligned files
 ├── contig/           # .fasta  : Assembled contig sequences (under dev)
 ├── graph/            # .*      : graphs data from assembly (under dev)
-├── R/                # .Rdata  : Tantalus R-objects (under dev)
 ├── seq/              # Reference sequences used in data-releases      
 │   └─── cov3ma/
 │   └─── ... 
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
 │   └─── README.md    # Search queries used to generate sra lists
-├── summary/          # .summary: Alignment summaries  
+├── summary/          # .summary: Original alignment summaries (deprecated)  
+├── summary2/         # .summary: Alignment summaries  
 ├ index.tsv           # Index file of completed SRA accessions
 └ README.md           # This README.md
 
@@ -27,6 +27,7 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├ mamm                # Mammalian RNAseq and metagenomics (excl. mouse/human)
 ├ vert                # Vertebrate RNAseq and metagenomics (excl. Mammals)
 ├ inv                 # Invertebrate RNAseq and metagenomics (excl. Vertebrates)
+├ bat                 # Chiroptera all sequencing
 ├ meta                # Metagenomes
 └ viro                # "Virome" data
 ```
@@ -59,6 +60,17 @@ To find or access a sub-set of data use the index file:
     `grep "SRR1234" INDEX.tsv > matches`
 
     `aws s3 cp --recursive -exclude "*" -include "SRR1234*" s3://lovelywater/summary/ ./SRR1234/`
+
+
+## Access Alignment Data in IGV
+
+As of version `20200821`, all `.bam` files are sorted and have an associated `.bai` index file in the `~/bam/` directory. These alignment files can be visualized directly in a genome browswer such as `igv` using the [`cov3ma`](https://lovelywater.s3.amazonaws.com/seq/cov3ma/cov3ma.fa) as reference genome.
+
+IGV Stream Alignment: `File` --> `Load from URL` --> `https://lovelywater.s3.amazonaws.com/bam/ERR2756788.bam`
+
+You can then navigate to a relevant accession such as "EU769558.1" and directly vizualize read alignments.
+
+![IGV screenshot](img/Frank_igv_2.png)
 
 ### README Mirror
 - Primary README: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
