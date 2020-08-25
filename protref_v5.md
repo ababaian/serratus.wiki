@@ -1,4 +1,4 @@
-### OTUs for sumbler
+### Nido RdRp for sumbler
 
 RdRp OTU sequences at 97% for GenBank Nido plus Serratus assemblies including Epsy, curated by RCE.
 
