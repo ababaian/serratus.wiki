@@ -2,7 +2,7 @@
 
 RdRp OTU sequences at 97% for GenBank Nido plus Serratus assemblies including Epsy, curated by RCE.
 
-### Selected families with vertebrate hosts from protrefv3
+### Selected families with vertebrate hosts from protref_v3
 
 Arenaviridae
 Arteriviridae
