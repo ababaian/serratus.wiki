@@ -1,6 +1,6 @@
 ### OTUs for sumbler
 
-OTU sequences at 97% for GenBank Nido plus Serratus assemblies including Epsy, curated by RCE.
+RdRp OTU sequences at 97% for GenBank Nido plus Serratus assemblies including Epsy, curated by RCE.
 
 ### Selected families with vertebrate hosts from protrefv3
 
