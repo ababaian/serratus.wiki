@@ -21,7 +21,7 @@ Mononiviridae
 Roniviridae
 Tobaniviridae
 
-Sequences matching OTUs with 60%+ id discarded.
+Clustered at 90% id. Sequences matching OTUs with 60%+ id discarded.
 
 ### Deltavirus
 
