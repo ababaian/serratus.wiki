@@ -55,9 +55,9 @@ The S3 bucket has public read-only permissions. All files can be downloaded via 
 
 To find or access a sub-set of data use the index file:
 
-    `aws s3 cp s3://lovelywater/INDEX.tsv ./`
+    `aws s3 cp s3://lovelywater/index.tsv ./`
 
-    `grep "SRR1234" INDEX.tsv > matches`
+    `grep "SRR1234" index.tsv > matches`
 
     `aws s3 cp --recursive -exclude "*" -include "SRR1234*" s3://lovelywater/summary/ ./SRR1234/`
 
