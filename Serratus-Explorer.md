@@ -34,7 +34,7 @@ The Coverage Heatmap is shown for the nominal viral pangenome. Currently this is
 
 The Pangnome Score, Average Read Identity, and Number of Aligned Reads for each SRA Run is provided on the right. Navigating these pages, especially at lower-identity ranges is a great way to uncover sequence biodiveristy.
 
-See Also: ["SRR4255944" Case Study](#case-study)
+See Also: [Case Study Kenya Virome - SRR4255944](Kenya-Virome)
 </details>
 
 ### 2 - `GenBank` Level
