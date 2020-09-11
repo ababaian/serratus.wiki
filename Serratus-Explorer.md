@@ -114,5 +114,28 @@ Note the match only covers a small region of the query (23%) and the E-value (ex
 
 At the protein level, one can 'align' more deeply and here you can see very high identity for Heptatis G virus polyprotein, thus this is a true positive hit worth moving forward with *de novo* assembly.
 
+#### Anellovirus: Torque Teno Virus
+
+The Score 48 Anellovirus is a moderate hit, coupled with a lower sequence idenity (92%) makes this a prime candidate for a sequence diverse virus.
+
+![Anellovirus report][(img/6a_kenya_torque.png)
+
+As before, [view the alignment](https://serratus.io/jbrowse?bam=SRR4255944&loc=NC_014076.1) directly to make a judgement if this is a true positive hit.
+
+![Anellovirus Coverage](img/6b_kenya_torque_coverage.png)
+
+There are two regions of sequence coverage; the 5' reads span only 120 nt strictly overlapping; the 3' reads span 318 nt with read-pairs in the same region of the genone which is a good sign.
+
+As before, `blastn` and `blastx` reads from each cluster:
+
+![5' blastx](6c_kenya_torque_cluster1.png)
+
+![3' blastx](6c_kenya_torque_cluster2.png)
+
+The translated sequences both match Anelloviridae in GenBank at \~80% protein identity from an 'aligned' nucleotide identity of 93%. This would therefore be a high priority for *de novo* assembly as the library contains what is likely an uncharacterized human Anellovirus.
+
+At this point it's worth tracing back the read to it's [bioProject PRJNA343480](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343480).
+
 </details>
 
+ 
