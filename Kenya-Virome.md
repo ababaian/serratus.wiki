@@ -48,7 +48,7 @@ At the protein level, one can 'align' more deeply and here you can see very high
 
 The Score 48 Anellovirus is a moderate hit, coupled with a lower sequence idenity (92%) makes this a prime candidate for a sequence diverse virus.
 
-![Anellovirus report]d(img/6a_kenya_torque.png)
+![Anellovirus report](img/6a_kenya_torque.png)
 
 As before, [view the alignment](https://serratus.io/jbrowse?bam=SRR4255944&loc=NC_014076.1) directly to make a judgement if this is a true positive hit.
 
