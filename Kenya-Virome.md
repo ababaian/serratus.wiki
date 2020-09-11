@@ -65,3 +65,9 @@ As before, `blastn` and `blastx` reads from each cluster:
 The translated sequences both match Anelloviridae in GenBank at \~80% protein identity from an 'aligned' nucleotide identity of 93%. This would therefore be a high priority for *de novo* assembly as the library contains what is likely an uncharacterized human Anellovirus.
 
 At this point it's worth tracing back the read to it's [bioProject PRJNA343480](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343480).
+
+#### Re-query with a "Match Pattern"
+
+One you have identified a 'match pattern', it is possible to re-query the Serratus data and find similar matches.
+
+For the Anellovirus example above, we identified a virus with 93% identity to `NC_014076.1`  and a coverage of 16% (4/25 bins). Therefore a "GenBank" search for 90-95% identity and 4-25% coverage is likely to yield [more similar viruses](https://serratus.io/explorer?genbank=NC_014076.1&identity=%5B90-95%5D&coverage=%5B4-25%5D#result).
