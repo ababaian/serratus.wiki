@@ -2,7 +2,7 @@
 
 - **[[Architecture and Pipeline]]**
 
-### Data
+### Raw Data
 
 - **[[Access Data Release]]**
    - [[SRA queries]]
@@ -13,6 +13,11 @@
 - **[[.summary Reports]]**
 - **[[Sequence References]]**
    - [[Experimental References]]
+
+### Serratus Explorer (serratus.io)
+
+- **[Overview & Navigation](Serratus-Explorer)**
+   - [Case Study: Kenya Virome](Kenya-Virome)
 
 ### Usage
 - **[[Running Serratus]]**
