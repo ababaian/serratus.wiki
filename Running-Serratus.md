@@ -1,5 +1,7 @@
 Serratus is under active development, these steps are the most recent but subject to change.
 
+To run `Serratus` with less issues, ensure you're grabbing a [`tagged`](https://github.com/ababaian/serratus/tags) version which we can confirm are operational.
+
 ### 0) Dependencies
 
 #### AWS account
