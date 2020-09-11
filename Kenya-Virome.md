@@ -58,9 +58,11 @@ There are two regions of sequence coverage; the 5' reads span only 120 nt strict
 
 As before, `blastn` and `blastx` reads from each cluster:
 
-![5' blastx](6c_kenya_torque_cluster1.png)
+**5' blastx**
+![5' blastx](img/6c_kenya_torque_cluster1.png)
 
-![3' blastx](6c_kenya_torque_cluster2.png)
+**3' blastx**
+![3' blastx](img/6c_kenya_torque_cluster2.png)
 
 The translated sequences both match Anelloviridae in GenBank at \~80% protein identity from an 'aligned' nucleotide identity of 93%. This would therefore be a high priority for *de novo* assembly as the library contains what is likely an uncharacterized human Anellovirus.
 
