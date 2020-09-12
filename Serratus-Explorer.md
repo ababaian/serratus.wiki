@@ -26,7 +26,7 @@ Click "View Matches" and the SRA Runs containing a pangenome match to your query
 
 [Flaviviriade Search](https://serratus.io/explorer?family=Flaviviridae&identity=%5B80-95%5D&coverage=%5B80-100%5D#result)
 
-![Pangenome matches](img/2_fam_flavi_return.png)
+![Pangenome matches](img/2_fam_flavi_return.gif)
 
 The SRA Run accession and link to the viral report is given.
 
