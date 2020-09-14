@@ -14,6 +14,8 @@ Data can be explored by three main "keys";
 
 ### 1 - `Family` Level
 
+*(click to expand)*
+
 <details>
   <summary>Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.</summary>
 
