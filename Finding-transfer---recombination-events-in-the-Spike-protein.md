@@ -12,7 +12,9 @@ The naive approach is to look for discrepancies between trees of two genes, I'll
 
 **Alternative approach**
 
-Another approach is as follows. Cluster the RdRp genes at some threshold, say 99%. For each RdRp cluster, make an MSA of the Spike protein and calculate all-vs-all distances. In each RdRp cluster, the Spikes will usually be closely related because the RdRdps are closely related. This means that the MSA will be better, and we can use a nt instead of a.a. alignment which eliminates the problem with HMM alignment errors. I'm not sure how to get the nt sequences; translated blast of contigs against protein database of known genes should work, it's a relatively small compute.
+I prefer clustering to trees because sequence errors disrupt at most two clusters (the one they should be in and the one they actually end up in), while they can disrupt many branches in a tree because with N sequences, N-1 of the distances are wrong, and this can cause arbitrarily many branching order errors (wrong topology, in the jargon).
+
+A clustering approach can be implemented as follows. Cluster the RdRp genes at some threshold, say 99%. For each RdRp cluster, make an MSA of the Spike protein and calculate all-vs-all distances. In each RdRp cluster, the Spikes will usually be closely related because the RdRdps are closely related. This means that the MSA will be better, and we can use a nt instead of a.a. alignment which eliminates the problem with HMM alignment errors. I'm not sure how to get the nt sequences; translated blast of contigs against protein database of known genes should work, it's a relatively small compute.
 
 The idea is to identify outliers -- if one spike has is an outlier relative to the rest of the cluster, then it is a candidate for further investigation to check if it is a sequence error or looks like a genuine event. 
 
