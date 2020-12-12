@@ -2,24 +2,31 @@
 
 Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "lovelywater".
 
-**Current Version**: v20200821
+**Current Version**: v201210
 
 ## Folder organization
 
 ```
 s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
-├── bam/              # .bam    : Aligned files
-├── contig/           # .fasta  : Assembled contig sequences (under dev)
-├── graph/            # .*      : graphs data from assembly (under dev)
+⦿ Common files
 ├── seq/              # Reference sequences used in data-releases      
-│   └─── cov3ma/
-│   └─── ... 
+│   └─── cov3ma/      # Nucleotide viral pangenome
+│   └─── protref5/    # Protein viral panproteome
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
 │   └─── README.md    # Search queries used to generate sra lists
+⦿ Nucleotide search files
+├── bam/              # .bam    : Aligned files
 ├── summary/          # .summary: Original alignment summaries (deprecated)  
-├── summary2/         # .summary: Alignment summaries  
+├── summary2/         # .summary: Alignment summaries
+⦿ Translated-nucleotide (protein) search files
+├── pro/              # .pro     : Translated-nucleotide alignments (diamond)
+├── psummary/         # .psummary: Protein
+⦿ Index Files
 ├ index.tsv           # Index file of completed SRA accessions
+├ pindex.tsv          # Index file of completed protein SRA accessions
+├ LICENSE.md          #
 └ README.md           # This README.md
+
 
 *Query Sets*
 ├ human               # Human (public) RNAseq and metagenomics
