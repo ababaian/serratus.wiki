@@ -1,8 +1,10 @@
-# s3://lovelywater: Serratus data-warehouse
-
-Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "lovelywater".
+# `s3://lovelywater/` : Serratus data-warehouse
 
 **Current Version**: v201210
+
+Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "_lovelywater_".
+
+Unstructured data and intermediate files are in the [Working Data Directories](Working-Data-Dir).
 
 ## Folder organization
 
