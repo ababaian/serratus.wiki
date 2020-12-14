@@ -45,7 +45,7 @@ cd ../..
 
 This will start up a t3.nano, build the AMI, and then terminate it.  Currently this takes about 2 minutes, which should cost well under a penny. The final line of STDOUT will be the region and AMI. Retain this information
 
-Current stable AMI: `us-east-1: ami-04c1625cf0bcb4159`
+Current stable AMI: `us-east-1: ami-01aa4fbd5cad1f0c1`
 
 ###  2) Build Serratus resources with Terraform
 
