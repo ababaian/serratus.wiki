@@ -21,7 +21,7 @@ Tsv fields are 1. query label, 2 reference label of top hit, 3. %id of semi-glob
 
 ## CVI benchmark results
 
-Trim result is correct if the overlap between the gold standard trim and tested trim is long enough. Results below are for minimum 50%, 75% and 90% overlap. There are four test+reference pairs made by CVI at 20%id, 50%id, 75%id and 90%id. N=number of test sequences, TP=number of trims with good overlap.
+Result is considered correct (a true positive) if the overlap between the gold standard trim and tested trim is long enough. Results below are for minimum 50%, 75% and 90% overlap. There are four test+reference pairs made by CVI at 20%id, 50%id, 75%id and 90%id. N=number of test sequences, TP=number of trims with good overlap.
 
 `=== minpctov=50 ===`   
 `20%id N=141, TP=129, TP=91.5%`   
