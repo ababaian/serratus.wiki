@@ -19,7 +19,7 @@ FASTA output is written to `-trimout`, tsv with coordinates is `-userout`.
 
 Tsv fields are 1. query label, 2 reference label of top hit, 3. %id of semi-global alignment, 4. one-based start coordinate of alignment in query, 5. one-based end coordinated of alignment in query.
 
-## CVI Benchmark results
+## CVI benchmark results
 
 Trim result is correct if the overlap between the gold standard trim and tested trim is long enough. Results below are for minimum 50%, 75% and 90% overlap. There are four test+reference pairs made by CVI at 20%id, 50%id, 75%id and 90%id. N=number of test sequences, TP=number of trims with good overlap.
 
