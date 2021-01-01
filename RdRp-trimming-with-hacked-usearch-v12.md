@@ -1,4 +1,4 @@
-Binary is here: [url_todo](https://github/serratus/TODO)
+Binary is here: [https://drive5.com/tmp/usearch12_trim](https://drive5.com/tmp/usearch12_trim)
 
 ## Usage
 
