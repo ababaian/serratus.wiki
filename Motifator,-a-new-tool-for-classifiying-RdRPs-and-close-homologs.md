@@ -20,7 +20,7 @@ All output options are optional. Fev is "field equals value" format, which is ta
 
 ## Description
 
-This is typical report output for a valid RdRP which illustrates what `motifator `is designed to do.
+This is typical report output for a valid RdRP which illustrates what `motifator` is designed to do.
 
 <pre>
 >A0A1L3KJH1_9VIRU/1426-1810
