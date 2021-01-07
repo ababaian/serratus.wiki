@@ -42,8 +42,6 @@ Score 52.3, high-confidence-RdRP: good-ABC-order.good-motif-spacing.high-PSSM-sc
 
 <pre>
 <b>N        N_RdRP   N_RT     Name                  Description</b>
-46876    0        14200    PF00078_RT1           PFAM RT
-12037    0        1        PF07727_RT2           PFAM RT
 795      682      0        PF00680_RdRP_1        PFAM RdRP
 397      367      0        PF00978_RdRP_2        PFAM RdRP
 205      194      0        PF00998_RdRP_3        PFAM RdRP
@@ -51,9 +49,11 @@ Score 52.3, high-confidence-RdRP: good-ABC-order.good-motif-spacing.high-PSSM-sc
 11       0        0        PF04197_Birn_RdRP     PFAM RdRP
 181      54       0        PF05919_MitoVir_RdRP  PFAM RdRP
 4        0        0        PF17501_Viral_RdRP_C  PFAM RdRP
-296536   0        49956    decoy                 Serratus decoy set for testing classifiers
 50       0        0        quenya.protref        Quenya
 14659    11679    0        rdrp1_DELTA           Serratus RdRP reference for search
+46876    0        14200    PF00078_RT1           PFAM RT
+12037    0        1        PF07727_RT2           PFAM RT
+296536   0        49956    decoy                 Serratus decoy set for testing classifiers
 </pre>
 
 N=nr sequences, N_RdRP=nr classified as high-confidence RdRP by `motifator`, N_RT=number classified as high-confidence RT.
