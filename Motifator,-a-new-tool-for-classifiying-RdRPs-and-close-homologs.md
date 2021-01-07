@@ -49,7 +49,7 @@ Score 52.3, high-confidence-RdRP: good-ABC-order.good-motif-spacing.high-PSSM-sc
 11       0        0        PF04197_Birn_RdRP     PFAM RdRP
 181      54       0        PF05919_MitoVir_RdRP  PFAM RdRP
 4        0        0        PF17501_Viral_RdRP_C  PFAM RdRP
-50       0        0        quenya.protref        Quenya
+50       0        0        quenya.protref        Quenya (1 medium-conf, 27 low-conf RdRP)
 14659    11679    0        rdrp1_DELTA           Serratus RdRP reference for search
 46876    0        14200    PF00078_RT1           PFAM RT
 12037    0        1        PF07727_RT2           PFAM RT
