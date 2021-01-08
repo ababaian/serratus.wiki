@@ -36,7 +36,7 @@ Score 52.3, high-confidence-RdRP: good-ABC-order.good-motif-spacing.high-PSSM-sc
 
 `Motifator` looks for the characteristic functional motifs called A, B and C in the catalytic "palm" of the RdRP domain. [Position Specific Scoring Matrices](https://en.wikipedia.org/wiki/Position_weight_matrix) (PSSMs) are used to search for the motifs. Additional evidence comes from the distances between the motifs. There are PSSMs for RdRP and for RT (reverse transcriptase). RT is an RdRP homolog which also has A, B and C motifs.
 
-`Motifator` reports a score which is the sum of PSSM log-odds scores minus a penalty if the A-B-C spacings are out of the typical range. If score>=25, the query is reported as RdRP or RT with high confidence (threshold determined by empirical testing).
+`Motifator` reports a score which is the sum of PSSM log-odds scores minus a penalty if the A-B-C spacings are out of the typical range. The query is reported as `high-confidence-RdRP` based on this score and other heuristics.
 
 ## Validation
 
