@@ -41,19 +41,20 @@ Score 52.3, high-confidence-RdRP: good-ABC-order.good-motif-spacing.high-PSSM-sc
 ## Validation
 
 <pre>
-<b>N        N_RdRP   N_RT     Name                  Description</b>
-795      682      0        PF00680_RdRP_1        PFAM RdRP
-397      367      0        PF00978_RdRP_2        PFAM RdRP
-205      194      0        PF00998_RdRP_3        PFAM RdRP
-216      192      0        PF02123_RdRP_4        PFAM RdRP
-11       0        0        PF04197_Birn_RdRP     PFAM RdRP
-181      54       0        PF05919_MitoVir_RdRP  PFAM RdRP
-4        0        0        PF17501_Viral_RdRP_C  PFAM RdRP
-50       0        0        quenya.protref        Quenya (1 medium-conf, 27 low-conf RdRP)
-14659    11679    0        rdrp1_DELTA           Serratus RdRP reference for search
-46876    0        14200    PF00078_RT1           PFAM RT
-12037    0        1        PF07727_RT2           PFAM RT
-296536   0        49956    decoy                 Serratus decoy set for testing classifiers
+<b>                Name       N  N_RdRP   N_RT  Description</b>
+      PF00680_RdRP_1     795     765      0     PFAM RdRP_1
+      PF00978_RdRP_2     397     369      0     PFAM RdRP_2
+      PF00998_RdRP_3     205     196      0     PFAM RdRP_3
+      PF02123_RdRP_4     216     193      0     PFAM RdRP_4
+   PF04197_Birn_RdRP      11       0      0     RdRP Birna_RdRP
+PF05919_MitoVir_RdRP     181      57      0     PF05919_MitoVir_RdRP
+PF17501_Viral_RdRP_C       4       0      0     PFAM Viral_RdRP_C
+         rdrp1_DELTA   14659   12507      0     Serratus RdRP query
+           Flavi_NS5      14       8      0     PFAM Flavi RdRP
+      quenya.protref      50      21      0     Quenya proteins
+         PF00078_RT1   46876       4  20351     PFAM RVT_1 (RT)
+         PF07727_RT2   12037       0     10     PFAM RVT_2 (RT)
+          gitb-decoy  296536       0  50732     Curated non-RdRP
 </pre>
 
 N=nr sequences, N_RdRP=nr classified as high-confidence RdRP by `motifator`, N_RT=number classified as high-confidence RT.
