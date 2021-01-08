@@ -41,7 +41,7 @@ Score 52.3, high-confidence-RdRP: good-ABC-order.good-motif-spacing.high-PSSM-sc
 ## Validation
 
 <pre>
-<b>                Name       N  N_RdRP   N_RT  Description</b>
+<b>                Name       N  N_RdRP   N_RT     Description</b>
       PF00680_RdRP_1     795     765      0     PFAM RdRP_1
       PF00978_RdRP_2     397     369      0     PFAM RdRP_2
       PF00998_RdRP_3     205     196      0     PFAM RdRP_3
