@@ -15,7 +15,7 @@ Data can be explored by three main "keys";
 ### 1 - `Family` Level
 
 <details>
-  <summary> **[expand]** Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.</summary>
+  <summary> **{expand}** Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.</summary>
 
   
 This search can be sub-set to return matches of varying nucleotide identity to reference sequences and based on score function. In brief, the score function is proportional to how many 'bins' of the pan-genome contain aligned reads. 
@@ -40,7 +40,7 @@ See Also: [Case Study Kenya Virome - SRR4255944](Kenya-Virome)
 ### 2 - `GenBank` Level
 
 <details>
-  <summary> **(expand)** Return all SRA Runs containing reads mapped to a specific viral sequence included in the `cov3ma` pangenome.</summary>
+  <summary> **{expand}** Return all SRA Runs containing reads mapped to a specific viral sequence included in the `cov3ma` pangenome.</summary>
 
   
 When you're seeking high-confidence matches (Score 80-100) this is a good way to identify relevant libraries.
@@ -56,7 +56,7 @@ See Also: [Sources of Error - Leaky Alignments](Sources-of-Error#leaky-alignment
 ### 3 - `SRA Run Accession` Level
 
 <details>
-  <summary> **(expand)** Return the complete viral summary report for a single SRA Run.</summary>
+  <summary> **{expand}** Return the complete viral summary report for a single SRA Run.</summary>
 
 
 Both `Family` and `GenBank` searches ultimately link to individual SRA Run viral reports. This provides the richest data to infer on-target / off-target matches and an interface to view alignments directly for rapid 'validation'.
