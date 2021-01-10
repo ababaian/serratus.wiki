@@ -15,7 +15,7 @@ Data can be explored by three main "keys";
 ### 1 - `Family` Level
 
 <details>
-  <summary> **(expand** Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.</summary>
+  <summary> **[expand]** Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.</summary>
 
   
 This search can be sub-set to return matches of varying nucleotide identity to reference sequences and based on score function. In brief, the score function is proportional to how many 'bins' of the pan-genome contain aligned reads. 
