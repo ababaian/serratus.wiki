@@ -12,7 +12,7 @@ Clustering avoids a requirement that the entire set is globally alignable. Close
 
 ## Clustering criteria and thresholds
 
-Based on our experience so far, I think we should use single-linkage clustering with 50%id threshold (family-like) at top level, then UCLUST with 75% (genus-like) and 90% (species levels) within the top-level clusters.
+Based on our experience so far, I think we should use single-linkage clustering with 50%id threshold (family-like) at top level, then UCLUST with 75% (genus-like) and 90% (species-like) within the top-level clusters.
 
 ## No monkey business
 
