@@ -121,4 +121,4 @@ Monitor the performance and throughput of the cluster with the Grafana interface
 
 ### Example
 - Example run template is here: [Run template](../blob/master/notebook/200401_Run_template.ipynb)
-- Example run with data is here: [Phase 1 clean-up Run](../blob/master/notebook/https://github.com/ababaian/serratus/blob/master/notebook/200612_Run_Phase1_Cleanup.ipynb)
+- Example run with data is here: [Phase 1 clean-up Run](https://github.com/ababaian/serratus/blob/master/notebook/200612_Run_Phase1_Cleanup.ipynb)
