@@ -20,7 +20,7 @@ It is natural to consider adjusting the OTUs to improve agreement with taxonomy,
 
 ## Cluster identifiers
 
-Each cluster will be named Fnnn.Gnnn.Snnn where nnn's are integer values for the family-like, Genus-like and Species-like levels. Gnnn and Snnn will be globally unique rather than unique within its parent cluster so that we can talk about species-like cluster S without having to give F and G.   
+Each cluster will be named Fnnn.Gnnn.Snnn where nnn's are integer values for the family-like, Genus-like and Species-like levels. Gnnn and Snnn will be globally unique rather than unique within its parent cluster so that we can talk about species-like cluster S123 without having to give F and G numbers.   
 
 Connection to taxonomy is provided by files specifying which named taxa fall into each cluster. Taxon names are not included in the cluster identifiers.
 
