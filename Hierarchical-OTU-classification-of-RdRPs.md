@@ -20,10 +20,10 @@ It is natural to consider adjusting the OTUs to improve agreement with taxonomy,
 
 ## Cluster identifiers
 
-Each cluster will be named F.G.S where F, G and S are integer values for the family-like, Genus-like and Species-like levels. G and S will be globally unique rather than unique within its parent cluster so that we can talk about species-like cluster S without having to give F and G.   
+Each cluster will be named Fnnn.Gnnn.Snnn where nnn's are integer values for the family-like, Genus-like and Species-like levels. Gnnn and Snnn will be globally unique rather than unique within its parent cluster so that we can talk about species-like cluster S without having to give F and G.   
 
 Connection to taxonomy is provided by files specifying which named taxa fall into each cluster. Taxon names are not included in the cluster identifiers.
 
 ## Conclusions
 
-Keep it simple and transparently not an attempt to make a phylogeny. Use single-linkage clustering at 50%, then sub-divide by UCLUST at 75% and 90% to define a three-tier hierarchy. OTU identifiers are three integers F.G.S.
+Keep it simple and transparently not an attempt to make a phylogeny. Use single-linkage clustering at 50%, then sub-divide by UCLUST at 75% and 90% to define a three-tier hierarchy. OTU identifiers are three integers Fnnn.Gnnn.Snnn.
