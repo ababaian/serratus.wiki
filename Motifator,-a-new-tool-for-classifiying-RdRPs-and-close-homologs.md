@@ -18,7 +18,7 @@ Query is an amino acid sequence. Output files are:
 ` -trim_fastaout trim.fa`   
 ` -motifs_fastaout motifs.fa`   
 
-All output options are optional. Fev is "field equals value" format, which is tabbed text with fields such as `qlen=10`. Trimmed output is the segment from the beginning of motif A to the end of motif C (or C..A if the domain is permuted). Motifs output is the three motifs in canonical A, B, C order separated by xxx. By default, FASTA output is written if the query is predicted to be RdRP. If `-hionly` is specified, only high-confidence predictions are written, with `medhionly` only medium- and high-confidence predictions are written.
+All output options are optional. Fev is "field equals value" format, which is tabbed text with fields such as `qlen=10`. Trimmed output is the segment from the beginning of motif A to the end of motif C (or C..A if the domain is permuted). Motifs output is the three motifs in canonical A, B, C order separated by xxx. By default, FASTA output is written if the query is predicted to be RdRP. If `-hionly` is specified, only high-confidence predictions are written, with `-medhionly` only medium- and high-confidence predictions are written.
 
 ## Description
 
