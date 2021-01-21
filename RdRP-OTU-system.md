@@ -43,7 +43,7 @@ The gold RdRP set our best set of high-confidence knowns, trimmmed to A+C. An Rd
 
 The sources for gold v0.1 are described next, in decreasing priority order. Representative sequences are chosen in this order.
 
-### UniProt
+### uniprot
 
 Proteins annotated by UniProt as RdRP. As with rdrp1, these are assumed to be monkey-curated and motifator is used to trim; any sequence predicted as RdRP with low-, medium- or high-confidence and intact ABC is included.
 
