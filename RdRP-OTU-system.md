@@ -68,15 +68,15 @@ Gold is constructed from the above sources, giving a set of unique trimming RdRP
 
 OTU system will be versioned by date. If multiple versions are posted on the same dat, then letters a, b... will be appended to the date.
 
-https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.fa
-https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.tsv
-https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/acc_table.tsv
+[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.fa](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.fa)   
+[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.tsv](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.tsv)   
+[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/acc_table.tsv](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/acc_table.tsv)   
 
 ### otus.fa
 
 FASTA file with unique Gold sequences trimmed to A+C. Typical label is:
 
->u23 f123.g456.s6789 taxon:2585030
+`>u23 f123.g456.s6789 taxon:2585030`
 
 Here, u, f, g and s are the unique, family-like, genus-like and species-like integer identifiers and taxon is the NCBI TaxID.
 
