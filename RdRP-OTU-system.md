@@ -65,7 +65,7 @@ This is a complete (?) set of viral nucleotide sequences downloaded from GenBank
 
 ## Bronze RdRPs
 
-Not yet constructed, and might not be needed. These will be medium- and low-confidence RdRPs from gb241 plus other non-curated sources we can find, e.g. motifator search of 6-frame translation of full-length nt virus genomes.
+Not yet constructed, and might not be needed. These could include low-confidence RdRPs from gb241 plus other non-curated sources.
 
 ## OTU clustering
 
