@@ -11,7 +11,7 @@ We need a hierarchical classification of RdRPs to organize known Riboviruses and
 
 Identifying a set of "known" RdRPs is not straightforward because there is no curated RdRP database analogous to [SILVA](https://www.arb-silva.de/) for 16S and it is not trivial to extract RdRPs from GenBank due to inconsistent terminology and missing annotations. In practice, we must use sequence-based searches (diamond, motifator...) to identify RdRPs in GenBank from full-length nucleotide genomes and in translated viral ORFs and CDSs. With sequence search, there is a continuous spectrum from high confidence to low confidence and below; this must be addressed by setting thresholds which are necessarily somewhat arbitrary.   
 
-If a sequence is present only in a viral genome which is not annotated but is a low-confidence-RdRP according to motifator, is it "known"? This could be argued both ways. For claims in a paper, we must be conservative so we will not claim it as novel. There is a spectrum from "clearly known" through "arguable" to "clearly novel assuming comprehensive due diligence in finding RdRPs in GenBank".   
+If a sequence is present only in a segment of a viral genome which is not annotated but is a high-confidence-RdRP according to motifator, is it a "known" RdRP? This could be argued both ways. For claims in a paper, we must be conservative so we will not claim it as novel. There is a spectrum from "clearly known" through "arguable" to "clearly novel assuming comprehensive due diligence in finding RdRPs in GenBank".   
 
 We should make our best effort collect known RdRPs and assign them to at least two bins: (1) high-confidence ("gold") and (2) other ("bronze", because silver sounds too good).   
 
