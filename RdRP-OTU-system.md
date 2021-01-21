@@ -41,7 +41,7 @@ Manual trimming can be used in anomalous cases such as unusual permuated domains
 
 The gold RdRP set our best set of high-confidence knowns, trimmmed to A+C. An RdRP fragment missing one or more motifs is operationally considered to be unknown. A claim of novelty is reasonable if we find the ABC segment for such a fragment. Each gold sequence is distinct; if duplicates are found in different sources these are noted in an annotation file.   
 
-The sources for gold v0.1 are described next, in decreasing priority order. Representative sequences are chosen in this order.
+The sources for gold are described next, in decreasing priority order. Representative sequences are chosen in this order.
 
 ### uniprot
 
