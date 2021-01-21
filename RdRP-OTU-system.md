@@ -1,9 +1,8 @@
 ## Current release
 
-
-[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.fa](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.fa)   
-[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.tsv](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/otus.tsv)   
-[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/acc_table.tsv](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2020-01-20/acc_table.tsv)   
+`s3://serratus-public/rce/rdrp_otus/2021-01-21/uniques.fa`   
+`s3://serratus-public/rce/rdrp_otus/2021-01-21/otus.tsv`   
+`s3://serratus-public/rce/rdrp_otus/2021-01-21/taxon.tsv`   
 
 ## Motivation and guiding principles
 
@@ -29,9 +28,9 @@ Raffy looks to work well, but it's more complicated and more difficult to use th
 
 Motifator has excellent specificity for RdRP, good sensitivity, and locates an informative marker segment (A+C). Therefore, motifator is used as the automated method for identifying RdRPs in uncurated sequences.
 
-## RdRP trimming to A+C region
+## RdRP trimming to palm segment
 
-Notation: A+C is the maximal segment containing both A and C motifs. AxBxC is a sequence containg A, B and C motifs in canonical order, separated by xxx.
+The "palm segment" is the minimal sequence containing all three motifs A, B and C.
 
 Possible methods include glocal alignment to a pre-trimmed reference such as the Wolf original sequences (before permutation hacking), and Motifator. Glocal has the problem that permutations must be identified, otherwise the trim boundaries may be quite wrong, e.g. when the closest known species has a different order of motifs. Motifator is therefore preferred as the automated method.
 
@@ -39,7 +38,7 @@ Manual trimming can be used in anomalous cases such as unusual permuated domains
 
 ## Gold RdRPs
 
-The gold RdRP set our best set of high-confidence knowns, trimmed to A+C. An RdRP fragment missing one or more motifs is operationally considered to be unknown. A claim of novelty is reasonable if we find the ABC segment for such a fragment. Each gold sequence is distinct; if duplicates are found in different sources these are noted in an annotation file.   
+The gold RdRP set our best set of high-confidence knowns, trimmed to the palm segment. An RdRP fragment missing one or more motifs is operationally considered to be unknown. A claim of novelty is reasonable if we find the ABC segment for such a fragment. Each gold sequence is distinct; if duplicates are found in different sources these are noted in an annotation file.   
 
 The sources for gold are described next. There is no priority ordering for clustering because representative sequences are assigned new labels which are not based on database accessions. If the original accession(s) for a given unique sequence are required, then can be determined from the accession table. However, sources are treated differently depending on whether or not they are considered to be curated sets of RdRPs.
 
@@ -71,45 +70,33 @@ Not yet constructed, and might not be needed. These could include low-confidence
 
 Gold is constructed from the above sources, giving a set of unique trimed RdRP sequences. OTUs are constructed from these by UCLUST at species-like, genus-like and family-like thresholds (90%, 75% and 40%). At each stage (uniques, 90, 75, 40), input to UCLUST is the centroids from the previous stage.
 
+## 
+
 ## Files and directories
 
 OTU system is versioned by date. If multiple versions are posted on the same dat, then letters a, b... will be appended to the date.
 
-### otus.fa
+### unqiues.fa
 
 FASTA file with unique Gold sequences trimmed to A+C. Typical label is:
 
-`>u23 f123.g456.s6789 taxon:2585030`
+`>U23 f123.g456.s6789`
 
-Here, u, f, g and s are the unique, family-like, genus-like and species-like integer identifiers and taxon is the NCBI TaxID.
+Here, U, f, g and s are the unique, family-like, genus-like and species-like integer identifiers. If this unique is the centroid for a higher cluster, the letter is given in upper-case, e.g. U23 f123.g456.S6789 is a species centroid.
 
 ### otus.tsv
 
 Tab-separated file with the following fields:   
 
-1. Accession. May be from GenBank, UniProt or some other database. The database can probably be distinguished from the identifier, but there is no systematic way to do this.
-
-2. Unique integer (100% identity cluster number).   
-
-3. Species-like integer (90% identity cluster number).   
-
-4. Genus-like integer (75% identity cluster number).   
-
-5. Family-like integer (40% identity cluster number).   
-
-6. NCBI TaxID.   
-
-7. Scientific name.   
-
-8. String with all taxonomy ranks.   
-
-### acc_table.tsv
-
-Accession table. Tab-separated text with one line for every accession in the input sets. The accession is the first field. This enables any input sequence to be mapped to a unique Gold or to the discard pile.
+1=Accession, 2=Source, 3=U, 4=S, 5=G, 6=S, 7=F, 8=taxon.
 
 ## Update procedure
 
 Once an OTU system is in production, it should be stable so that a given query sequence will be assigned to the same OTU. To maintain a stable reference, new gold sequences will be added as follows. All new sequences that do not match otus.fa at 90% identity are collected in new.fa. The unique sequences in new.fa are identified as new.uniques.fa; each of these receives a new unique integer identifier (u). These are clustered at 90% identity, giving centroids new.id90.fa which are assigned new species-like identifiers (s). Then, new.id90.fa is clustered at 75% giving centroids new.id75.fa with new g identifiers, and new.id75.fa is clustered at 40% giving centroids new.id40.fa each of which is assigned a new f identifier. 
+
+## Wildcards
+
+Sequences with more than ten Xs are discarded. We need to keep sequences with Xs in the gold set because otherwise we might claim a novel RdRP which is actually known except for a few Xs.
 
 ## Classifying novel RdRPs from Serratus
 
