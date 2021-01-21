@@ -22,11 +22,11 @@ The "bronze" bin could contain RdRPs which are not known with high-confidence, b
 
 Possible methods include PFAM HMMs, diamond against a trusted reference, motifator, and Raffy (a random forest classifier combining inputs from diamond and motifator).   
 
-With HMMs and diamond, there are a few drawbacks. E-value is a measure of sequence similarity, but sequence similarity does not necessarily imply homology, and homology does not necessarily imply RdRP function (e.g., RTs are homologs with a different function). With diamond, we have seen that E-value < 1e-6 is a good classifier but for HMMs we haven't investigated this systematically. Also, the PFAM domains have varying overlaps with the A+C region we want to use as a marker.    
+With HMMs and diamond, there are a few drawbacks. E-value is a measure of sequence similarity, but sequence similarity does not necessarily imply homology, and homology does not necessarily imply RdRP function (e.g., RTs are homologs with a different function). With diamond, we have seen that E-value < 1e-6 is a good classifier but for HMMs we haven't investigated this systematically. Also, the PFAM domains have varying overlaps with the palm segment that we want to use as a marker.    
 
 Raffy looks to work well, but it's more complicated and more difficult to use than motifator, and I see no compelling advantage to using it.   
 
-Motifator has excellent specificity for RdRP, good sensitivity, and locates an informative marker segment (A+C). Therefore, motifator is used as the automated method for identifying RdRPs in uncurated sequences.
+Motifator has excellent specificity for RdRP, good sensitivity, and reliably locates the palm segment boundaries. Therefore, motifator is used as the automated method for identifying RdRPs in uncurated sequences.
 
 ## RdRP trimming to palm segment
 
@@ -78,7 +78,7 @@ OTU system is versioned by date. If multiple versions are posted on the same dat
 
 ### unqiues.fa
 
-FASTA file with unique Gold sequences trimmed to A+C. Typical label is:
+FASTA file with unique Gold sequences trimmed to palm segment. Typical label is:
 
 `>U23 f123.g456.s6789`
 
