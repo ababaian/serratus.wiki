@@ -13,7 +13,7 @@ Identifying a set of "known" RdRPs is not straightforward because there is no cu
 
 If a sequence is present only in a segment of a viral genome which is not annotated but is a high-confidence-RdRP according to motifator, is it a "known" RdRP? This could be argued both ways. For claims in a paper, we must be conservative so we will not claim it as novel. There is a spectrum from "clearly known" through "arguable" to "clearly novel assuming comprehensive due diligence in finding RdRPs in GenBank".   
 
-We should make our best effort collect known RdRPs and assign them to at least two bins: (1) high-confidence ("gold") and (2) other ("bronze", because silver sounds too good).   
+We should make our best effort to collect high-confidence RdRPs ("gold") and perhaps also lower-confidence RdRPs ("bronze", because silver sounds too good).   
 
 Gold sequences will be the foundation for classifying assembled RdRPs.  
 
