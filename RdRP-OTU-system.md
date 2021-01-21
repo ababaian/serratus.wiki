@@ -45,15 +45,15 @@ The sources for gold are described next. There is no priority ordering for clust
 
 ### uniprot
 
-Proteins annotated by UniProt as RdRP. As with rdrp1, these are assumed to be monkey-curated and motifator is used to trim; any sequence predicted as RdRP with low-, medium- or high-confidence and intact ABC is included.
+Proteins annotated by UniProt as RdRP. These are assumed to be curated; any sequence predicted as RdRP with low- or high-confidence by motifator is included.
 
 ### rdrp1
 
-The current Serratus query from AB. I am assuming this was monkey-curated and all sequences can be considered high-confidence RdRP. These sequences are trimmed by motifator as for UniProt. Here, the manual curation trumps the motifator classification.
+The current Serratus query from AB. I am assuming this was monkey-curated; all motifator hits are included.
 
 ### wolf20
 
-RdRPs from Koonin paper (from AB). Considered to be curated, so all motifator hits are included.
+RdRPs from Koonin paper (from AB). Considered to be curated; all motifator hits are included.
 
 ### gb241_aa
 
@@ -61,7 +61,7 @@ This is a complete (?) set of viral ORFs from GenBank from AB. I don't know exac
 
 ### gb241_nt
 
-This is a complete (?) set of viral nucleotide sequences downloaded from GenBank by AB. From these, only high-confidence motifator predictions are included.
+This is a complete (?) set of viral nucleotide sequences downloaded from GenBank by AB. From these, only high-confidence motifator hits are included.
 
 ## Bronze RdRPs
 
