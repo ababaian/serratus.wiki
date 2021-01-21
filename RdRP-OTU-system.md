@@ -80,9 +80,9 @@ OTU system is versioned by date. If multiple versions are posted on the same dat
 
 FASTA file with unique Gold sequences trimmed to palm segment. Typical label is:
 
-`>U23 f123.g456.s6789`
+`>U23 s6789.g456.f123`
 
-Here, U, f, g and s are the unique, family-like, genus-like and species-like integer identifiers. If this unique is the centroid for a higher cluster, the letter is given in upper-case, e.g. U23 f123.g456.S6789 is a species centroid.
+Here, U, s, g and f are the unique, family-like, genus-like and species-like integer identifiers. If this unique is the centroid for a higher cluster, the letter is given in upper-case, e.g. U23 S6789.g456.f123. is a species centroid.
 
 ### otus.tsv
 
