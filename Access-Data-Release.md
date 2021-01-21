@@ -81,6 +81,10 @@ You can then navigate to a relevant accession such as "EU769558.1" and directly 
 
 ![IGV screenshot](img/Frank_igv_2.png)
 
+## `.mfc` files
+
+FASTA assemblies are compressed using [MFCompress](https://bioinformatics.ua.pt/software/mfcompress/).
+
 ### README Mirror
 - Primary README: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
 - S3 mirror: `s3://lovelywater/README.md`
