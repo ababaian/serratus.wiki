@@ -90,6 +90,12 @@ Tab-separated file with the following fields:
 
 1=Accession, 2=Source, 3=U, 4=S, 5=G, 6=S, 7=F, 8=taxon.
 
+### taxon.tsv
+
+Tab-separated file with the following fields:   
+
+1=taxon, 2=taxonomy string with ranks and clade names.
+
 ## Update procedure
 
 Once an OTU system is in production, it should be stable so that a given query sequence will be assigned to the same OTU. To maintain a stable reference, new gold sequences will be added as follows. All new sequences that do not match otus.fa at 90% identity are collected in new.fa. The unique sequences in new.fa are identified as new.uniques.fa; each of these receives a new unique integer identifier (u). These are clustered at 90% identity, giving centroids new.id90.fa which are assigned new species-like identifiers (s). Then, new.id90.fa is clustered at 75% giving centroids new.id75.fa with new g identifiers, and new.id75.fa is clustered at 40% giving centroids new.id40.fa each of which is assigned a new f identifier. 
