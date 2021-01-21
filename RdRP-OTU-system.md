@@ -39,7 +39,7 @@ Manual trimming can be used in anomalous cases such as unusual permuated domains
 
 ## Gold RdRPs
 
-The gold RdRP set our best set of high-confidence knowns, trimmmed to A+C. An RdRP fragment missing one or more motifs is operationally considered to be unknown. A claim of novelty is reasonable if we find the ABC segment for such a fragment. Each gold sequence is distinct; if duplicates are found in different sources these are noted in an annotation file.   
+The gold RdRP set our best set of high-confidence knowns, trimmed to A+C. An RdRP fragment missing one or more motifs is operationally considered to be unknown. A claim of novelty is reasonable if we find the ABC segment for such a fragment. Each gold sequence is distinct; if duplicates are found in different sources these are noted in an annotation file.   
 
 The sources for gold are described next. There is no priority ordering for clustering because representative sequences are assigned new labels which are not based on database accessions. If the original accession(s) for a given unique sequence are required, then can be determined from the accession table. However, sources are treated differently depending on whether or not they are considered to be curated sets of RdRPs.
 
@@ -69,7 +69,7 @@ Not yet constructed, and might not be needed. These could include low-confidence
 
 ## OTU clustering
 
-Gold is constructed from the above sources, giving a set of unique trimming RdRP sequences. OTUs are constructed from these by UCLUST at species-like, genus-like and family-like thresholds (90%, 75% and 40%). At each stage (uniques, 90, 75, 40), input to UCLUST is the centroids from the previous stage.
+Gold is constructed from the above sources, giving a set of unique trimed RdRP sequences. OTUs are constructed from these by UCLUST at species-like, genus-like and family-like thresholds (90%, 75% and 40%). At each stage (uniques, 90, 75, 40), input to UCLUST is the centroids from the previous stage.
 
 ## Files and directories
 
