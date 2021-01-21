@@ -106,4 +106,4 @@ Sequences with more than ten Xs are discarded. We need to keep sequences with Xs
 
 ## Classifying novel RdRPs from Serratus
 
-We will treat assemblies using the update procedure and ask how many new species-like (genus-like, family-like) OTUs were discovered. An alternative would be to build a new set of OTUs from scratch, but I like the update strategy better because I think it gives a fairer measure of how much new stuff we found. If we re-create OTUs from scratch, there will be fewer Serratus-only OTUs.
+We will process assemblies using the update procedure and ask how many new species-like (genus-like, family-like) OTUs were discovered. An alternative would be to build a new set of OTUs from scratch, but I like the update strategy better because I think it gives a fairer measure of how much new stuff we found. If we re-create OTUs from scratch, there will be fewer Serratus-only OTUs.
