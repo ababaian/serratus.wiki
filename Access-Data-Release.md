@@ -48,10 +48,7 @@ All folders are flat, with files named `{sra_accession}.{ext}`
 
 For example, the SRA library `SRA123456` processed in the 'viro' query will have the files:
 - s3://lovelywater/bam/SRA123456.bam
-- s3://lovelywater/contig/SRA123456.fa
 - s3://lovelywater/summary/SRA123456.summary
-and will be contained in it's experiment objects such as
-- s3://lovelywater/R/viro.Rdata
 
 ## Accessing Data
 
@@ -79,7 +76,7 @@ IGV Stream Alignment: `File` --> `Load from URL` --> `https://lovelywater.s3.ama
 
 You can then navigate to a relevant accession such as "EU769558.1" and directly vizualize read alignments.
 
-![IGV screenshot](img/Frank_igv_2.png)
+![IGV screenshot](img/Frank_igv2.png)
 
 ## `.mfc` files
 
