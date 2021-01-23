@@ -75,3 +75,21 @@ PF17501_Viral_RdRP_C       4       0    0        PFAM Viral_RdRP_C
 </pre>
 
 N=nr sequences, Nhi, Nlo=nr classified as high-, low-confidence RdRP by `motifator`.
+
+## Example
+
+```
+# Download binary (x86)
+wget https://serratus-public.s3.amazonaws.com/rce/motifator/bin/motifator1.1.1109
+mv motifator* motifator; chmod 755 motifator
+
+# Run Motifator with outputs
+INPUT='ERR2756788.cs.fa'
+OUTNAME='frank'
+
+./motifator -search_rdrp $INPUT -hionly \
+  -report $OUTNAME.txt \
+  -fevout $OUTNAME.fev \
+  -trim_fastaout $OUTNAME.trim.fa \
+  -motifs_fastaout $OUTNAME.motifs.fa
+```
