@@ -2,7 +2,7 @@
 
 Changes in v1.1 compared to 1.0 are **noted in bold text**.
 
-Binary: `s3://serratus-public/rce/motifator/bin/motifator1.1.1108`
+Binary: `s3://serratus-public/rce/motifator/bin/motifator1.1.1109`
 
 **A model file is no longer needed; model parameters are compiled into the binary**.
 
