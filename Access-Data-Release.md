@@ -82,6 +82,16 @@ You can then navigate to a relevant accession such as "EU769558.1" and directly 
 
 FASTA assemblies are compressed using [MFCompress](https://bioinformatics.ua.pt/software/mfcompress/).
 
+```
+# Quick install (linux 64bit)
+wget http://sweet.ua.pt/ap/software/mfcompress/MFCompress-linux64-1.01.tgz
+tar -xvf MFCompress-linux64-1.01.tgz
+cp MFC*/MFC* ./; rm -rf MFCompress-linux64-1.01
+
+# Decompress
+MFCompressD SRR01234.fa.mfc
+```
+
 ### README Mirror
 - Primary README: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
 - S3 mirror: `s3://lovelywater/README.md`
