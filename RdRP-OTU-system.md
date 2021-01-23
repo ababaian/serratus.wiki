@@ -1,8 +1,6 @@
 ## Current release
 
-`s3://serratus-public/rce/rdrp_otus/2021-01-21/uniques.fa`   
-`s3://serratus-public/rce/rdrp_otus/2021-01-21/otus.tsv`   
-`s3://serratus-public/rce/rdrp_otus/2021-01-21/taxon.tsv`   
+`s3://serratus-public/rce/rdrp_otus/2021-01-22/`   
 
 ## Motivation and guiding principles
 
