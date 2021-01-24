@@ -18,6 +18,7 @@
 
 - **[Overview & Navigation](Serratus-Explorer)**
    - [Case Study: Kenya Virome](Kenya-Virome)
+   - [Case Study: Camaroon Gut Coronavirus](camaroon-gut)
 
 ### Usage
 - **[[Running Serratus]]**
