@@ -28,7 +28,9 @@ Motifator has excellent specificity for RdRP, good sensitivity, and reliably loc
 
 ## RdRP trimming to palm segment
 
-The "palm segment" is the minimal segment containing all three motifs A, B and C. Typically, the order is ABC in which case the palm segment extends from the first letter in A to the last letter in C. If the domain is permuted to CAB, then the segment extends from the first letter in C to the last letter in B; similarly for other permutations.
+![Motif A B C in polio RdRP structure](img/polio_abc.png)
+
+The "palm segment" is the minimal segment containing all three motifs A, B and C forming the structurally conserved catalytic core of the enzyme. Typically, the linear order is ABC in which case the palm segment extends from the first letter in A to the last letter in C. If the domain is permuted to CAB, then the segment extends from the first letter in C to the last letter in B; similarly for other permutations.
 
 Possible methods include glocal alignment to a pre-trimmed reference such as the Wolf original sequences (before permutation hacking), and Motifator. Glocal has the problem that permutations must be identified, otherwise the trim boundaries may be quite wrong, e.g. when the closest known species has a different order of motifs. Motifator is therefore preferred as the automated method.
 
