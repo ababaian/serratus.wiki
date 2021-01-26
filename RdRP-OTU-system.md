@@ -1,6 +1,6 @@
 ## Current release
 
-`s3://serratus-public/rce/rdrp_otus/2021-01-22/`   
+[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2021-01-25/otus-2021-01-25.tar.gz](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2021-01-25/otus-2021-01-25.tar.gz)
 
 ## Motivation and guiding principles
 
@@ -72,27 +72,7 @@ Gold is constructed from the above sources, giving a set of unique trimed RdRP s
 
 ## Files and directories
 
-OTU system is versioned by date. If multiple versions are posted on the same dat, then letters a, b... will be appended to the date.
-
-### unqiues.fa
-
-FASTA file with unique Gold sequences trimmed to palm segment. Typical label is:
-
-`>U23 s6789.g456.f123`
-
-Here, U, s, g and f are the unique, family-like, genus-like and species-like integer identifiers. If this unique is the centroid for a higher cluster, the letter is given in upper-case, e.g. U23 S6789.g456.f123. is a species centroid.
-
-### otus.tsv
-
-Tab-separated file with the following fields:   
-
-1=Accession, 2=Source, 3=U, 4=S, 5=G, 6=S, 7=F, 8=taxon.
-
-### taxon.tsv
-
-Tab-separated file with the following fields:   
-
-1=taxon, 2=taxonomy string with ranks and clade names.
+Not currently documented, mostly self-explanatory.
 
 ## Update procedure
 
@@ -101,7 +81,3 @@ Once an OTU system is in production, it should be stable so that a given query s
 ## Wildcards
 
 Sequences with more than ten Xs are discarded. We need to keep sequences with Xs in the gold set because otherwise we might claim a novel RdRP which is actually known except for a few Xs.
-
-## Classifying novel RdRPs from Serratus
-
-We will process assemblies using the update procedure and ask how many new species-like (genus-like, family-like) OTUs were discovered. An alternative would be to build a new set of OTUs from scratch, but I like the update strategy better because I think it gives a fairer measure of how much new stuff we found. If we re-create OTUs from scratch, there will be fewer Serratus-only OTUs.
