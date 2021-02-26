@@ -25,6 +25,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
     - **biosample_geo_coordinates**: all from **biosample** with x/y coordinates combined with **biosample_geocode**
     - **srarun**: metadata for all SRA run accessions in the Serratus search space
     - **srarun_geo_coordinates**: all from **srarun** with x/y coordinates from **biosample_geo_coordinates**
+- **rdrp_pos**: uploaded from Artem's rdrp_pos.csv
 
 ## Creating Users
 
@@ -101,6 +102,8 @@ CREATE INDEX nsequence_genbank_id_score_index ON nsequence (genbank_id, score);
 
 CREATE INDEX biosample_geo_coordinates_biosample_id_index ON biosample_geo_coordinates (biosample_id);
 CREATE INDEX srarun_geo_coordinates_sra_id_index ON srarun_geo_coordinates (sra_id);
+
+CREATE INDEX rdrp_pos_sra_id_index ON rdrp_pos (sra_id);
 ```
 
 ## Creating a Public Instance
