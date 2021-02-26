@@ -53,8 +53,8 @@ To measure this precicely for the paper, we "tag" the entire Serratus pipeline w
 
 We complete our first major data release and wrap up the nucleotide search phase of the project. At the end of the month we develop the `diamond` translated-nucleotide implementation of Serratus and begin performing pilot runs with that.
 
-- [Mass analysis I)(https://github.com/ababaian/serratus/blob/master/notebook/200613_Run_Push_for_1M.ipynb)
-- [Mass analysis II)(https://github.com/ababaian/serratus/blob/master/notebook/200620_Run_Push_for_1M_again.ipynb)
+- [Mass analysis I](https://github.com/ababaian/serratus/blob/master/notebook/200613_Run_Push_for_1M.ipynb)
+- [Mass analysis II](https://github.com/ababaian/serratus/blob/master/notebook/200620_Run_Push_for_1M_again.ipynb)
 
 Total: $50,187.26
 
@@ -76,7 +76,7 @@ Total: $45,440.30
 
 ![august](img/budget/2020-08.png)
 
-The [Serratus Preprint)(https://www.biorxiv.org/content/10.1101/2020.08.07.241729v1) goes live!! There is a lull post submission as everyone rests. S3 storage costs and the RDS database now tick away at $120 per day ($3,600 / month). This took longer then I care to admit to realize/piece together.
+The [Serratus Preprint](https://www.biorxiv.org/content/10.1101/2020.08.07.241729v1) goes live!! There is a lull post submission as everyone rests. S3 storage costs and the RDS database now tick away at $120 per day ($3,600 / month). This took longer then I care to admit to realize/piece together.
 
 We run some minor analyses in this time, at the end of the month we begin an updated translated-protein search and start digging into the data (on local machines), making sense of the massive amounts of data we collected.
 
@@ -89,7 +89,7 @@ Total cost: $9,613.57
 
 Waiting for our revisions to return, we initiate some side-project ideas using Serratus, these didn't really pan out in the way we hoped but there were some minor improvements to the translated-protein search added in this time. The mid-month spike was another 8,000 assemblies we performed for novel sattelite viruses, the analysis was too inconsistent to make sense of at the time. Once the assemblies were done, an oversight allowed for a few large instances `r4.16xlarge` to remain operational for days costing $1,500. It's incredibly important to ensure all resources are shutdown after an analysis completes and not assume the shutdown functions worked as intended.
 
-At this point the RDS server [expanded itself)(https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.StorageTypes.html) to a full 10 TB of block storage.
+At this point the RDS server [expanded itself](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.StorageTypes.html) to a full 10 TB of block storage.
 
 Total cost: $21,166.21
 
