@@ -108,6 +108,9 @@ CREATE INDEX nsequence_score_index ON nsequence (score);
 CREATE INDEX nsequence_percent_identity_index ON nsequence (percent_identity);
 CREATE INDEX nsequence_genbank_id_score_index ON nsequence (genbank_id, score);
 
+CREATE INDEX srarun_run_index ON srarun (run);
+CREATE INDEX srarun_bio_sample_index ON srarun (bio_sample);
+
 CREATE INDEX biosample_geo_coordinates_biosample_id_index ON biosample_geo_coordinates (biosample_id);
 CREATE INDEX srarun_geo_coordinates_sra_id_index ON srarun_geo_coordinates (sra_id);
 
