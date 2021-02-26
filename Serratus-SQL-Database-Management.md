@@ -73,6 +73,14 @@ CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
         ON (srarun.bio_sample = bgeo.biosample_id)
 ```
 
+Sometimes, `biosample_geocode` may be uploaded with text data type for numeric columns. If that happens, run this before creating views:
+
+```sql
+ALTER TABLE biosample_geocode
+ALTER COLUMN coordinate_x TYPE DOUBLE PRECISION,
+ALTER COLUMN coordinate_y TYPE DOUBLE PRECISION
+```
+
 ## Creating Indexes
 
 Indexes are used for optimizing queries.
