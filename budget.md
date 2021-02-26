@@ -5,7 +5,7 @@ We're often asked how we manage the budget for `Serratus`. Formally the project 
 
 ### March 2020
 
-![img/budget/2020-03.png]
+![march](img/budget/2020-03.png)
 
 `Serratus` was initiated as a drawing on a napkin on March 2nd 2020.
 
@@ -15,7 +15,7 @@ Total: $120.59
 
 ### April 2020
 
-![img/budget/2020-04.png]
+![april](img/budget/2020-04.png)
 
 Work was initially being performed on `us-west-1` AWS region (local to us). The SRA buckets are on `us-east-1` and moving data between regions dinged us $60 in two days. We migrate all of our work to `us-east-1` to prevent cross-region data transfers.
 
@@ -26,9 +26,9 @@ Total: $279.39
 
 ### May 2020
 
-![img/budget/2020-05.png]
+![may](img/budget/2020-05.png)
 
-We are in active R&D mode at this point. Early in the month we initaite the [Zoonotic Reservoir for Coronaviruses](https://github.com/ababaian/serratus/blob/master/notebook/200505_Run_Zoonotic_Reservoir.ipynb) search. This was done using an early (and not so great) query sequence of Coronaviruses. We attempt to analyze 70,966 libraries which was completed for $870 over two days ($0.0126 / library).
+We are in active R&D mode at this point. Early in the month we initaite the [Zoonotic Reservoir for Coronaviruses)(https://github.com/ababaian/serratus/blob/master/notebook/200505_Run_Zoonotic_Reservoir.ipynb) search. This was done using an early (and not so great) query sequence of Coronaviruses. We attempt to analyze 70,966 libraries which was completed for $870 over two days ($0.0126 / library).
 
 Mid-month we incur $600 of charges using a `c5d.18xlarge` instance for assembly of something like 10 libraries. This was drastically overkill for the application but we wanted the results "fast". Realistically this demonsrates the single largest drawback of cloud computing services. You can get "dinged" with an unexpected charge if a user allocates more resources then are absolutely neccesary. Lesson learned so you don't have to. To avoid SPOT instance interruptions as well, these are "on-demand" instances which are more expensive, where `Serratus` tolartes interruptions on a single instance and uses so called "SPOT" instances.
 
@@ -39,7 +39,7 @@ Total: $6,137.94
 
 ### June 2020
 
-![img/budget/2020-06.png]
+![june](img/budget/2020-06.png)
 
 The first phase of Serratus is in full swing at this point, we are processing our data at scale to get this analysis done fast! We begin to reach processing rates of 100,000+ sequencing libraries per day, often running into one roadblock or another which requires refactoring code and optimisation. Early in this month we switch from MySQL to PostGreSQL for the scheduler backend to be able to keep up with the rapid processing of data. We establish a target goal to analyze 1 million sequencing libraries in a 24 hour period for under 1 cent per library.
 
@@ -53,14 +53,14 @@ To measure this precicely for the paper, we "tag" the entire Serratus pipeline w
 
 We complete our first major data release and wrap up the nucleotide search phase of the project. At the end of the month we develop the `diamond` translated-nucleotide implementation of Serratus and begin performing pilot runs with that.
 
-- [Mass analysis I](https://github.com/ababaian/serratus/blob/master/notebook/200613_Run_Push_for_1M.ipynb)
-- [Mass analysis II](https://github.com/ababaian/serratus/blob/master/notebook/200620_Run_Push_for_1M_again.ipynb)
+- [Mass analysis I)(https://github.com/ababaian/serratus/blob/master/notebook/200613_Run_Push_for_1M.ipynb)
+- [Mass analysis II)(https://github.com/ababaian/serratus/blob/master/notebook/200620_Run_Push_for_1M_again.ipynb)
 
 Total: $50,187.26
 
 ### July 2020
 
-![img/budget/2020-07.png]
+![july](img/budget/2020-07.png)
 
 At this point we are storing \~8 terabytes of data in our S3 buckets, daily costs are $70 to maintain this data.
 
@@ -74,9 +74,9 @@ Total: $45,440.30
 
 ### August 2020
 
-![img/budget/2020-08.png]
+![august](img/budget/2020-08.png)
 
-The [Serratus Preprint](https://www.biorxiv.org/content/10.1101/2020.08.07.241729v1) goes live!! There is a lull post submission as everyone rests. S3 storage costs and the RDS database now tick away at $120 per day ($3,600 / month). This took longer then I care to admit to realize/piece together.
+The [Serratus Preprint)(https://www.biorxiv.org/content/10.1101/2020.08.07.241729v1) goes live!! There is a lull post submission as everyone rests. S3 storage costs and the RDS database now tick away at $120 per day ($3,600 / month). This took longer then I care to admit to realize/piece together.
 
 We run some minor analyses in this time, at the end of the month we begin an updated translated-protein search and start digging into the data (on local machines), making sense of the massive amounts of data we collected.
 
@@ -85,17 +85,17 @@ Total cost: $9,613.57
 
 ### September 2020
 
-![img/budget/2020-09.png]
+![september](img/budget/2020-09.png)
 
 Waiting for our revisions to return, we initiate some side-project ideas using Serratus, these didn't really pan out in the way we hoped but there were some minor improvements to the translated-protein search added in this time. The mid-month spike was another 8,000 assemblies we performed for novel sattelite viruses, the analysis was too inconsistent to make sense of at the time. Once the assemblies were done, an oversight allowed for a few large instances `r4.16xlarge` to remain operational for days costing $1,500. It's incredibly important to ensure all resources are shutdown after an analysis completes and not assume the shutdown functions worked as intended.
 
-At this point the RDS server [expanded itself](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.StorageTypes.html) to a full 10 TB of block storage.
+At this point the RDS server [expanded itself)(https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.StorageTypes.html) to a full 10 TB of block storage.
 
 Total cost: $21,166.21
 
 ### Oct/Nov 2020
 
-![img/budget/2020-10.png]
+![oct and nov](img/budget/2020-10.png)
 
 Begining of the month I routinely check on the billing, catch the "hanging" EC2 instance. For this downtime we can see the 'background' costs associated with cloud computing which tend to accumulate. These are small individually but when added together they add up. The RDS server block storage was $60/day, and overallocation via an `r5.xlarge` instance (should have been a `t2.medium` or less) cost $12/day. We didn't clean up our S3 workspace immediatly, this was ticking away at $25/day, which with more vigilence could have been reduced down to $10/day if we removed intermediate files. We were uncertain how long it would be until we heard back, so we opted to keep the data there "just another week".
 
@@ -105,7 +105,7 @@ Total cost: $5,418.88
 
 ### Dec 2020
 
-![img/budget/2020-12.png]
+![dec](img/budget/2020-12.png)
 
 Revisions return! But more then we expected.  Background costs are $75/day. After some back and forth discussion we attempt to find "more viruses" by doing a targetted assembly/expansion of Quenyaviridae and Dicistroviridae. In a few days we identify \~600 novel viruses in these families but it's not a striking result.
 
@@ -119,7 +119,7 @@ Total: $8,807.95
 
 ### Jan 2021
 
-![img/budget/2021-01.png]
+![jan](img/budget/2021-01.png)
 
 After two weeks of R&D to establish a search query of `rdrp1` we are satisfied with, we are ready to pull the trigger. We initiate a wonderful collaboration with B. Buchman who takes a deep dive into the `diamond` code to optimize it for a "small search query" such as `rdrp1`. For reference, applying diamond out of the box in our earlier work with the `protref5` panproteome (6.6 Mb) was \~$0.03 per library for a translated-nucleotide search. Running the optimized version of `diamond` with `rdrp1` (7.1 Mb) cost only $0.0045 per library, nearly an order of magnitude drop in price! This inspired us to "go big" as now SRA-scale protein search was within our grasp.
 
