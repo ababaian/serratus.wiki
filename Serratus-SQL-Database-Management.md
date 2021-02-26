@@ -73,6 +73,8 @@ CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
         ON (srarun.bio_sample = bgeo.biosample_id)
 ```
 
+When referenced tables are swapped with new versions, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
+
 Sometimes, `biosample_geocode` may be uploaded with text data type for numeric columns. If that happens, run this before creating views:
 
 ```sql
