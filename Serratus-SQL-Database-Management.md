@@ -35,7 +35,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
 CREATE ROLE viewer NOSUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE NOREPLICATION;
 GRANT CONNECT ON DATABASE summary TO viewer;
 GRANT USAGE ON SCHEMA public TO viewer;
-GRANT SELECT ON ALL TABLES IN SCHEMA public TO viewer;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO viewer; -- re-run any time a table/view is replaced
 
 -- users
 CREATE USER public_reader WITH PASSWORD 'serratus' IN ROLE viewer;
@@ -73,7 +73,7 @@ CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
         ON (srarun.bio_sample = bgeo.biosample_id)
 ```
 
-When referenced tables are swapped with new versions, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
+When referenced tables are replaced, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
 
 Sometimes, `biosample_geocode` may be uploaded with text data type for numeric columns. If that happens, run this before creating views:
 
