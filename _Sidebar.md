@@ -24,6 +24,7 @@
 - **[[Running Serratus]]**
 - **[[Containers]]**
 - **[[Summarizer usage]]**
+- **[Cloud Budgeting](budget)**
 
 ### Contributing
 
