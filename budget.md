@@ -1,6 +1,6 @@
 # Serratus Budget Overview
 
-We're often asked how we manage the budget for `Serratus`. Formally the project has no research grants and all researchers are volunteers. We have spent approx $120 out of pocket to make this project a reality. AWS/CIC has very kindly allowed us use of their computing systems and we have tracked how much it _would_ have cost, but this comes with the caveat that we certainly would not be as brazen with our R&D if these were real dollar figures taken from a research grant.
+We're often asked how we manage the budget for `Serratus`. Formally the project has no research grants and all researchers are volunteers. We have spent approx $370 out of pocket to make this project a reality, including a US250 Amazon gift certificate offered as an incentive for developing a proof of concept for a critical module. AWS/CIC has very kindly allowed us use of their computing systems and we have tracked how much it _would_ have cost, but this comes with the caveat that we certainly would not be as brazen with our R&D if these were real dollar figures taken from a research grant.
 
 
 ### March 2020
