@@ -3,7 +3,7 @@
 Reference pangenome associated with the `summary/` and `bam/` files on `lovelywater`. Also referred to "nucleotide search" in the main Serratus manuscript.
 
 - Sequence Files: `s3://lovelywater/seq/cov3ma/`
-- Notebook: 
+- Make [notebook entry](https://github.com/ababaian/serratus/blob/master/notebook/200529_Genome_cov3ma_build.ipynb)
 
 ## Description
 
