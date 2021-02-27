@@ -1,3 +1,22 @@
+# cov3ma
+
+Reference pangenome associated with the `summary/` and `bam/` files on `lovelywater`. Also referred to "nucleotide search" in the main Serratus manuscript.
+
+- Sequence Files: `s3://lovelywater/seq/cov3ma/`
+- Notebook: 
+
+## Description
+
+To create a collection of viral pangenomes, a comprehensive set of complete and partial genomes representing the genetic diversity of each vertebrate viral family, we used two approaches. 
+
+For Coronaviridae, we combined all RefSeq (n = 64) and GenBank (n = 37,451) records matching the NCBI Nucleotid server query `"txid11118[Organism:exp]"` (date accessed: June 1st 2020). Sequences <200 nt were excluded as well as sequences identified to contain non-CoV contaminants during preliminary testing (such as plasmid DNA or ribosomal RNA fragments). Remaining sequences were clustered at 99% identity with `UCLUST` and masked by `Dustmasker` with `--window 30` and `--window 64`. The final query contained 10,101  CoV sequences.
+
+For all other vertebrate viral family pangenomes, RefSeq sequences (n = 2,849) were downloaded from the NCBI Nucleotide server with the query `"Viruses[Organism] AND srcdb_refseq[PROP] NOT wgs[PROP] NOT cellular organisms[ORGN] NOT AC_000001:AC_999999[PACC] AND ("vhost human"[Filter] AND "vhost vertebrates"[Filter])"` (date accessed: May 17th 2020). Retroviruses (n = 80) were excluded as preliminary testing yielded excessive numbers of alignments to transcribed endogenous retroviruses. Each sequence was annotated with its taxonomic family according to its RefSeq record; those for which no family was assigned by RefSeq (n = 81) were designated as "unknown".
+
+All AMR sequences associated with the CARD database were clustered at 95% nucleotide identity and included.
+
+# Old make notes:
+
 ## Input and output
 Input is 1. Cov0, Artem's catch-all set, and 2. the current set of Cov Refseq records.
 
