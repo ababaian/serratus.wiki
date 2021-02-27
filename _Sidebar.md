@@ -12,7 +12,9 @@
 - **[[Working Data Dir]]**
 - **[[.summary Reports]]**
 - **[[Sequence References]]**
-   - [[Experimental References]]
+   - [cov3ma](ref_cov3ma)
+   - [rdrp1](ref_rdrp1)
+   - [protref5](ref_protref5)
 
 ### Serratus Explorer (serratus.io)
 
