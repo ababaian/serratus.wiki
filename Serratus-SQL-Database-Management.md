@@ -2,13 +2,12 @@
 
 Periodically, a publicly accessible, always-on, Aurora Provisioned instance is created from a snapshot of `serratus-aurora`. See [Creating a Public Instance](#creating-a-public-instance).
 
-Latest public instance connection info:
+## Latest public instance connection info
 
 - Endpoint: `serratus-aurora-20210225.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Database: `summary`
 - Username: `public_reader`
 - Password: `serratus`
-
 
 ## Tables/Views
 
@@ -146,3 +145,14 @@ aws rds create-db-instance \
     --db-cluster-identifier $RESTORE_CLUSTER_ID \
     --publicly-accessible
 ```
+
+## Known References
+
+- Readers
+    - [tantalus](https://github.com/serratus-bio/tantalus)
+    - [serratus-summary-api](https://github.com/serratus-bio/serratus-summary-api)
+    - [serratus-geo-plots](https://github.com/victorlin/serratus-geo-plots)
+- Writers
+    - [serratus-summary-uploader](https://github.com/serratus-bio/serratus-summary-uploader)
+    - [biosample-sql](https://github.com/serratus-bio/biosample-sql)
+    - [sraruninfo-sql](https://github.com/serratus-bio/sraruninfo-sql)
