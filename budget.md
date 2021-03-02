@@ -9,7 +9,7 @@ We're often asked how we manage the budget for `Serratus`. Formally the project 
 
 `Serratus` was initiated as a drawing on a napkin on March 2nd 2020.
 
-This establishes the baseline costs of $2/day for S3 storage as part of previous work. We pay $40 for the (serratus.io) domain. During this time we are developing the core infrastructure behind `Serratus`, this was done using small test instances `t3.micro` and `t3.medium` keeping development costs minimal. Development is done predominatly on-premisis computers (our laptops). 
+This establishes the baseline costs of $2/day for S3 storage as part of previous work. We pay $40 for the (serratus.io) domain. During this time we are developing the core infrastructure behind `Serratus`, this was done using small test instances `t3.micro` and `t3.medium` keeping development costs minimal. Development is done predominately on-premises computers (our laptops). 
 
 Total: $120.59
 
@@ -28,9 +28,9 @@ Total: $279.39
 
 ![may](img/budget/2020-05.png)
 
-We are in active R&D mode at this point. Early in the month we initaite the [Zoonotic Reservoir for Coronaviruses](https://github.com/ababaian/serratus/blob/master/notebook/200505_Run_Zoonotic_Reservoir.ipynb) search. This was done using an early (and not so great) query sequence of Coronaviruses. We attempt to analyze 70,966 libraries which was completed for $870 over two days ($0.0126 / library).
+We are in active R&D mode at this point. Early in the month we initiate the [Zoonotic Reservoir for Coronaviruses](https://github.com/ababaian/serratus/blob/master/notebook/200505_Run_Zoonotic_Reservoir.ipynb) search. This was done using an early (and not so great) query sequence of Coronaviruses. We attempt to analyze 70,966 libraries which was completed for $870 over two days ($0.0126 / library).
 
-Mid-month we incur $600 of charges using a `c5d.18xlarge` instance for assembly of something like 10 libraries. This was drastically overkill for the application but we wanted the results "fast". Realistically this demonsrates the single largest drawback of cloud computing services. You can get "dinged" with an unexpected charge if a user allocates more resources then are absolutely neccesary. Lesson learned so you don't have to. A standard instance is called "on demand", you pay full price for these. If you can develop "fault tolerance" into your pipeline you can use SPOT instances (half the cost but they can be shut down if another user pays "on demand" prices for it). `Serratus` was built around the idea of allowing for fault tolerance to leveage SPOT instances.
+Mid-month we incur $600 of charges using a `c5d.18xlarge` instance for assembly of something like 10 libraries. This was drastically overkill for the application but we wanted the results "fast". Realistically this demonstrates the single largest drawback of cloud computing services. You can get "dinged" with an unexpected charge if a user allocates more resources then are absolutely necessary. Lesson learned so you don't have to. A standard instance is called "on demand", you pay full price for these. If you can develop "fault tolerance" into your pipeline you can use SPOT instances (half the cost but they can be shut down if another user pays "on demand" prices for it). `Serratus` was built around the idea of allowing for fault tolerance to leverage SPOT instances.
 
 By the end of the month the primary biological R&D for Serratus is ready. We have a satisfactory pangenome to apply our search and begin to scale-up to analyze a total of 1 million libraries. Unexpectedly we begin to accumulate a large cost associated with "Cloudwatch", this is essentially the text output from each instance sent to a log file. This allows us to debug individual components of Serratus and see where in the processing each instance is in essentially realtime, but as we scale up the cost associated with this grew quickly. Soon after we "quiet" the Serratus pipeline as much as possible and have it only report error messages to essentially eliminate this cost.
 
@@ -41,9 +41,9 @@ Total: $6,137.94
 
 ![june](img/budget/2020-06.png)
 
-The first phase of Serratus is in full swing at this point, we are processing our data at scale to get this analysis done fast! We begin to reach processing rates of 100,000+ sequencing libraries per day, often running into one roadblock or another which requires refactoring code and optimisation. Early in this month we switch from SQLite to PostgreSQL for the scheduler backend to be able to keep up with the rapid processing of data. We establish a target goal to analyze 1 million sequencing libraries in a 24 hour period for under 1 cent per library.
+The first phase of Serratus is in full swing at this point, we are processing our data at scale to get this analysis done fast! We begin to reach processing rates of 100,000+ sequencing libraries per day, often running into one roadblock or another which requires refactoring code and optimization. Early in this month we switch from SQLite to PostgreSQL for the scheduler backend to be able to keep up with the rapid processing of data. We establish a target goal to analyze 1 million sequencing libraries in a 24 hour period for under 1 cent per library.
 
-Early in the month I open an AWS support ticket, I try to "expediate" the responses by signing up for a service plan (these scale based on your total AWS bill). This cost $1,600 and in the end we got the response at about the same time as our "free plan". If this was real money you can ask for a refund and certainly would receive it, our credits are imaginary anyways so they tell us not to worry about it. Unless you are a proper enterprise and need rapid service responses, just wait the \~12 hours for a response with the free plan.
+Early in the month I open an AWS support ticket, I try to "expedite" the responses by signing up for a service plan (these scale based on your total AWS bill). This cost $1,600 and in the end we got the response at about the same time as our "free plan". If this was real money you can ask for a refund and certainly would receive it, our credits are imaginary anyways so they tell us not to worry about it. Unless you are a proper enterprise and need rapid service responses, just wait the \~12 hours for a response with the free plan.
 
 We test several different combinations of instance types for Serratus in this time, `c5.xlarge`, `r5.xlarge`, `c5.8xlarge` ... For the nucleotide search the balance of efficiency and stability is reached with `c5.2xlarge` instances for alignment and `r5.xlarge` for downloading. Every run at scale becomes incrementally more efficient with respect to total CPU efficiency we are reaching and at the processing rate.
 
@@ -97,7 +97,7 @@ Total cost: $21,166.21
 
 ![oct and nov](img/budget/2020-10.png)
 
-Beginning of the month I routinely check on the billing, catch the "hanging" EC2 instance. For this downtime we can see the 'background' costs associated with cloud computing which tend to accumulate. These are small individually but when added together they add up. The RDS server block storage was $60/day, and overallocation via an `r5.xlarge` instance (should have been a `t2.medium` or less) cost $12/day. We didn't clean up our S3 workspace immediatly, this was ticking away at $25/day, which with more vigilence could have been reduced down to $10/day if we removed intermediate files. We were uncertain how long it would be until we heard back, so we opted to keep the data there "just another week".
+Beginning of the month I routinely check on the billing, catch the "hanging" EC2 instance. For this downtime we can see the 'background' costs associated with cloud computing which tend to accumulate. These are small individually but when added together they add up. The RDS server block storage was $60/day, and overallocation via an `r5.xlarge` instance (should have been a `t2.medium` or less) cost $12/day. We didn't clean up our S3 workspace immediately, this was ticking away at $25/day, which with more vigilance could have been reduced down to $10/day if we removed intermediate files. We were uncertain how long it would be until we heard back, so we opted to keep the data there "just another week".
 
 
 Total cost: $5,418.88
@@ -121,11 +121,11 @@ Total: $8,807.95
 
 ![jan](img/budget/2021-01.png)
 
-After two weeks of R&D to establish a search query of `rdrp1` we are satisfied with, we are ready to pull the trigger. We initiate a wonderful collaboration with B. Buchfink who takes a deep dive into the `diamond` code to optimize it for a "small search query" such as `rdrp1`. For reference, applying diamond out of the box in our earlier work with the `protref5` panproteome (6.6 Mb) was \~$0.03 per library for a translated-nucleotide search. Running the optimized version of `diamond` with `rdrp1` (7.1 Mb) cost only $0.0045 per library, nearly an order of magnitude drop in price! This inspired us to "go big" as now SRA-scale protein search was within our grasp.
+After two weeks of R&D to establish a search query of `rdrp1` we are satisfied with, we are ready to pull the trigger. We initiate a wonderful collaboration with B. Buchfink who takes a deep dive into the `diamond` code to optimize it for a "small search query" such as `rdrp1`. For reference, applying diamond out of the box in our earlier work with the `protref5` panproteome (6.6 Mb) was \~$0.03 per library for a translated-nucleotide search. Running the optimized version of `diamond` with `rdrp1` (7.1 Mb) cost only $0.0042 per library, nearly an order of magnitude drop in price! This inspired us to "go big" as now SRA-scale protein search was within our grasp.
 
 Starting late in the evening on January 11th and running `Serratus` casually for the next 11 days (non continuous use, at \~80% of it's maximum capacity to favour stability over performance) we complete a search of 5,686,715 sequencing libraries (10.2 petabases). The total cost of a full ground-up re-analysis was $23,980 or $0.0042 per library. This value reflects the current state-of-the-art for Serratus, and to the best of our knowledge any means of ultra-rapid access to petabases of sequencing data.
 
-Over the next few days we fire up some on demand instances to analyze the data we generated and near the end of the month run assemblies to quality control the data generated in the `rdrp1` serach.
+Over the next few days we fire up some on demand instances to analyze the data we generated and near the end of the month run assemblies to quality control the data generated in the `rdrp1` search.
 
 Total: $34,350.21
 
@@ -135,12 +135,12 @@ Total: $34,350.21
 **Effective search cost: \~$74,000**
 **Final total cost: \~$182,000.00**
 
-With great power comes great responsibility. Commercial cloud computing services offer great power to accelerate research to a pace hard to imagine just a year ago, but it is easy to allow small oversights or inefficiencies escalate to a significant cost for limited research grant dollars. We are fortunate we could play fast and loose with these optimisations, allowing us to focus on our primary objective, `Serratus` and the ultra-fast discovery of novel coronaviruses. We offer some recommendations for best practices.
+With great power comes great responsibility. Commercial cloud computing services offer great power to accelerate research to a pace hard to imagine just a year ago, but it is easy to allow small oversights or inefficiencies escalate to a significant cost for limited research grant dollars. We are fortunate we could play fast and loose with these optimizations, allowing us to focus on our primary objective, `Serratus` and the ultra-fast discovery of novel coronaviruses. We offer some recommendations for best practices.
 
 - Use full containerized workflows that can be deployed on any system reproducibly. This will allow the vast bulk of development to performed on premises (i.e. your laptop).
-- Establish unit-tests (such as always using the same 1 million metagenome reads for alignment) for debugging and benchmarking optimisations. You can then debug the deployed system using minimal cloud resources.
+- Establish unit-tests (such as always using the same 1 million metagenome reads for alignment) for debugging and benchmarking optimizations. You can then debug the deployed system using minimal cloud resources.
 - Perform iterative "scale-ups". When deploying the system at scale, do not immediatly jump from a test dataset of 10 libraries to 1,000,000 libraries. There are often unexpected hiccups along the way that will require debugging. We usually would scale up by a factor of 2-5 once we were confident the system was operating nominally, which would give us space to resolve issues before scaling up again.
-- Be vigilent with keeping track of "small" costs. This includes ensuring users are aware of how to allocate resources efficiently for the task at hand, and do not leave instances operational and not in use over a weekend.
-- Establish a "checkpoint" to review costs on a calender basis and account for where resources are being spent. It may be an unexpected place such as Cloudwatch logs that incur 30% of your total costs. Identify these quickly and trim aggressively.
+- Be vigilant with keeping track of "small" costs. This includes ensuring users are aware of how to allocate resources efficiently for the task at hand, and do not leave instances operational and not in use over a weekend.
+- Establish a "checkpoint" to review costs on a calendar basis and account for where resources are being spent. It may be an unexpected place such as Cloudwatch logs that incur 30% of your total costs. Identify these quickly and trim aggressively.
 
 Have fun. It's exciting to be able to do cool science and there is a lot of small details to learn in using any cloud service. Keep an eye to always improve code performance and track where inefficiencies are sneaking up, these are cumulative effects. The faster/more optimal your pipeline the more you can deploy it.
