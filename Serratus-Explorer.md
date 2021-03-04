@@ -14,8 +14,7 @@ Data can be explored by three main "keys";
 
 ### 1 - `Family` Level
 
-<details>
-  <summary> **{expand}** Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.</summary>
+Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.
 
   
 This search can be sub-set to return matches of varying nucleotide identity to reference sequences and based on score function. In brief, the score function is proportional to how many 'bins' of the pan-genome contain aligned reads. 
@@ -35,13 +34,9 @@ The Coverage Heatmap is shown for the nominal viral pangenome. Currently this is
 The Pangnome Score, Average Read Identity, and Number of Aligned Reads for each SRA Run is provided on the right. Navigating these pages, especially at lower-identity ranges is a great way to uncover sequence biodiveristy.
 
 See Also: [Case Study Kenya Virome - SRR4255944](Kenya-Virome)
-</details>
 
 ### 2 - `GenBank` Level
-
-<details>
-  <summary> **{expand}** Return all SRA Runs containing reads mapped to a specific viral sequence included in the `cov3ma` pangenome.</summary>
-
+Return all SRA Runs containing reads mapped to a specific viral sequence included in the `cov3ma` pangenome.\
   
 When you're seeking high-confidence matches (Score 80-100) this is a good way to identify relevant libraries.
 
@@ -51,12 +46,9 @@ A caveat with lower-confidence matches is that reads from another virus with seq
 
 See Also: [Sources of Error - Leaky Alignments](Sources-of-Error#leaky-alignments)
 
-</details>
-
 ### 3 - `SRA Run Accession` Level
 
-<details>
-  <summary> **{expand}** Return the complete viral summary report for a single SRA Run.</summary>
+Return the complete viral summary report for a single SRA Run.
 
 
 Both `Family` and `GenBank` searches ultimately link to individual SRA Run viral reports. This provides the richest data to infer on-target / off-target matches and an interface to view alignments directly for rapid 'validation'.
@@ -66,5 +58,3 @@ These are visualizations of the [summary data format](.summary-Reports)
 ![Kenyan Virome](img/4_kenya_virome_navi.png)
 
 For analysis see: [Kenya Virome - SRR4255944](Kenya-Virome)
-
-</details>
