@@ -6,11 +6,21 @@ Versioned and structured data releases are freely hosted on AWS S3 in our data-w
 
 Unstructured data and intermediate files are in the [Working Data Directories](Working-Data-Dir).
 
+## Data Types
+
+1) [Search sequence references](Sequence-References)
+2) [SRA Run Info Queries](SRA-queries)
+3) [Summary-level data](.summary-Reports)
+4) Alignment-level data (.bam / .pro)
+5) [Assembly-level assemblies](Assembly-Data)
+
+
 ## Folder organization
 
 ```
                                                                                NEW/UPDATED
 s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
+│
 ⦿ Common files
 ├── seq/              # Reference sequences used in data-releases      
 │   └─── cov3ma/      # Nucleotide viral pangenome
@@ -18,39 +28,50 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 │   └─── rdrp1/       # viral RNA dependent RNA polymerase collection 1        ***
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
 │   └─── README.md    # Search queries used to generate sra lists              ***
-│   └─── *query*      # (see below)                                            ***
+│   └─── *Query*      # (see below)                                            ***
+│
 ⦿ Nucleotide search files
 ├── bam/              # .bam    : Aligned files
 ├── summary/          # .summary: Original alignment summaries (deprecated)  
 ├── summary2/         # .summary: Alignment summaries
+│
 ⦿ Translated-nucleotide (protein) search files
 ├── pro/              # .pro.gz : Translated-nucleotide alignments (diamond)
 ├── psummary/         # .psummary: Protein
+│
 ⦿ RdRP translated-nucleotide search files
 ├── rpro/              # .pro.gz : Aligned files
 ├── rsummary/          # .psummary: Alignment summaries for rdrp-search
+│
+⦿ Assembly and annotation files
+├── assembly/         # Viral assembly and annotation data                     ***
+│   └─── cov/         # .fasta  : Assembled/filtered coronaviruses             ***
+│   └─── contigs/     # CoronaSPAdes output, contigs, graphs, stats...         ***
+│   └─── annotation/  # CoV annotation and taxonomic assignments
+│
 ⦿ Index Files
-├ index.tsv           # Index file of completed SRA accessions
+├ index.tsv           # Index file of completed nucleotide SRA accessions
 ├ pindex.tsv          # Index file of completed protein SRA accessions
 ├ rindex.tsv          # Index file of completed rdrp SRA accessions
+├ aindex.tsv          # Index file of assembled SRA accessions
 ├ LICENSE.md          #
 └ README.md           # This README.md
 
 
-*Query Sets*
-├ v201210/            # Query sets from major version v210225                  ***
-├ hu                  # Human (public) RNAseq and metagenomics
-├ hu_meta             # Human (public) metagenomics
-├ mu                  # Mouse RNAseq and metagenomics
-├ mamm                # Mammalian RNAseq and metagenomics (excl. mouse/human)
-├ vert                # Vertebrate RNAseq and metagenomics (excl. Mammals)
-├ inv                 # Invertebrate RNAseq and metagenomics (excl. Vertebrates)
-├ euk                 # Eukaryotic (plant/fungus) RNAseq and metagenomics (excl. Metazoa)
-├ pro                 # Prokayotes and unclassified sequences
-├ bat                 # Chiroptera all sequencing
-├ meta                # Metagenomes
-├ viro                # "Virome" data
-└ wgs                 # Mammalian genome
+  *Query Sets*
+  ├ v201210/          # Query sets from major version v210225                  ***
+  ├ hu                # Human (public) RNAseq and metagenomics
+  ├ hu_meta           # Human (public) metagenomics
+  ├ mu                # Mouse RNAseq and metagenomics
+  ├ mamm              # Mammalian RNAseq and metagenomics (excl. mouse/human)
+  ├ vert              # Vertebrate RNAseq and metagenomics (excl. Mammals)
+  ├ inv               # Invertebrate RNAseq and metagenomics (excl. Vertebrates)
+  ├ euk               # Eukaryotic (plant/fungus) RNAseq and metagenomics (excl. Metazoa)
+  ├ pro               # Prokayotes and unclassified sequences
+  ├ bat               # Chiroptera all sequencing
+  ├ meta              # Metagenomes
+  ├ viro              # "Virome" data
+  └ wgs               # Mammalian genome
 
 ```
 
@@ -62,6 +83,7 @@ All folders are flat, with files named `{sra_accession}.{ext}`
 For example, the SRA library `SRA123456` processed in the 'viro' query will have the files:
 - s3://lovelywater/bam/SRA123456.bam
 - s3://lovelywater/summary/SRA123456.summary
+- s3://lovelywater/assembly/contigs/SRA123456.coronaSPAdes.gene_clusters.fa
 
 ## Accessing Data
 
@@ -103,6 +125,15 @@ cp MFC*/MFC* ./; rm -rf MFCompress-linux64-1.01
 
 # Decompress
 MFCompressD SRR01234.fa.mfc
+```
+
+## `.pro` files
+
+Protein alignment files (`.pro`) are the output of `diamond -f 6` with the following ordered-fields. (See also: [Diamond Wiki](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options#output-options))
+
+```
+qseqid  qstart qend qlen qstrand sseqid  sstart send slen pident evalue cigar qseq_translated full_qseq full_qseq_mate
+
 ```
 
 ### README Mirror
