@@ -5,12 +5,14 @@
 ### Raw Data
 
 - **[[Access Data Release]]**
-   - [[SRA queries]]
    - [[SQL-Schema]]
+   - [[Working Data Dir]]
    - [Case study: Fr4NK](Fr4NK)
    - [Case study: Deltaviruses](deltavirus)
-- **[[Working Data Dir]]**
-- **[[.summary Reports]]**
+- **Data Types**
+   - [[SRA queries]]
+   - [[.summary Reports]]
+   - [[Assembly Data]]
 - **[[Sequence References]]**
    - [cov3ma](ref_cov3ma)
    - [rdrp1](ref_rdrp1)
