@@ -6,12 +6,12 @@ Versioned and structured data releases are freely hosted on AWS S3 in our data-w
 
 Unstructured data and intermediate files are in the [Working Data Directories](Working-Data-Dir).
 
-## Data Types
+## Structured Data Types
 
 1) [Search sequence references](Sequence-References)
 2) [SRA Run Info Queries](SRA-queries)
 3) [Summary-level data](.summary-Reports)
-4) Alignment-level data (.bam / .pro)
+4) Alignment-level data (`.bam` or `.pro`, see notes below)
 5) [Assembly-level assemblies](Assembly-Data)
 
 
@@ -22,10 +22,10 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 │
 ⦿ Common files
-├── seq/              # Reference sequences used in data-releases      
-│   └─── cov3ma/      # Nucleotide viral pangenome
-│   └─── protref5/    # Protein viral panproteome
-│   └─── rdrp1/       # viral RNA dependent RNA polymerase collection 1        ***
+├── seq/              # Reference sequences used for searches     
+│   └─── cov3ma/      # Nucleotide vertebrate viral pangenome
+│   └─── protref5/    # Protein vertebrate viral panproteome
+│   └─── rdrp1/       # viral RNA dependent RNA polymerase collection          ***
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
 │   └─── README.md    # Search queries used to generate sra lists              ***
 │   └─── *Query*      # (see below)                                            ***
@@ -36,16 +36,16 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├── summary2/         # .summary: Alignment summaries
 │
 ⦿ Translated-nucleotide (protein) search files
-├── pro/              # .pro.gz : Translated-nucleotide alignments (diamond)
+├── pro/              # .pro.gz  : Translated-nucleotide alignments (diamond)
 ├── psummary/         # .psummary: Protein
 │
 ⦿ RdRP translated-nucleotide search files
-├── rpro/              # .pro.gz : Aligned files
-├── rsummary/          # .psummary: Alignment summaries for rdrp-search
+├── rpro/             # .pro.gz  : Alignment data
+├── rsummary/         # .psummary: Alignment summaries for rdrp-search
 │
 ⦿ Assembly and annotation files
 ├── assembly/         # Viral assembly and annotation data                     ***
-│   └─── cov/         # .fasta  : Assembled/filtered coronaviruses             ***
+│   └─── cov/         # .fasta   : Assembled/filtered coronaviruses            ***
 │   └─── contigs/     # CoronaSPAdes output, contigs, graphs, stats...         ***
 │   └─── annotation/  # CoV annotation and taxonomic assignments
 │
@@ -113,7 +113,18 @@ You can then navigate to a relevant accession such as "EU769558.1" and directly 
 
 ![IGV screenshot](img/Frank_igv2.png)
 
-## `.mfc` files
+## `.pro` files
+
+Translated-nucleotide alignment data are saved as (`.pro`), the output of `diamond -f 6` with the following ordered-fields. 
+
+```
+qseqid  qstart qend qlen qstrand sseqid  sstart send slen pident evalue cigar qseq_translated full_qseq full_qseq_mate
+
+```
+(See also: [Diamond Wiki](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options#output-options))
+
+
+## `.mfc` compressed files
 
 FASTA assemblies are compressed using [MFCompress](https://bioinformatics.ua.pt/software/mfcompress/).
 
@@ -126,19 +137,6 @@ cp MFC*/MFC* ./; rm -rf MFCompress-linux64-1.01
 # Decompress
 MFCompressD SRR01234.fa.mfc
 ```
-
-## `.pro` files
-
-Protein alignment files (`.pro`) are the output of `diamond -f 6` with the following ordered-fields. (See also: [Diamond Wiki](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options#output-options))
-
-```
-qseqid  qstart qend qlen qstrand sseqid  sstart send slen pident evalue cigar qseq_translated full_qseq full_qseq_mate
-
-```
-
-### README Mirror
-- Primary README: `https://github.com/ababaian/serratus/wiki/Access-Data-Release`
-- S3 mirror: `s3://lovelywater/README.md`
  
 ### LICENSE
 All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license as defined in `s3://lovelywater/LICENSE.md`.
