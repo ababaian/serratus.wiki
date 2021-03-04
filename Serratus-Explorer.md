@@ -12,6 +12,8 @@ See also: [[SRA queries]], [cov3 reference pangenome](Constructing-Covref-mappin
 
 Data can be explored by three main "keys";
 
+***
+
 ### 1 - `Family` Level
 
 Returns all "pangenome" entries belonging to nominal viral family across all SRA queries.
@@ -35,6 +37,8 @@ The Pangnome Score, Average Read Identity, and Number of Aligned Reads for each 
 
 See Also: [Case Study Kenya Virome - SRR4255944](Kenya-Virome)
 
+***
+
 ### 2 - `GenBank` Level
 Return all SRA Runs containing reads mapped to a specific viral sequence included in the `cov3ma` pangenome.\
   
@@ -46,10 +50,11 @@ A caveat with lower-confidence matches is that reads from another virus with seq
 
 See Also: [Sources of Error - Leaky Alignments](Sources-of-Error#leaky-alignments)
 
+***
+
 ### 3 - `SRA Run Accession` Level
 
 Return the complete viral summary report for a single SRA Run.
-
 
 Both `Family` and `GenBank` searches ultimately link to individual SRA Run viral reports. This provides the richest data to infer on-target / off-target matches and an interface to view alignments directly for rapid 'validation'.
 
