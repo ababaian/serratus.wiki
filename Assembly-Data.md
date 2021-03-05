@@ -46,16 +46,16 @@ SRRXXXXXX.[assembler].gene_clusters.checkv.contamination.tsv.gz
 SRRXXXXXX.[assembler].gene_clusters.checkv.quality_summary.tsv.gz
 ```
 
-serraplace (taxonomic placement) output of CheckV-filtered gene clusters:
+serraplace (phylo placement) output of CheckV-filtered gene clusters:
 
 ```
 SRRXXXXXX.[assembler].gene_clusters.checkv_filtered.fa.serraplace.tar.gz
-SRRXXXXXX.[assembler].gene_clusters.checkv_filtered.fa.serratax.final
 ```
 
 serratax (taxonomic identification) output of CheckV-filtered gene clusters:
 
 ```
+SRRXXXXXX.[assembler].gene_clusters.checkv_filtered.fa.serratax.final
 SRRXXXXXX.[assembler].gene_clusters.checkv_filtered.fa.serratax.tar.gz
 ```
 
