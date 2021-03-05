@@ -79,6 +79,11 @@ CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
     FROM srarun
     INNER JOIN biosample_geo_coordinates bgeo
         ON (srarun.bio_sample = bgeo.biosample_id)
+
+CREATE MATERIALIZED VIEW nfamily_counts AS
+    SELECT family_name, score, percent_identity, COUNT(*)
+    FROM nfamily
+    GROUP BY family_name, score, percent_identity
 ```
 
 When referenced tables are replaced, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
