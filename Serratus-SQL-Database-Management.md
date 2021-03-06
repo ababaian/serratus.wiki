@@ -39,6 +39,9 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
 `serratus` is the main user. Password stored in Secrets Manager. This user is used for table curation and creating the other users below.
 
 ```sql
+-- revoke default access for all users
+REVOKE ALL ON SCHEMA public FROM public;
+
 -- read-only group
 CREATE ROLE viewer NOSUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE NOREPLICATION;
 GRANT CONNECT ON DATABASE summary TO viewer;
