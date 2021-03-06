@@ -87,6 +87,11 @@ CREATE MATERIALIZED VIEW nfamily_counts AS
     SELECT family_name, score, percent_identity, COUNT(*)
     FROM nfamily
     GROUP BY family_name, score, percent_identity
+
+CREATE MATERIALIZED VIEW nsequence_counts AS
+    SELECT genbank_id, score, percent_identity, COUNT(*)
+    FROM nsequence
+    GROUP BY genbank_id, score, percent_identity
 ```
 
 When referenced tables are replaced, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
@@ -120,6 +125,9 @@ CREATE INDEX srarun_bio_sample_index ON srarun (bio_sample);
 
 CREATE INDEX biosample_geo_coordinates_biosample_id_index ON biosample_geo_coordinates (biosample_id);
 CREATE INDEX srarun_geo_coordinates_sra_id_index ON srarun_geo_coordinates (sra_id);
+
+CREATE INDEX nfamily_counts_family_name_index ON nfamily_counts (family_name);
+CREATE INDEX nsequence_counts_genbank_id_index ON nsequence_counts (genbank_id);
 
 CREATE INDEX rdrp_pos_sra_id_index ON rdrp_pos (sra_id);
 ```
