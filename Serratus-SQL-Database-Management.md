@@ -4,7 +4,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
 
 ## Latest public instance connection info
 
-- Endpoint: `serratus-aurora-20210225.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
+- Endpoint: `serratus-aurora-20210306.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Database: `summary`
 - Username: `public_reader`
 - Password: `serratus`
@@ -148,9 +148,9 @@ CREATE INDEX rdrp_pos_sra_id_index ON rdrp_pos (sra_id);
 
 ```sh
 export ORIGINAL_CLUSTER_ID="serratus-aurora"
-export SNAPSHOT_ID="serratus-aurora-20210223"
-export RESTORE_CLUSTER_ID="serratus-aurora-20210223"
-export RESTORE_INSTANCE_ID="serratus-aurora-20210223-main"
+export SNAPSHOT_ID="serratus-aurora-20210306"
+export RESTORE_CLUSTER_ID="serratus-aurora-20210306"
+export RESTORE_INSTANCE_ID="serratus-aurora-20210306-main"
 
 # create snapshot
 aws rds create-db-cluster-snapshot \
