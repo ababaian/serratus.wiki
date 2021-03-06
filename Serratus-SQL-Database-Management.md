@@ -97,11 +97,13 @@ CREATE MATERIALIZED VIEW nfamily_list AS
     SELECT family_name
     FROM nfamily
     GROUP BY family_name
+    ORDER BY family_name
 
 CREATE MATERIALIZED VIEW nsequence_list AS
     SELECT genbank_id
     FROM nsequence
     GROUP BY genbank_id
+    ORDER BY genbank_id
 ```
 
 When referenced tables are replaced, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
