@@ -165,7 +165,7 @@ aws rds restore-db-cluster-from-snapshot \
     --engine-mode provisioned \
     --engine aurora-postgresql \
     --vpc-security-group-ids sg-07e2ad8dccb1d4ba6 \
-    --engine-version 10.12
+    --engine-version 10.14
 aws rds create-db-instance \
     --db-instance-identifier $RESTORE_INSTANCE_ID \
     --db-instance-class db.t3.medium \
