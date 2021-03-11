@@ -75,7 +75,7 @@ CREATE MATERIALIZED VIEW biosample_geo_coordinates AS
         WHERE geo_coordinate_x IS NOT NULL
 
 CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
-    SELECT run AS sra_id,
+    SELECT run AS run_id,
         bio_sample AS biosample_id,
         release_date,
         coordinate_x, coordinate_y, from_text
@@ -121,12 +121,12 @@ ALTER COLUMN coordinate_y TYPE DOUBLE PRECISION
 Indexes are used for optimizing queries.
 
 ```sql
-CREATE INDEX nfamily_sra_id_index ON nfamily (sra_id);
+CREATE INDEX nfamily_run_id_index ON nfamily (run_id);
 CREATE INDEX nfamily_family_name_index ON nfamily (family_name);
 CREATE INDEX nfamily_score_index ON nfamily (score);
 CREATE INDEX nfamily_percent_identity_index ON nfamily (percent_identity);
 
-CREATE INDEX nsequence_sra_id_index ON nsequence (sra_id);
+CREATE INDEX nsequence_run_id_index ON nsequence (run_id);
 CREATE INDEX nsequence_genbank_id_index ON nsequence (genbank_id);
 CREATE INDEX nsequence_score_index ON nsequence (score);
 CREATE INDEX nsequence_percent_identity_index ON nsequence (percent_identity);
@@ -136,12 +136,12 @@ CREATE INDEX srarun_run_index ON srarun (run);
 CREATE INDEX srarun_bio_sample_index ON srarun (bio_sample);
 
 CREATE INDEX biosample_geo_coordinates_biosample_id_index ON biosample_geo_coordinates (biosample_id);
-CREATE INDEX srarun_geo_coordinates_sra_id_index ON srarun_geo_coordinates (sra_id);
+CREATE INDEX srarun_geo_coordinates_run_id_index ON srarun_geo_coordinates (run_id);
 
 CREATE INDEX nfamily_counts_family_name_index ON nfamily_counts (family_name);
 CREATE INDEX nsequence_counts_genbank_id_index ON nsequence_counts (genbank_id);
 
-CREATE INDEX rdrp_pos_sra_id_index ON rdrp_pos (sra_id);
+CREATE INDEX rdrp_pos_run_id_index ON rdrp_pos (run_id);
 ```
 
 ## Creating a Public Instance
