@@ -4,7 +4,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
 
 ## Latest public instance connection info
 
-- Endpoint: `serratus-aurora-20210306.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
+- Endpoint: `serratus-aurora-20210310.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Database: `summary`
 - Username: `public_reader`
 - Password: `serratus`
