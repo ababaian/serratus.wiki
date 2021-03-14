@@ -4,7 +4,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
 
 ## Latest public instance connection info
 
-- Endpoint: `serratus-aurora-20210310.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
+- Endpoint: `serratus-aurora-20210314.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Database: `summary`
 - Username: `public_reader`
 - Password: `serratus`
@@ -56,6 +56,70 @@ CREATE USER web_api WITH PASSWORD 'serratus' IN ROLE viewer;
 
 ## Creating Views
 
+### Nucleotide
+
+```sql
+CREATE MATERIALIZED VIEW nfamily_counts AS
+    SELECT family_name, score, percent_identity, COUNT(*)
+    FROM nfamily
+    GROUP BY family_name, score, percent_identity;
+
+CREATE MATERIALIZED VIEW nsequence_counts AS
+    SELECT genbank_id, score, percent_identity, COUNT(*)
+    FROM nsequence
+    GROUP BY genbank_id, score, percent_identity;
+
+CREATE MATERIALIZED VIEW nfamily_list AS
+    SELECT family_name
+    FROM nfamily
+    GROUP BY family_name
+    ORDER BY family_name;
+
+CREATE MATERIALIZED VIEW nsequence_list AS
+    SELECT genbank_id
+    FROM nsequence
+    GROUP BY genbank_id
+    ORDER BY genbank_id;
+```
+
+### RdRP
+
+```sql
+CREATE MATERIALIZED VIEW rphylum_counts AS
+    SELECT phylum_name, score, percent_identity, COUNT(*)
+    FROM rphylum
+    GROUP BY phylum_name, score, percent_identity;
+
+CREATE MATERIALIZED VIEW rfamily_counts AS
+    SELECT family_name, score, percent_identity, COUNT(*)
+    FROM rfamily
+    GROUP BY family_name, score, percent_identity;
+
+CREATE MATERIALIZED VIEW rdrp_counts AS
+    SELECT sequence_accession, score, percent_identity, COUNT(*)
+    FROM rdrp
+    GROUP BY sequence_accession, score, percent_identity;
+
+CREATE MATERIALIZED VIEW rphylum_list AS
+    SELECT phylum_name
+    FROM rphylum
+    GROUP BY phylum_name
+    ORDER BY phylum_name;
+
+CREATE MATERIALIZED VIEW rfamily_list AS
+    SELECT family_name
+    FROM rfamily
+    GROUP BY family_name
+    ORDER BY family_name;
+
+CREATE MATERIALIZED VIEW rdrp_list AS
+    SELECT sequence_accession
+    FROM rdrp
+    GROUP BY sequence_accession
+    ORDER BY sequence_accession;
+```
+
+### Metadata
 ```sql
 CREATE MATERIALIZED VIEW biosample_geo_coordinates AS
         SELECT biosample_id,
@@ -72,7 +136,7 @@ CREATE MATERIALIZED VIEW biosample_geo_coordinates AS
             geo_coordinate_y AS coordinate_y,
             NULL AS FROM_text
         FROM biosample
-        WHERE geo_coordinate_x IS NOT NULL
+        WHERE geo_coordinate_x IS NOT NULL;
 
 CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
     SELECT run AS run_id,
@@ -81,29 +145,7 @@ CREATE MATERIALIZED VIEW srarun_geo_coordinates AS
         coordinate_x, coordinate_y, from_text
     FROM srarun
     INNER JOIN biosample_geo_coordinates bgeo
-        ON (srarun.bio_sample = bgeo.biosample_id)
-
-CREATE MATERIALIZED VIEW nfamily_counts AS
-    SELECT family_name, score, percent_identity, COUNT(*)
-    FROM nfamily
-    GROUP BY family_name, score, percent_identity
-
-CREATE MATERIALIZED VIEW nsequence_counts AS
-    SELECT genbank_id, score, percent_identity, COUNT(*)
-    FROM nsequence
-    GROUP BY genbank_id, score, percent_identity
-
-CREATE MATERIALIZED VIEW nfamily_list AS
-    SELECT family_name
-    FROM nfamily
-    GROUP BY family_name
-    ORDER BY family_name
-
-CREATE MATERIALIZED VIEW nsequence_list AS
-    SELECT genbank_id
-    FROM nsequence
-    GROUP BY genbank_id
-    ORDER BY genbank_id
+        ON (srarun.bio_sample = bgeo.biosample_id);
 ```
 
 When referenced tables are replaced, these views should be dropped and recreated. `REFRESH MATERIALIZED VIEW` doesn't seem to work in this case.
@@ -113,12 +155,14 @@ Sometimes, `biosample_geocode` may be uploaded with text data type for numeric c
 ```sql
 ALTER TABLE biosample_geocode
 ALTER COLUMN coordinate_x TYPE DOUBLE PRECISION,
-ALTER COLUMN coordinate_y TYPE DOUBLE PRECISION
+ALTER COLUMN coordinate_y TYPE DOUBLE PRECISION;
 ```
 
 ## Creating Indexes
 
 Indexes are used for optimizing queries.
+
+### Nucleotide
 
 ```sql
 CREATE INDEX nfamily_run_id_index ON nfamily (run_id);
@@ -132,14 +176,43 @@ CREATE INDEX nsequence_score_index ON nsequence (score);
 CREATE INDEX nsequence_percent_identity_index ON nsequence (percent_identity);
 CREATE INDEX nsequence_genbank_id_score_index ON nsequence (genbank_id, score);
 
+-- views
+CREATE INDEX nfamily_counts_family_name_index ON nfamily_counts (family_name);
+CREATE INDEX nsequence_counts_genbank_id_index ON nsequence_counts (genbank_id);
+```
+
+### RdRP
+
+```sql
+CREATE INDEX rphylum_run_id_index ON rphylum (run_id);
+CREATE INDEX rphylum_phylum_name_index ON rphylum (phylum_name);
+CREATE INDEX rphylum_score_index ON rphylum (score);
+CREATE INDEX rphylum_percent_identity_index ON rphylum (percent_identity);
+
+CREATE INDEX rfamily_run_id_index ON rfamily (run_id);
+CREATE INDEX rfamily_family_name_index ON rfamily (family_name);
+CREATE INDEX rfamily_score_index ON rfamily (score);
+CREATE INDEX rfamily_percent_identity_index ON rfamily (percent_identity);
+
+CREATE INDEX rdrp_run_id_index ON rdrp (run_id);
+CREATE INDEX rdrp_sequence_accession_index ON rdrp (sequence_accession);
+CREATE INDEX rdrp_score_index ON rdrp (score);
+CREATE INDEX rdrp_percent_identity_index ON rdrp (percent_identity);
+
+-- views
+CREATE INDEX rphylum_counts_phylum_name_index ON rphylum_counts (phylum_name);
+CREATE INDEX rfamily_counts_family_name_index ON rfamily_counts (family_name);
+CREATE INDEX rdrp_counts_sequence_accession_index ON rdrp_counts (sequence_accession);
+```
+
+### Metadata
+
+```sql
 CREATE INDEX srarun_run_index ON srarun (run);
 CREATE INDEX srarun_bio_sample_index ON srarun (bio_sample);
 
 CREATE INDEX biosample_geo_coordinates_biosample_id_index ON biosample_geo_coordinates (biosample_id);
 CREATE INDEX srarun_geo_coordinates_run_id_index ON srarun_geo_coordinates (run_id);
-
-CREATE INDEX nfamily_counts_family_name_index ON nfamily_counts (family_name);
-CREATE INDEX nsequence_counts_genbank_id_index ON nsequence_counts (genbank_id);
 
 CREATE INDEX rdrp_pos_run_id_index ON rdrp_pos (run_id);
 ```
