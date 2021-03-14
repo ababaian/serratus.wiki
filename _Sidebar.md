@@ -7,8 +7,6 @@
 - **[[Access Data Release]]**
    - [[SQL-Schema]]
    - [[Working Data Dir]]
-   - [Case study: Fr4NK](Fr4NK)
-   - [Case study: Deltaviruses](deltavirus)
 - **Data Types**
    - [[SRA queries]]
    - [[.summary Reports]]
@@ -21,8 +19,11 @@
 ### Serratus Explorer (serratus.io)
 
 - **[Overview & Navigation](Serratus-Explorer)**
+   - [Case study: Fr4NK Coronavirus](Fr4NK)
+   - [Case study: Deltaviruses](deltavirus)
    - [Case Study: Kenya Virome](Kenya-Virome)
    - [Case Study: Camaroon Gut Coronavirus](camaroon-gut)
+- **[Sources of error](Sources-of-Error)**
 
 ### Usage
 - **[[Running Serratus]]**
