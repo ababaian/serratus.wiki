@@ -13,6 +13,7 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 3) [Summary-level data](.summary-Reports)
 4) Alignment-level data (.bam / .pro)
 5) [Assembly-level assemblies](Assembly-Data)
+6) [RdRP-palmprint Database (PALMdb)](https://github.com/rcedgar/palmdb)
 
 
 ## Folder organization
