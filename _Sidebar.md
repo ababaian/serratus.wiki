@@ -11,7 +11,7 @@
    - [[SRA queries]]
    - [[.summary Reports]]
    - [[Assembly Data]]
-   - [RdRP barcode sequences and OTUs)](https://github.com/rcedgar/palmdb)
+   - [RdRP sequences and OTUs](https://github.com/rcedgar/palmdb)
 - **[[Sequence References]]**
    - [cov3ma](ref_cov3ma)
    - [rdrp1](ref_rdrp1)
