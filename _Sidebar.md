@@ -11,6 +11,7 @@
    - [[SRA queries]]
    - [[.summary Reports]]
    - [[Assembly Data]]
+   - [Palmprints (sOTU)](https://github.com/rcedgar/palmdb)
 - **[[Sequence References]]**
    - [cov3ma](ref_cov3ma)
    - [rdrp1](ref_rdrp1)
