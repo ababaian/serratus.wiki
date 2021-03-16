@@ -13,7 +13,7 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 3) [Summary-level data](.summary-Reports)
 4) Alignment-level data (.bam / .pro)
 5) [Assembly-level assemblies](Assembly-Data)
-6) [RdRP sequences with known plus Serratus sequences (PALMdb)](https://github.com/rcedgar/palmdb)
+6) [RdRP sequences including previously known and Serratus (PALMdb)](https://github.com/rcedgar/palmdb)
 
 
 ## Folder organization
