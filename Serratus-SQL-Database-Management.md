@@ -4,7 +4,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
 
 ## Latest public instance connection info
 
-- Endpoint: `serratus-aurora-20210314.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
+- Endpoint: `serratus-aurora-20210315.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Database: `summary`
 - Username: `public_reader`
 - Password: `serratus`
@@ -65,9 +65,9 @@ CREATE MATERIALIZED VIEW nfamily_counts AS
     GROUP BY family_name, score, percent_identity;
 
 CREATE MATERIALIZED VIEW nsequence_counts AS
-    SELECT genbank_id, score, percent_identity, COUNT(*)
+    SELECT sequence_accession, score, percent_identity, COUNT(*)
     FROM nsequence
-    GROUP BY genbank_id, score, percent_identity;
+    GROUP BY sequence_accession, score, percent_identity;
 
 CREATE MATERIALIZED VIEW nfamily_list AS
     SELECT family_name
@@ -76,10 +76,10 @@ CREATE MATERIALIZED VIEW nfamily_list AS
     ORDER BY family_name;
 
 CREATE MATERIALIZED VIEW nsequence_list AS
-    SELECT genbank_id
+    SELECT sequence_accession
     FROM nsequence
-    GROUP BY genbank_id
-    ORDER BY genbank_id;
+    GROUP BY sequence_accession
+    ORDER BY sequence_accession;
 ```
 
 ### RdRP
@@ -95,9 +95,9 @@ CREATE MATERIALIZED VIEW rfamily_counts AS
     FROM rfamily
     GROUP BY family_name, score, percent_identity;
 
-CREATE MATERIALIZED VIEW rdrp_counts AS
+CREATE MATERIALIZED VIEW rsequence_counts AS
     SELECT sequence_accession, score, percent_identity, COUNT(*)
-    FROM rdrp
+    FROM rsequence
     GROUP BY sequence_accession, score, percent_identity;
 
 CREATE MATERIALIZED VIEW rphylum_list AS
@@ -112,9 +112,9 @@ CREATE MATERIALIZED VIEW rfamily_list AS
     GROUP BY family_name
     ORDER BY family_name;
 
-CREATE MATERIALIZED VIEW rdrp_list AS
+CREATE MATERIALIZED VIEW rsequence_list AS
     SELECT sequence_accession
-    FROM rdrp
+    FROM rsequence
     GROUP BY sequence_accession
     ORDER BY sequence_accession;
 ```
@@ -171,14 +171,14 @@ CREATE INDEX nfamily_score_index ON nfamily (score);
 CREATE INDEX nfamily_percent_identity_index ON nfamily (percent_identity);
 
 CREATE INDEX nsequence_run_id_index ON nsequence (run_id);
-CREATE INDEX nsequence_genbank_id_index ON nsequence (genbank_id);
+CREATE INDEX nsequence_sequence_accession_index ON nsequence (sequence_accession);
 CREATE INDEX nsequence_score_index ON nsequence (score);
 CREATE INDEX nsequence_percent_identity_index ON nsequence (percent_identity);
-CREATE INDEX nsequence_genbank_id_score_index ON nsequence (genbank_id, score);
+CREATE INDEX nsequence_sequence_accession_score_index ON nsequence (sequence_accession, score);
 
 -- views
 CREATE INDEX nfamily_counts_family_name_index ON nfamily_counts (family_name);
-CREATE INDEX nsequence_counts_genbank_id_index ON nsequence_counts (genbank_id);
+CREATE INDEX nsequence_counts_sequence_accession_index ON nsequence_counts (sequence_accession);
 ```
 
 ### RdRP
@@ -194,15 +194,15 @@ CREATE INDEX rfamily_family_name_index ON rfamily (family_name);
 CREATE INDEX rfamily_score_index ON rfamily (score);
 CREATE INDEX rfamily_percent_identity_index ON rfamily (percent_identity);
 
-CREATE INDEX rdrp_run_id_index ON rdrp (run_id);
-CREATE INDEX rdrp_sequence_accession_index ON rdrp (sequence_accession);
-CREATE INDEX rdrp_score_index ON rdrp (score);
-CREATE INDEX rdrp_percent_identity_index ON rdrp (percent_identity);
+CREATE INDEX rsequence_run_id_index ON rsequence (run_id);
+CREATE INDEX rsequence_sequence_accession_index ON rsequence (sequence_accession);
+CREATE INDEX rsequence_score_index ON rsequence (score);
+CREATE INDEX rsequence_percent_identity_index ON rsequence (percent_identity);
 
 -- views
 CREATE INDEX rphylum_counts_phylum_name_index ON rphylum_counts (phylum_name);
 CREATE INDEX rfamily_counts_family_name_index ON rfamily_counts (family_name);
-CREATE INDEX rdrp_counts_sequence_accession_index ON rdrp_counts (sequence_accession);
+CREATE INDEX rsequence_counts_sequence_accession_index ON rsequence_counts (sequence_accession);
 ```
 
 ### Metadata
@@ -221,9 +221,9 @@ CREATE INDEX rdrp_pos_run_id_index ON rdrp_pos (run_id);
 
 ```sh
 export ORIGINAL_CLUSTER_ID="serratus-aurora"
-export SNAPSHOT_ID="serratus-aurora-20210306"
-export RESTORE_CLUSTER_ID="serratus-aurora-20210306"
-export RESTORE_INSTANCE_ID="serratus-aurora-20210306-main"
+export SNAPSHOT_ID="serratus-aurora-20210315"
+export RESTORE_CLUSTER_ID="serratus-aurora-20210315"
+export RESTORE_INSTANCE_ID="serratus-aurora-20210315-main"
 
 # create snapshot
 aws rds create-db-cluster-snapshot \
