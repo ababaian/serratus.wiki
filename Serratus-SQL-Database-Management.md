@@ -25,7 +25,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
         - **rsra**
         - **rphylum**
         - **rfamily**
-        - **rdrp**
+        - **rsequence**
 - BioSample/SRA metadata. Created by [biosample-sql](https://github.com/serratus-bio/biosample-sql) and [sraruninfo-sql](https://github.com/serratus-bio/sraruninfo-sql).
     - **biosample**: all BioSamples (as of 2021/02/23) with geospatial data extracted if available
     - **biosample_geocode**: internal table for mapping geospatial text values to x/y coordinate values
@@ -76,9 +76,9 @@ CREATE MATERIALIZED VIEW nfamily_list AS
     ORDER BY family_name;
 
 CREATE MATERIALIZED VIEW nsequence_list AS
-    SELECT sequence_accession
+    SELECT sequence_accession, virus_name
     FROM nsequence
-    GROUP BY sequence_accession
+    GROUP BY sequence_accession, virus_name
     ORDER BY sequence_accession;
 ```
 
@@ -113,9 +113,9 @@ CREATE MATERIALIZED VIEW rfamily_list AS
     ORDER BY family_name;
 
 CREATE MATERIALIZED VIEW rsequence_list AS
-    SELECT sequence_accession
+    SELECT sequence_accession, virus_name
     FROM rsequence
-    GROUP BY sequence_accession
+    GROUP BY sequence_accession, virus_name
     ORDER BY sequence_accession;
 ```
 
