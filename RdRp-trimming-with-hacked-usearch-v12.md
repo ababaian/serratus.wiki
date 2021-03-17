@@ -1,4 +1,4 @@
-Binary is here: [https://drive5.com/tmp/usearch12_trim](https://drive5.com/tmp/usearch12_trim)
+Binary is here: [https://drive5.com/downloads/usearch12_trim](https://drive5.com/downloads/usearch12_trim)
 
 ## Usage
 
