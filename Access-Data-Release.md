@@ -13,6 +13,7 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 3) [Summary-level data](.summary-Reports)
 4) Alignment-level data (`.bam` or `.pro`, see notes below)
 5) [Assembly-level assemblies](Assembly-Data)
+6) [RdRP sequences including previously known and Serratus (PALMdb)](https://github.com/rcedgar/palmdb)
 
 
 ## Folder organization
@@ -150,3 +151,7 @@ All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license
 - [TgutDV: _Taeniopygia guttata_ Deltavirus](assets/darwin.fa)
 - [BglaDV: _Benthosema glaciale_ Deltavirus](assets/andy.fa)
 - [IchiDV: _Indirana chiravasi_ Deltavirus](assets/pete.fa)
+
+# RdRP barcode sequence database
+
+**PALM**db is a database of viral polymerase palmprint (barcode) sequences classified by (1) taxonomy and (2) species-like operational taxonomic units (OTUs) obtained by clustering at 90% sequence identity. **PALM**db was created using the [palmscan](https://github.com/rcedgar/palmscan) algorithm to mine public sequence databases and Serratus contigs. The [2021-03-14 update](https://github.com/rcedgar/palmdb/tree/main/2021-03-14) includes 250,799 novel Serratus palmprint sequences, representing 132,992 new OTUs.

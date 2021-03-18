@@ -5,12 +5,13 @@
 ### Raw Data
 
 - **[[Access Data Release]]**
-   - [[SRA queries]]
    - [[SQL-Schema]]
-   - [Case study: Fr4NK](Fr4NK)
-   - [Case study: Deltaviruses](deltavirus)
-- **[[Working Data Dir]]**
-- **[[.summary Reports]]**
+   - [[Working Data Dir]]
+- **Data Types**
+   - [[SRA queries]]
+   - [[.summary Reports]]
+   - [[Assembly Data]]
+   - [RdRP sequences and OTUs](https://github.com/rcedgar/palmdb)
 - **[[Sequence References]]**
    - [cov3ma](ref_cov3ma)
    - [rdrp1](ref_rdrp1)
@@ -19,8 +20,11 @@
 ### Serratus Explorer (serratus.io)
 
 - **[Overview & Navigation](Serratus-Explorer)**
+   - [Case study: Fr4NK Coronavirus](Fr4NK)
+   - [Case study: Deltaviruses](deltavirus)
    - [Case Study: Kenya Virome](Kenya-Virome)
    - [Case Study: Camaroon Gut Coronavirus](camaroon-gut)
+- **[Sources of error](Sources-of-Error)**
 
 ### Usage
 - **[[Running Serratus]]**

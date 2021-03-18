@@ -1,6 +1,8 @@
 ## Current release
 
-[https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2021-01-25/otus-2021-01-25.tar.gz](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2021-01-25/otus-2021-01-25.tar.gz)
+**PALM**db database with previously known plus Serratus OTUs [palmdb repo on GitHub](https://github.com/rcedgar/palmdb)
+
+Reference OTUs used in Serratus data analysis [https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2021-01-25/otus-2021-01-25.tar.gz](https://serratus-public.s3.amazonaws.com/rce/rdrp_otus/2021-01-25/otus-2021-01-25.tar.gz)
 
 ## Motivation and guiding principles
 
