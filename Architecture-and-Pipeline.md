@@ -16,3 +16,9 @@ The workhorse for `Serratus` is currently the `C5.large` EC2 instance on AWS. Ea
 To detect known and diverged viruses, we selected `bowtie2` for nucleotide alignment and `diamond2` for translated-nucleotide alignment. Each SRA accession is downloaded (`prefetch`), decompressed (`fastq-dump`) and `split` into equal-sized "blocks" of 1 million reads. This allows for a highly uniform and predictable workload, and independent scaling of `download` instances and `alignment` instances` to provide optimal resource usage.
 
 Any input collection of nucleotide or protein sequences can be queried with `Serratus`. For more details about the searches we performed see [Sequence-Resources](https://github.com/ababaian/serratus/wiki/Sequence-References).
+
+## Real-time Cluster Monitoring
+
+We implemented a `Grafana`/`Prometheus` cluster monitoring system. Performance of the cluster can be monitored at high granularity in real time to ensure smooth performance and to avoid cost over-runs.
+
+![serratus dashboard](img/serratus_dashboard.png)
