@@ -31,6 +31,7 @@
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 - **[Cloud Budgeting](budget)**
+- **[Data Policy / Courtesy](Data-Courtesy)**
 
 ### Contributing
 
