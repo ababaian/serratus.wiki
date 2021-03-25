@@ -1,6 +1,6 @@
 # `s3://lovelywater/` : Serratus data-warehouse
 
-**Current Version**: v210225
+**Current Version**: v210324
 
 Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "_lovelywater_".
 
@@ -12,9 +12,8 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 2) [SRA Run Info Queries](SRA-queries)
 3) [Summary-level data](.summary-Reports)
 4) Alignment-level data (`.bam` or `.pro`, see notes below)
-5) [Assembly-level assemblies](Assembly-Data)
-6) [RdRP sequences including previously known and Serratus (PALMdb)](https://github.com/rcedgar/palmdb)
-
+5) [Assembly-level data](Assembly-Data)
+6) [RdRP barcode sequences (`PALMdb`)](https://github.com/rcedgar/palmdb)
 
 ## Folder organization
 
@@ -23,13 +22,13 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 │
 ⦿ Common files
-├── seq/              # Reference sequences used for searches     
+├── seq/              # Reference sequences used for searches
 │   └─── cov3ma/      # Nucleotide vertebrate viral pangenome
 │   └─── protref5/    # Protein vertebrate viral panproteome
-│   └─── rdrp1/       # viral RNA dependent RNA polymerase collection          ***
+│   └─── rdrp1/       # viral RNA dependent RNA polymerase collection
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
-│   └─── README.md    # Search queries used to generate sra lists              ***
-│   └─── *Query*      # (see below)                                            ***
+│   └─── README.md    # Search queries used to generate sra lists
+│   └─── *Query*      # (see below)
 │
 ⦿ Nucleotide search files
 ├── bam/              # .bam    : Aligned files
@@ -45,10 +44,11 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├── rsummary/         # .psummary: Alignment summaries for rdrp-search
 │
 ⦿ Assembly and annotation files
-├── assembly/         # Viral assembly and annotation data                     ***
-│   └─── cov/         # .fasta   : Assembled/filtered coronaviruses            ***
-│   └─── contigs/     # CoronaSPAdes output, contigs, graphs, stats...         ***
+├── assembly/         # Viral assembly and annotation data
+│   └─── cov/         # .fasta   : Assembled/filtered coronaviruses
+│   └─── contigs/     # CoronaSPAdes output, contigs, graphs, stats...
 │   └─── annotation/  # CoV annotation and taxonomic assignments
+│   └─── micro/       # Micro-assemblies (e.g. RdRP-read)                       ***
 │
 ⦿ Index Files
 ├ index.tsv           # Index file of completed nucleotide SRA accessions
@@ -60,7 +60,7 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 
 
   *Query Sets*
-  ├ v201210/          # Query sets from major version v210225                  ***
+  ├ v201210/          # Query sets from major version v210225
   ├ hu                # Human (public) RNAseq and metagenomics
   ├ hu_meta           # Human (public) metagenomics
   ├ mu                # Mouse RNAseq and metagenomics
@@ -144,7 +144,8 @@ All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license
 
 # Genomes and Contigs
 
-- [Coronavirus master table assemblies](https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz)
+- [Coronavirus assemblies (11K, revision 1)](https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz)
+- [RdRP micro-assembly contigs (488K runs)](https://lovelywater.s3.amazonaws.com/assemblies/micro/rdrp1.mu.fa)
 - [MmonDV: _Marmota monax_ Deltavirus](assets/murray.fa)
 - [OvirDV: _Odocoileus virginianus_ Deltavirus](assets/bambi.fa)
 - [PmacDV: _Peropteryx macrotis_ Deltavirus](assets/lassie.fa)
