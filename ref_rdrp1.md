@@ -2,7 +2,8 @@
 
 For the translated-nucleotide search of viral RNA-dependent RNA polymerase (RdRP). Also referred to "RdRP search" in the main Serratus manuscript.
 
-- Sequence Files: `s3://lovelywater/seq/rdrp1/`
+- [`rdrp1.fa`](https://s3.amazonaws.com/lovelywater/seq/rdrp1/rdrp1.fa)
+- Sequence and Index Directory: `s3://lovelywater/seq/rdrp1/`
 - Make [notebook entry](https://github.com/ababaian/serratus/blob/diamond-dev/notebook/201213_Run_rdrp0_pilot.ipynb)
 
 ## Description
