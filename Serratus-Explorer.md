@@ -63,3 +63,5 @@ These are visualizations of the [summary data format](.summary-Reports)
 ![Kenyan Virome](img/4_kenya_virome_navi.png)
 
 For analysis see: [Kenya Virome - SRR4255944](Kenya-Virome)
+
+See also: [Interpreting Error](Sources-of-Error)
