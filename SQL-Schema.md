@@ -16,7 +16,7 @@ There are two primary ways to access the SQL server:
 
 ## Connection Details
 
-- Endpoint: `serratus-aurora-20210315.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
+- Endpoint: `serratus-aurora-20210406.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Database: `summary`
 - Username: `public_reader`
 - Password: `serratus`

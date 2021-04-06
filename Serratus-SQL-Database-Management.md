@@ -26,6 +26,7 @@ Periodically, a publicly accessible, always-on, Aurora Provisioned instance is c
     - **srarun**: metadata for all SRA run accessions in the Serratus search space
     - **srarun_geo_coordinates**: all from **srarun** with x/y coordinates from **biosample_geo_coordinates**
 - **rdrp_pos**: uploaded from Artem's rdrp_pos.csv
+- **analysis_index_uploaded_cols**: uploaded from Artem's index for `assembly`, `micro`
 
 ## Creating Users
 
@@ -73,6 +74,22 @@ CREATE MATERIALIZED VIEW nsequence_list AS
     FROM nsequence
     GROUP BY sequence_accession, virus_name
     ORDER BY sequence_accession;
+
+CREATE MATERIALIZED VIEW analysis_index AS
+    SELECT
+        run_id,
+        s.run_id IS NOT NULL AS srarun,
+        nsra.run_id IS NOT NULL AS nsra,
+        psra.run_id IS NOT NULL AS psra,
+        sgc.run_id IS NOT NULL AS geo,
+        upl.micro IS TRUE AS micro,
+        upl.assembly IS TRUE AS assembly
+    FROM (SELECT run AS run_id FROM srarun) AS s
+    FULL JOIN nsra USING (run_id)
+    FULL JOIN rsra USING (run_id)
+    FULL JOIN psra USING (run_id)
+    FULL JOIN srarun_geo_coordinates sgc USING (run_id)
+    FULL JOIN analysis_index_uploaded_cols upl USING (run_id);
 ```
 
 ### RdRP
@@ -208,6 +225,7 @@ CREATE INDEX biosample_geo_coordinates_biosample_id_index ON biosample_geo_coord
 CREATE INDEX srarun_geo_coordinates_run_id_index ON srarun_geo_coordinates (run_id);
 
 CREATE INDEX rdrp_pos_run_id_index ON rdrp_pos (run_id);
+CREATE INDEX analysis_index_run_id_index ON analysis_index (run_id);
 ```
 
 ## Creating a Public Instance
