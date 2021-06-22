@@ -37,7 +37,7 @@ We will select the `SRR9968562` dataset, which has a 100 score, 64% read-identit
 
 This is a view of all RNA viral reads in `SRR9968562`. There are matches to two families: 17K reads for Flaviridae, and 84 reads for Permutotetraviridae.
 
-Click on `Flaviridae` to expand the family to the "per sequence" distribution of the reads.
+Click on the coverage-heatmap beside `Flaviridae` to expand the family to the "per sequence" distribution of the reads.
 
 The majority of the reads map to [Wenzhou Shark Flavivirus (AVM87250)](https://www.ncbi.nlm.nih.gov/protein/AVM87250) at 64% ientity. A good candidate for a novel virus.
 
