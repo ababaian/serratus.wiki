@@ -2,10 +2,10 @@
 
 [15 minutes] The easiest way to navigate to a novel virus is to use the [serratus.io](https://serratus.io) graphical web interface. This provides a high-level overview of the datasets in the form of aggregated [.summary reports](https://github.com/ababaian/serratus/wiki/.summary-Reports).
 
-1. Navigate to [serratus.io - RdRP Explorer](https://serratus.io/explorer-rdrp).
+### 1. Navigate to [serratus.io - RdRP Explorer](https://serratus.io/explorer-rdrp).
 
 
-2. Creating a "Search Query".
+### 2. Creating a "Search Query".
 
  We will perform a **Family-level** search for **Flaviviridae**.
 
@@ -23,7 +23,7 @@ From the drop-down menu, select `Flaviviridae`. Known viruses will approximately
 
 Note the URL, to reproduce the search results: `https://serratus.io/explorer-rdrp?family=Flaviviridae&identity=45-90&score=50-100#result`
 
-3. "Query Results".
+### 3. "Query Results".
 
 There are 1,650 sequencing datasets (10 results per page, 165 pages), which match our query. Click `Download Matches` if you would like a `.csv` of the results.
 
@@ -33,7 +33,7 @@ We will select the `SRR9968562` dataset, which has a 100 score, 64% read-identit
 ![Novel Flaviviruses](img/tutorial/novel_A_3.png)
 
 
-4. "Dataset Results".
+### 4. "Dataset Results".
 
 This is a view of all RNA viral reads in `SRR9968562`. There are matches to two families: 17K reads for Flaviridae, and 84 reads for Permutotetraviridae.
 
@@ -47,7 +47,7 @@ There are 6 links at the top of the page starting with `SRA` which links to the 
 
 Click to download `rdrp`.
 
-5. "Microassembly".
+### 5. "Microassembly".
 
 All the reads mapped to `rdrp1` from `SRR9968562` were assembled to yield rdrp-containing contigs, we refer to this as microassembly. Open this fasta file in your favourite text editor.
 
@@ -82,7 +82,7 @@ AACACTCGCAGCAATCCTACGGGGGAGACGTCTGTTAGCATGTACCTACCAATCCCTGGG
 CTTGCTCTCATCAACGGTTCCAGTACCCTATCCCAGATCGG
 ```
 
-6. "BLASTX" against `nr` database
+### 6. "BLASTX" against `nr` database
 
 To test the hypothesis that this is a novel sequence, we will run the [`BLASTX`](
 https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastx&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) against the NCBI Non-Redundant Protein (`nr`) database on their webserver:
@@ -93,9 +93,9 @@ In this case, this sequence had been previously identified by [Lay et al.,](http
 
 Remember with `Serratus` we identified 130,000+ novel RNA viruses, and all of these were evalulated against the `nr` database as being below 90% identity. There's always more viruses to find...
 
-7. Repeat steps 4-6... and/or
+### 7. Repeat steps 4-6... and/or
 
-8. "Sequence Targetted Search"
+### 8. "Sequence Targetted Search"
 
 From the last search we identified a "space" containing novel flaviviruses. We can refine our search to find sequences in specifically this vicinity of *Flaviviridae*.
 
