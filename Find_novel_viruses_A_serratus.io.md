@@ -43,13 +43,13 @@ The majority of the reads map to [Wenzhou Shark Flavivirus (AVM87250)](https://w
 
 ![Termite Flavivirus](img/tutorial/novel_A_4.png)
 
-There are 6 links at the top of the page starting with `SRA` which links to the NCBI-SRA page for this dataset and ends with `rdrp` which links to the microassembly for this dataset.
 
-Click to download `rdrp`.
 
 ### 5. "Microassembly".
 
-All the reads mapped to `rdrp1` from `SRR9968562` were assembled to yield rdrp-containing contigs, we refer to this as microassembly. Open this fasta file in your favourite text editor.
+There are 6 links at the top of the page starting with `SRA` which links to the NCBI-SRA page for this dataset and ends with `rdrp` which links to the microassembly for this dataset.
+
+All the reads mapped to `rdrp1` from `SRR9968562` were assembled to yield rdrp-containing contigs, we refer to this as microassembly. Click to download `rdrp` to download the microassembly. Open this fasta file in your favourite text editor.
 
 The highest coverage contig is (which we know from the summary will be the Flavivirus).
 
@@ -85,7 +85,7 @@ CTTGCTCTCATCAACGGTTCCAGTACCCTATCCCAGATCGG
 ### 6. "BLASTX" against `nr` database
 
 To test the hypothesis that this is a novel sequence, we will run the [`BLASTX`](
-https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastx&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) against the NCBI Non-Redundant Protein (`nr`) database on their webserver:
+https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastx&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) of this microassembly sequence against the NCBI Non-Redundant Protein (`nr`) database on their webserver:
 
 ![BLASTX results](img/tutorial/novel_A_6.png)
 
@@ -127,7 +127,7 @@ GCAGCCTTGGCAGTGCGCAGCGTGTGCCCG
 
 ![Lepisma virus](img/tutorial/novel_A_8B.png)
 
-`DRR140412` and `DRR140411` are from *Dianemobius nigrofasciatus* a cricket. Again testing with `BLASTX` against `nr` we see this is a novel virus in the correct vicinity.
+`DRR140412` and `DRR140411` are from *Dianemobius nigrofasciatus*, a cricket. Again testing with `BLASTX` against `nr` we see this is a novel virus in the correct vicinity.
 
 ```
 >DRR140412 NODE_2_length_892_cov_10.260973
@@ -152,10 +152,11 @@ TCATCACTCACGTCTGTTAGTGTATAACGCATGATCTTCTGGTTTACTTTAG
 
 ### Conclusion
 
+That's it! You've used the `Serratus` platform to uncover novel viruses. 
+
 Here we have provided an overview on how to apply the `serratus.io` web interface to easily "click and discover" novel viruses. As you interface the data more, you will grow an intuition for paths to identifying novel viruses and what they "look like".
 
 In all forms of analysis, this is by far the fastest and easiest way to reach the relevant data. Even when doing systematic analyses as outlined in further tutorials, we come back to the steps outlined above as a sanity check and means of confirming the validity of what a larger analysis is telling us.
-
 
 ### See Also:
 
