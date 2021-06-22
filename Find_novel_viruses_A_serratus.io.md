@@ -17,7 +17,7 @@ There are three controls:
 
 - **Score**: Is a heuristic score accounting for the number of mapped reads and the span-coverage of a reference sequence. A *>80* will often yield a complete RdRP, *>50* will often yield a partial RdRP, *>10* may yield a partial RdRP sequence.
 
-![Main Explorer Query](img/tutorial/novel_A_1.png)
+![Main Explorer Query](img/tutorial/novel_A_2.png)
 
 From the drop-down menu, select `Flaviviridae`. Known viruses will approximately fall in the 90%-100% identity range, so we will focus on the <50%-90% mapped-read identity range with scores of 50-100. Click `View Matches`.
 
