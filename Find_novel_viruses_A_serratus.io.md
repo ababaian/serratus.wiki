@@ -2,6 +2,9 @@
 
 [15 minutes] The easiest way to navigate to a novel virus is to use the [serratus.io](https://serratus.io) graphical web interface. This provides a high-level overview of the datasets in the form of aggregated [.summary reports](https://github.com/ababaian/serratus/wiki/.summary-Reports).
 
+## Prerequisites
+- Web browser
+
 ### 1. Navigate to [serratus.io - RdRP Explorer](https://serratus.io/explorer-rdrp).
 
 
@@ -160,6 +163,7 @@ In all forms of analysis, this is by far the fastest and easiest way to reach th
 
 ### See Also:
 
+- [Novel Bornaviruses in colubrid and viperid snakes](https://link.springer.com/article/10.1007/s00705-021-05138-3) is great example of the next steps to turn your findings into a short paper
 - Serratus.io [basic overview](https://github.com/ababaian/serratus/wiki/Serratus-Explorer)
 - Accessing the [`SQL` database directly](https://github.com/ababaian/serratus/wiki/SQL-Schema)
 - [`rdrp1`](https://github.com/ababaian/serratus/wiki/ref_rdrp1) reference query sequences
