@@ -144,8 +144,8 @@ All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license
 
 # Genomes and Contigs
 
-- [Coronavirus assemblies (11K, revision 1)](https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz)
-- [RdRP micro-assembly contigs (488K runs)](https://lovelywater.s3.amazonaws.com/assemblies/micro/rdrp1.mu.fa)
+- [Coronavirus assemblies (11K, revision 1)](https://serratus-public.s3.amazonaws.com/assembly/master_table_assemblies.tar.gz)
+- [RdRP micro-assembly contigs (488K runs)](https://lovelywater.s3.amazonaws.com/assembly/micro/rdrp1.mu.fa)
 - [MmonDV: _Marmota monax_ Deltavirus](assets/murray.fa)
 - [OvirDV: _Odocoileus virginianus_ Deltavirus](assets/bambi.fa)
 - [PmacDV: _Peropteryx macrotis_ Deltavirus](assets/lassie.fa)
