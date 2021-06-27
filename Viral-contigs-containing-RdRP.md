@@ -36,7 +36,7 @@ Tentative taxonomies were predicted by a simple consenses method. The [usearch_g
 `8 NR_evalue` E-value of top hit in NR.     
 `9 NV_label` Label of top hit in NV.     
 `10 NV_pctid` Identity of top hit in NV.     
-`11 NV_evalue` E-value of top hit in NR.     
+`11 NV_evalue` E-value of top hit in NV.     
 `12 PalmDB_label` Label of top hit to PalmDB species-like OTU.     
 `13 PalmDB_pctid` Identity to PalmDB OTU.     
 `14 phylum` Tentative phylum     
