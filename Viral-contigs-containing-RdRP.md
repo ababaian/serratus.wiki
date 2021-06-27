@@ -22,7 +22,7 @@ A contig is classified as `known` if its palmprint has >= 90% identity in a [dia
 
 ## Tentative taxonomy assignment
 
-Tentative taxonomies were predicted by a simple consenses method. The [usearch_global](https://www.drive5.com/usearch/manual/cmd_usearch_global.html) command in [usearch](https://drive5.com/usearch/) was used to search the named viral (NV) subset of PalmDB release 2021-03-14 [named.fa.gz](https://github.com/rcedgar/palmdb/blob/main/2021-03-14/named.fa.gz). The top 10 hits were considered for each palmprint, and the majority name assigned at each rank. If there was no majorty, no name is assigned. Identity thresholds were applied: phylum=0%, class=30%, order=30%, family=40%. genus=70%, species=90%. If a hit had identity less than the threshold, the name at that rank is excluded.
+Tentative taxonomies were predicted by a simple consensus method. The [usearch_global](https://www.drive5.com/usearch/manual/cmd_usearch_global.html) command in [usearch](https://drive5.com/usearch/) was used to search the named viral (NV) subset of PalmDB release 2021-03-14 [named.fa.gz](https://github.com/rcedgar/palmdb/blob/main/2021-03-14/named.fa.gz). The top 10 hits were considered for each palmprint, and the majority name assigned at each rank. If there was no majority, no name is assigned. Identity thresholds were applied: phylum=0%, class=30%, order=30%, family=40%. genus=70%, species=90%. If a hit had identity less than the threshold, the name at that rank is excluded.
 
 ## Fields in rdrp_contigs.tsv
 
