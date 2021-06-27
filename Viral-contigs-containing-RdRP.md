@@ -38,7 +38,7 @@ Tentative taxonomies were predicted by a simple consensus method. The [usearch_g
 `10 NV_pctid` Identity of top hit in NV.     
 `11 NV_evalue` E-value of top hit in NV.     
 `12 PalmDB_label` Label of top hit to PalmDB species-like OTU.     
-`13 PalmDB_pctid` Identity to PalmDB OTU.     
+`13 PalmDB_pctid` Identity to PalmDB sOTU.     
 `14 phylum` Tentative phylum     
 `15 class` Tentative class     
 `16 order` Tentative order     
