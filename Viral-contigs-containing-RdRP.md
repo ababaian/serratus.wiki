@@ -8,7 +8,7 @@ Tarball contains two files:
 
 ## Classification as viral and known/novel
 
-A contig is classified as `viral` if (1) it has a high-confiidence RdRP according to [palmscan](https://github.com/rcedgar/palmscan), and (2) it has an E-value <= 1e-6 in a [diamond](https://github.com/bbuchfink/diamond) search of the named viral subset of [PalmDB](https://github.com/rcedgar/palmdb). Otherwise, it is undetermined (`undet`).
+A contig is classified as `viral` if (1) it has a high-confidence RdRP according to [palmscan](https://github.com/rcedgar/palmscan), and (2) it has an E-value <= 1e-6 in a [diamond](https://github.com/bbuchfink/diamond) search of the named viral subset of [PalmDB](https://github.com/rcedgar/palmdb). Otherwise, it is undetermined (`undet`).
 
 A contig is classified as `known` if its palmprint has >= 90% identity in a [diamond](https://github.com/bbuchfink/diamond) search of the NCBI non-redundant protein database [NR](https://www.ncbi.nlm.nih.gov/protein/), otherwise it is `novel`.
 
