@@ -31,10 +31,10 @@ Tentative taxonomies were predicted by a simple consensus method. The [usearch_g
 `3 Length` Contig length     
 `4 Depth` Mean coverage (read depth)     
 `5 Category` One of viral/novel, viral/known, undet/novel, undet/known     
-`6 NR_label` Label of top hit in NR.     
+`6 NR_label` Label of top hit to non-redundant protein NR.     
 `7 NR_pctid` Identity of top hit in NR.     
 `8 NR_evalue` E-value of top hit in NR.     
-`9 NV_label` Label of top hit in NV.     
+`9 NV_label` Label of top hit to named viral (NV).     
 `10 NV_pctid` Identity of top hit in NV.     
 `11 NV_evalue` E-value of top hit in NV.     
 `12 PalmDB_label` Label of top hit to PalmDB species-like OTU.     
