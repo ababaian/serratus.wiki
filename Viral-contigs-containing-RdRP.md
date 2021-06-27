@@ -1,6 +1,6 @@
 ## Download
 
-[https://serratus-public.s3.amazonaws.com/rdrp_contigs/rdrp_contigs.tar.gz](https://serratus-public.s3.amazonaws.com/rdrp_contigs/rdrp_contigs.tar.gz) 
+[https://serratus-public.s3.amazonaws.com/rdrp_contigs/rdrp_contigs.tar.gz](https://serratus-public.s3.amazonaws.com/rdrp_contigs/rdrp_contigs.tar.gz) (1Gb tarball)    
 
 Tarball contains two files:    
    `rdrp_contigs.fa` (2.9 Gb FASTA) Serratus contigs with palmprint detected by [palmscan](https://github.com/rcedgar/palmscan)    
