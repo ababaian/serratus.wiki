@@ -1,11 +1,15 @@
 # Finding novel viruses
 
-We are often asked, "How do I find novel RNA viruses related to _X_?". These tutorial outlines the lines of attack for this question, in increasing difficulty and rigour.
+We are often asked, "How do I find novel RNA viruses related to _X_?". These tutorial outlines multiple lines of attack for this question, in increasing difficulty and rigour.
 
-## A. [Serratus.io Lookup [15 m]](Find_novel_viruses_A_serratus.io)
+## A. [Serratus.io Lookup](Find_novel_viruses_A_serratus.io) [15 m]
 
 The easiest way to navigate to a novel virus is to use the [serratus.io](https://serratus.io) graphical web interface. "Click to discover".
 
-## B. RdRP palmprint sequence-search [2-4 h] (TODO)
+## B. [RdRP palmprint sequence-search](Find_novel_viruses_B_palmdb) [2-4 h]
 
-## C. RdRP micro-assembly sequence-search [2-4 h] (TODO)
+Sequence-based search with **high specificity** for novel viruses based on [PalmDB](https://github.com/rcedgar/palmdb) sequences. "Script to discover".
+
+## C. [RdRP microassembly sequence-search](Find_novel_viruses_c_microassembly)  [2-4 h]
+
+Sequence-based search with **high sensitivity** for novel viruses based on micro-assembled sequences. "Script to discover".

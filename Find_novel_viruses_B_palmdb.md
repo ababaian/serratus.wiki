@@ -111,10 +111,13 @@ diamond blastp \
 
 Which generated the output file: `waxsystermes_palmdb_otu.out`
 
-There are `229` unique palmprint sequences ranging from 100% to 29.7% identity. For example, line 3 can be read as:
+There are `229` unique palmprint sequences ranging from 100% to 29.7% identity. For example, line 3:
 
+```
 SRR9968562_waxsystermes_virus_microassembly	210	319	493	u5157	2	115	115	44.7	5.02e-22	57M1D34M3D19M	IQDDTAGWDTRLHDDVLECEQSFLCDFAESEEHIKHILRIYKNYRNPMIKLTDDSGTRDLILIGKGQRCSGTVVTYSMNTITNTVVQMMRMQEVLELSNEECLHKMMVSGDDCLL
+```
 
+Can be read as:
 
 ```
 query name:				SRR9968562_waxsystermes_virus_microassembly
@@ -131,9 +134,9 @@ percent_identity:		44.7
 expectance_value:		5.02e-22
 CIGAR_string:			57M1D34M3D19M
 target_sequence:		IQDDTAGWDTRLHDDVLECEQSFLCDFAESEEHIKH
-						ILRIYKNYRNPMIKLTDDSGTRDLILIGKGQRCSGT
-						VVTYSMNTITNTVVQMMRMQEVLELSNEECLHKMMV
-						SGDDCLL
+				ILRIYKNYRNPMIKLTDDSGTRDLILIGKGQRCSGT
+				VVTYSMNTITNTVVQMMRMQEVLELSNEECLHKMMV
+				SGDDCLL
 ```
 
 From the `Waxystermes Virus` sequence, the sub-sequence 210-319 (corresponding to the palmprint), matches palmprint `u5157` at `44.7%` identity.
@@ -173,7 +176,7 @@ Generate the multiple sequence alignment with `muscle`:
 muscle -in waxsystermes_palmdb_otu_40.fa -out waxsystermes_palmdb_otu_40.msa.fa
 ```
 
-Visualize in with your favorite msa-viewer (`Jalview`) and make a simple neighbour-joining tree. You can see here the clean alignment of motif A, B and C within the palmprints, with perfect conservation of the catalytic residues making up the "supermotif" (D....D SG GDD). This is a good time to check for anomolies, or alignments/sequences which stand out.
+Visualize in with your favorite msa-viewer (`Jalview`) and make a simple neighbour-joining tree. You can see here the clean alignment of motif A, B and C within the palmprints, with perfect conservation of the catalytic residues making up the "supermotif" (`D....D SG GDD`). This is a good time to check for anomolies, or alignments/sequences which stand out.
 
 ![MSA](img/tutorial/novel_B_4A.png)
 
@@ -243,23 +246,24 @@ serratus	v110633	u69036
 serratus	v24878	u181012
 serratus	v57722	u284206
 serratus	v69588	u54012
+serratus  NA  u215588
+serratus  NA  u128522
+serratus  NA  u253902
+serratus  NA  u167839
+serratus  NA  u142544
 ```
 
-Noting that 5 sequences `u215588, u128522, u253902, u167839, and u142544` were not in the source list, (they are serratus derived, this is a bug we're fixing).
-
-### 7. Search against `nr` database
+Noting that 5 sequences are listed here with source `NA`, `u215588, u128522, u253902, u167839, and u142544` were not in the source list, (they are serratus derived, this is a minor bug with some Serratus sequences missing).
 
 ### Conclusion
 
-That's it! You've used the `Serratus` platform to uncover novel viruses. 
+That's it! You've used the `Serratus` and `palmDB` to start with an initial virus and expand the in the viscinity of those viruses.
+
+Depending on your research question, some key next steps will be
+
+  1. Search each sequence against `nr` database with `DIAMOND` or `BLASTP` (not shown)
+  2. Cross-reference each sequence with the available "microassembly" sequences to identify which libraries these viruses have been identified in. ( [See: Tutorial C](Find_novel_viruses_c_microassembly))
 
 Here we have provided an overview on how to apply the `serratus.io` web interface to easily "click and discover" novel viruses. As you interface the data more, you will grow an intuition for paths to identifying novel viruses and what they "look like".
 
 In all forms of analysis, this is by far the fastest and easiest way to reach the relevant data. Even when doing systematic analyses as outlined in further tutorials, we come back to the steps outlined above as a sanity check and means of confirming the validity of what a larger analysis is telling us.
-
-### See Also:
-
-- Serratus.io [basic overview](https://github.com/ababaian/serratus/wiki/Serratus-Explorer)
-- Accessing the [`SQL` database directly](https://github.com/ababaian/serratus/wiki/SQL-Schema)
-- [`rdrp1`](https://github.com/ababaian/serratus/wiki/ref_rdrp1) reference query sequences
-- Understanding [sources of error](https://github.com/ababaian/serratus/wiki/Sources-of-Error) for alignment-based analysis
