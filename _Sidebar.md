@@ -28,10 +28,15 @@
 
 ### Usage
 - **[[Running Serratus]]**
+- **[Finding Novel Viruses (tutorials)](Find_novel_viruses)**
+   - [via Serratus.io](Find_novel_viruses_A_serratus.io)
+   - [via PALMdb](Find_novel_viruses_B_palmdb)
+   - [via Microassembly](Find_novel_viruses_C_microassembly)
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 - **[Cloud Budgeting](budget)**
 - **[Data Policy / Courtesy](Data-Courtesy)**
+
 
 ### Contributing
 
