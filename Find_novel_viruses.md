@@ -10,6 +10,6 @@ The easiest way to navigate to a novel virus is to use the [serratus.io](https:/
 
 Sequence-based search with **high specificity** for novel viruses based on [PalmDB](https://github.com/rcedgar/palmdb) sequences. "Script to discover".
 
-## C. [RdRP microassembly sequence-search](Find_novel_viruses_c_microassembly)  [2-4 h]
+## C. [RdRP microassembly sequence-search](Find_novel_viruses_c_microassembly)  [4-8 h]
 
 Sequence-based search with **high sensitivity** for novel viruses based on micro-assembled sequences. "Script to discover".
