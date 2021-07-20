@@ -42,7 +42,7 @@ This is a view of all RNA viral reads in `SRR9968562`. There are matches to two 
 
 Click on the coverage-heatmap beside `Flaviridae` to expand the family to the "per sequence" distribution of the reads.
 
-The majority of the reads map to [Wenzhou Shark Flavivirus (AVM87250)](https://www.ncbi.nlm.nih.gov/protein/AVM87250) at 64% ientity. A good candidate for a novel virus.
+The majority of the reads map to [Wenzhou Shark Flavivirus (AVM87250)](https://www.ncbi.nlm.nih.gov/protein/AVM87250) at 64% identity. A good candidate for a novel virus.
 
 ![Termite Flavivirus](img/tutorial/novel_A_4.png)
 
@@ -168,3 +168,5 @@ In all forms of analysis, this is by far the fastest and easiest way to reach th
 - Accessing the [`SQL` database directly](https://github.com/ababaian/serratus/wiki/SQL-Schema)
 - [`rdrp1`](https://github.com/ababaian/serratus/wiki/ref_rdrp1) reference query sequences
 - Understanding [sources of error](https://github.com/ababaian/serratus/wiki/Sources-of-Error) for alignment-based analysis
+- Tutorial B: [RdRP palmprint sequence-search](Find_novel_viruses_B_palmdb)
+- Tutorial C: [RdRP microassembly sequence-search](Find_novel_viruses_C_microassembly)

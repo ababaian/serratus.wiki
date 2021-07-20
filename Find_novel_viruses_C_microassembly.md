@@ -147,6 +147,7 @@ The `120` libraries (all reads) are fully assembled with `coronaSPAdes` and the 
 #### Case Study (cont'd): Pungitius pungitius (Ninespine Stickleback) _SRR2976063_
 
 DIAMOND outputs:
+
 ```
 contig: SRR2976063_NODE_49267_length_338_cov_1.000000
 qstart: 12
@@ -217,7 +218,7 @@ Sbjct  713  MDDTCPLMILSDDGVAGPLVDHPLAIDVSDFRATLFYQNNVYLDDSKC  760
 
 ```
 
-Combined alignment of both fragments to Pacific Salmon Nidovirus with catalytic motifs shown. The similar identity suggests this comes from the same novel coronavirus, but the assembly is incomplete due to low coverage (approx. 1x) and this cannot be known with certainty. The partial motif A and motif B and C are recovered provides a near complete estimate of the `palmprint` identity of putative virus rdrp, well within novel species/genera range.
+Combined alignment of both fragments to Pacific Salmon Nidovirus with catalytic motifs shown. The similar identity suggests this comes from the same novel coronavirus, but the assembly is incomplete due to low coverage (approx. 1x) although this cannot be known with certainty. The partial motif A and motif B and C are recovered provides a near complete estimate of the `palmprint` identity of a putative virus rdrp, well within novel species/genera range.
 
 ```
 
@@ -307,5 +308,6 @@ That's it! You've used the `Serratus` microassembly data to mine for additional 
 
 ### See also
 
-- [Serratus.io Lookup](Find_novel_viruses_A_serratus.io)
-- [RdRP palmprint sequence-search](Find_novel_viruses_B_palmdb)
+- [Coronavirus Microassembly Fragment Annotation](Find_novel_viruses_C_novel_cov)
+- Tutorial A: [Serratus.io Lookup](Find_novel_viruses_A_serratus.io)
+- Tutorial B: [RdRP palmprint sequence-search](Find_novel_viruses_B_palmdb)

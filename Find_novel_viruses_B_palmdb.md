@@ -264,6 +264,9 @@ Depending on your research question, some key next steps will be
   1. Search each sequence against `nr` database with `DIAMOND` or `BLASTP` (not shown)
   2. Cross-reference each sequence with the available "microassembly" sequences to identify which libraries these viruses have been identified in. ( [See: Tutorial C](Find_novel_viruses_c_microassembly))
 
-Here we have provided an overview on how to apply the `serratus.io` web interface to easily "click and discover" novel viruses. As you interface the data more, you will grow an intuition for paths to identifying novel viruses and what they "look like".
+### See Also:
 
-In all forms of analysis, this is by far the fastest and easiest way to reach the relevant data. Even when doing systematic analyses as outlined in further tutorials, we come back to the steps outlined above as a sanity check and means of confirming the validity of what a larger analysis is telling us.
+- [Ribovirus classification by palmprints](https://www.biorxiv.org/content/10.1101/2021.03.02.433648v1) (preprint)
+- [PALMdb repository](https://github.com/rcedgar/palmdb)
+- Tutorial A: [Serratus.io Lookup](Find_novel_viruses_A_serratus.io)
+- Tutorial C: [RdRP microassembly sequence-search](Find_novel_viruses_C_microassembly)
