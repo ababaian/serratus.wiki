@@ -12,6 +12,8 @@ Conceptually this is analagous to performing a `blastp`/`blastx` search, with th
 - [`palmscan`](https://github.com/rcedgar/palmscan): palmprint detection tool
 - [`muscle`](http://drive5.com/muscle/): multiple sequence alignment
 
+#### [Download Tutorial B Files](https://s3.amazonaws.com/serratus.io/tutorial/serratus_tutb.tar.gz)
+
 #### Cloning PalmDB
 
 Create a local copy of `palmDB`

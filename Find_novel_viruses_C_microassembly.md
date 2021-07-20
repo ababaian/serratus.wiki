@@ -12,6 +12,9 @@ In brief microassembly is the process of using reads in a library which aligned 
 - [`DIAMOND`](https://github.com/bbuchfink/diamond) (v2.0.9+)
 - [`muscle`](http://drive5.com/muscle/): multiple sequence alignment
 
+#### [Download Tutorial C Files](https://s3.amazonaws.com/serratus.io/tutorial/serratus_tutc.tar.gz)
+
+
 ### 1. Curate query sequences
 
 The entire RdRP gene is longer than the palmprint sub-sequence used in `palmDB`, thus the micro-assemblies can contain any sub-sequence of RdRP, missing an intact palmprint (pp negative) of motifs A, B, and C. 
@@ -304,7 +307,6 @@ Sbjct  2290  ASGQFGFTPTCGGVA  2304
 ### Conclusion
 
 That's it! You've used the `Serratus` microassembly data to mine for additional viruses.
-
 
 ### See also
 
