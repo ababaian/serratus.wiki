@@ -270,5 +270,6 @@ Depending on your research question, some key next steps will be
 
 - [Ribovirus classification by palmprints](https://www.biorxiv.org/content/10.1101/2021.03.02.433648v1) (preprint)
 - [PALMdb repository](https://github.com/rcedgar/palmdb)
+- Tutorial: [Running DIAMOND nr search](DIAMOND-nr)
 - Tutorial A: [Serratus.io Lookup](Find_novel_viruses_A_serratus.io)
 - Tutorial C: [RdRP microassembly sequence-search](Find_novel_viruses_C_microassembly)

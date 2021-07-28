@@ -80,7 +80,7 @@ The `rdrp1_cov.out` file contains `159,742` contigs from `47,247` libraries that
 - E-value <1E-6
 - Focused on Epsilon-Group Coronaviridae (for tutorial)
 
-This reduces the hits to `120` libraries which will require manual curation and assembly.
+This reduces the hits to `120` libraries which will require manual curation and assembly. Note: these microassembly libraries should be treated as _hypotheses_ in which a CoV is potentially present. 
 
 ### 5. Manual Curation
 
@@ -143,9 +143,9 @@ The microassembly was quite fragmented, yielding 50 aa. This unsurprisingly enco
 
 It is worth spot-checking several of the libraries to manually "see" that the search yielded expected results. See: [Manual Curation of CoV-Epsy Hits](Find_novel_viruses_C_novel_cov)
 
-### 5. Full Assembly
+### 5. Full Assembly: Manual Inspection
 
-The `120` libraries (all reads) are fully assembled with `coronaSPAdes` and the contigs are searched with `DIAMOND` as in step 3. This recovers the original contig of 227 nt and a second matching contig of 338 nt (107 aa). Using HMM models for _Coronaviridae_, additional viral fragments can also be recovered and annotated on a case-by-case basis.
+The `120` libraries (all reads) are fully assembled with `coronaSPAdes` and the contigs are searched with `DIAMOND` as in step 3. For the case study this recovers the original contig of 227 nt and a second matching contig of 338 nt (107 aa). Using HMM models for _Coronaviridae_, additional viral fragments can also be recovered and annotated on a case-by-case basis.
 
 #### Case Study (cont'd): Pungitius pungitius (Ninespine Stickleback) _SRR2976063_
 
@@ -239,7 +239,7 @@ PsNV   650  SSGDATTAYANSAFNLFQVITSAVNRCMSTDRFDYRSFNHELYSNIYLLDTPDRGFVEKF
 
 Query  3    MQHTCPLMILSDDGVAGPLTDDPTACCLDDFKATLYYQNNVYLSDEKC              50
             M  TCPLMILSDDGVAGPL D P A  + DF+ATL+YQNNVYL D KC
-Sbjct  709  YNFMDDTCPLMILSDDGVAGPLVDHPLAIDVSDFRATLFYQNNVYLDDSKCWTEADVLKG  769
+PsNV   709  YNFMDDTCPLMILSDDGVAGPLVDHPLAIDVSDFRATLFYQNNVYLDDSKCWTEADVLKG  769
                       ********
                        motif C
 ```
@@ -304,12 +304,75 @@ Sbjct  2290  ASGQFGFTPTCGGVA  2304
 
 ```
 
+This demonstrates the utility of the palmprint sequence quite well. It provides an evolutionary unit measurement within the conserved RdRP from which to infer how related/distant two species are from one another. Since other genes, or even regions of genes diverge at different rates, using the same region of one gene allows for a common method for comparing RNA virus divergence, but as we see here, an intact palmprint is required to do so.
+
+
+### 6. Full Assembly: Filtering
+
+After spot-checking a few datasets we convince ourselves that we're in the correct vicinity for novel viruses. From the complete assembly of these 120 libraries there are `29732` contigs for which `DIAMOND` returned a potential `rdrp` match in `epsy_120_diamond_cov.out`. These sequences were then also [searched against the `nr` database](DIAMOND-nr) to deplete known sequences.
+
+Sequences are filtered down to `54` putative contigs from `32` librariesi n `epsy_120_putative_cov.fa`.
+
+- <90% identity to `nr` database
+- <90% and >50% identity match to a CoV RdRP
+- <1E-5 expect value
+- >30 amino acids rdrp-match length
+
+```
+cat epsy_120_putative_cov.fa
+
+>ERR3994210_NODE_7_length_7085_cov_12.368249
+TVGHYFKDYEAGCLESEYIVVNNPKKSSGFPFSQVGNAGEFLDAMGHERLNQLHKYTRRNILPTFTKVNTKCAISAKDRLRTVAGVGILSTANNRMTHQRMLKSIAAARDKTIVIGTPKFYGNWDSMLSRFNDGVPRELFGWDYPKCDRSMPNMLRMSAAYMFLNKHHDCCDSLTRFYRLTNEMQQVLNETCLVNGTMFRKPGGTSSGDATTAYANSAFNLIQVITSVIDHILCVDWPNDDGCNDNPRRAFANKIYDAIYHSLNVDDVSTTLFDYVQKSCPLMILSDDGVAGRDITDPQSVTLVDFRSTLYYQNNVYLPDNKCWIQPDVTKGPEEFCSQHTILYNGVYLPVPDPSRILAACCYTSTAERADPQLMLERLVSLAIDAYPLVHHSDSTY
+>SRR12718429_NODE_966_length_1551_cov_7.324763
+EMCQVLTETCLVNGYLYSKPGGTTSGDATTAYANSIFNLFQFITSAVDVFIRRQWKGDNEHVDELQMSNWLYDAMYNGQPAGYRSHIARAFFERMKVKCPLLILSDDGVAGPAIDDPAKLELSDFQNTLFYQNSVFLPANKCWTETNVKVGAHEFCSQHTILHNGIYYPTPDPSRILSACVFSNSTIKADPELMLERLVSLAIDAYPLVFHENNTY
+>SRR6233344_NODE_64336_length_499_cov_1.946009
+PLSICGNAGAVYKALGHDEIDTLYDYSKRNITPTITKLNAKCALSAKPRVRTVAGVGLVSTMVNRCCYQKKLKSIAQSRGIPIVIGTPKYYGGWNTMVQQVLPPNCKKLFGYDFPKCDRAMPNILRIAADEILLSGHVGNCCSESDVFYRLSNEASQVLHEAVYIE
+>SRR9680856_NODE_41808_length_500_cov_2.669704
+RTLIEGFDAPDKVLFGWDYPKCDRSMPNILRLVSSLVLSRCHVNCCNNKERFYRLANEAAQVLNEFSYCNGTFYLKPGGTSSGDAITAYANSVFNCCQVATACVTAFLSKNTSTFASLIECKQMQLKLYENIYINSLSYVDKDFVSSYKNFLHQYFNLMILSDDGA
+>SRR1324960_NODE_19088_length_569_cov_1.440385
+CLHSKCAPFVDFQSQLRSNLYDCVDDPLFVTQYREFLQHTCPLLILSDDGIAGPLADHPLALTLSDFRATLFYQNNVYLSDSKCWVEPDVDNGPEEFCSQHTIVYNGCLYPIPDPSRIIAACCFVSSAEKSDATMQLTRLVSLAIDGYPLIYHKDETF
+...
+```
+
+### 7. Full Assembly II: Multiple Sequence Alignment
+
+To interpret these contigs, they are sequentially added to a Epsy RdRP multiple sequence alignment.
+
+```
+mkdir msa; cd msa
+
+# Split the epsy file into individual files
+seqkit split -i ../epsy_120_putative_cov.fa -O epsy120
+cd epsy120
+
+cp ../epsy.rdrp.msa.fa ./msa.in
+
+for file in $(ls *.fa); do
+
+  muscle -profile -in1 msa.in -in2 $file -out msa.out
+
+  mv msa.out msa.in
+
+done
+
+mv msa.in ../epsy120.putative.msa.fa
+```
+
+Visualizing the MSA we can see the heavy fragmentation within these libraries, yet the sequences show clear homology upon inspection, especially when focusing upon the palmprint motifs A, B and C.
+
+![Epsy 120 putative CoV](img/tutorial/novel_C_7.png)
+
+![motif B focus](img/tutorial/novel_C_7B.png)
+
 ### Conclusion
+
+Analyzing the multiple-sequence alignment as well as the origins of these samples, the 53 contigs are estimated to represent an additional 25 distinct novel coronaviruses. It is impossible to make this conclusion without more complete sequences such that each sequence can undergo pair-wise comparison (such as an intact palmprint), but accounting for the duplicate sequences or similar libraries (same sample or organism) supports this. In the very least this provides breadcrumbs for viral epidemiology, if a novel sequence is identified, these fragments can be used to locate similar samples.
 
 That's it! You've used the `Serratus` microassembly data to mine for additional viruses.
 
 ### See also
 
 - [Coronavirus Microassembly Fragment Annotation](Find_novel_viruses_C_novel_cov)
+- Tutorial: [Running DIAMOND nr search](DIAMOND-nr)
 - Tutorial A: [Serratus.io Lookup](Find_novel_viruses_A_serratus.io)
 - Tutorial B: [RdRP palmprint sequence-search](Find_novel_viruses_B_palmdb)

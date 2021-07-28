@@ -168,5 +168,6 @@ In all forms of analysis, this is by far the fastest and easiest way to reach th
 - Accessing the [`SQL` database directly](https://github.com/ababaian/serratus/wiki/SQL-Schema)
 - [`rdrp1`](https://github.com/ababaian/serratus/wiki/ref_rdrp1) reference query sequences
 - Understanding [sources of error](https://github.com/ababaian/serratus/wiki/Sources-of-Error) for alignment-based analysis
+- Tutorial: [Running DIAMOND nr search](DIAMOND-nr)
 - Tutorial B: [RdRP palmprint sequence-search](Find_novel_viruses_B_palmdb)
 - Tutorial C: [RdRP microassembly sequence-search](Find_novel_viruses_C_microassembly)
