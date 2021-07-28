@@ -32,6 +32,7 @@
    - [via Serratus.io](Find_novel_viruses_A_serratus.io)
    - [via PALMdb](Find_novel_viruses_B_palmdb)
    - [via Microassembly](Find_novel_viruses_C_microassembly)
+   - [DIAMOND `nr` search](DIAMOND-nr)
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 - **[Cloud Budgeting](budget)**
