@@ -122,23 +122,23 @@ SRR9968562_waxsystermes_virus_microassembly	210	319	493	u5157	2	115	115	44.7	5.0
 Can be read as:
 
 ```
-query name:				SRR9968562_waxsystermes_virus_microassembly
+query name:	SRR9968562_waxsystermes_virus_microassembly
 query_start_position:	210
-query_end_position:		319
-query_total_length: 	493
+query_end_position:	319
+query_total_length: 493
 
-target_name:			u5157
-target_start_positoin:	2
+target_name:	u5157
+target_start_position:	2
 target_end_position:	115
-target_total_length: 	115
+target_total_length: 115
 
-percent_identity:		44.7
-expectance_value:		5.02e-22
-CIGAR_string:			57M1D34M3D19M
-target_sequence:		IQDDTAGWDTRLHDDVLECEQSFLCDFAESEEHIKH
-				ILRIYKNYRNPMIKLTDDSGTRDLILIGKGQRCSGT
-				VVTYSMNTITNTVVQMMRMQEVLELSNEECLHKMMV
-				SGDDCLL
+percent_identity:	44.7
+expectance_value:	5.02e-22
+CIGAR_string:	57M1D34M3D19M
+target_sequence:	IQDDTAGWDTRLHDDVLECEQSFLCDFAESEEHIKH
+		ILRIYKNYRNPMIKLTDDSGTRDLILIGKGQRCSGT
+		VVTYSMNTITNTVVQMMRMQEVLELSNEECLHKMMV
+		SGDDCLL
 ```
 
 From the `Waxystermes Virus` sequence, the sub-sequence 210-319 (corresponding to the palmprint), matches palmprint `u5157` at `44.7%` identity.

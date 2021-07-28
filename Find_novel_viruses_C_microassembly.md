@@ -86,7 +86,7 @@ This reduces the hits to `120` libraries which will require manual curation and 
 
 The percent identity of the `120` contigs are skewed towards 45% identity, but `68` libraries are still >50%. All of these libraries should undergo complete assembly for validation, but we can spot-check some hits to interpret the results:
 
-![Histogram of hits](novel_C_5.png)
+![Histogram of hits](img/tutorial/novel_C_5.png)
 
 #### Case Study: Pungitius pungitius (Ninespine Stickleback) _SRR2976063_
 
@@ -316,7 +316,7 @@ Sequences are filtered down to `54` putative contigs from `32` librariesi n `eps
 - <90% identity to `nr` database
 - <90% and >50% identity match to a CoV RdRP
 - <1E-5 expect value
-- >30 amino acids rdrp-match length
+- Length >30 amino acids rdrp-match
 
 ```
 cat epsy_120_putative_cov.fa
