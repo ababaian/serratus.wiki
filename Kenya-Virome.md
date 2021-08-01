@@ -1,6 +1,6 @@
 ## Kenya Virome - SRR4255944
 
-[Link to SRR4255944](https://serratus.io/explorer?run=SRR4255944)
+[Link to SRR4255944](https://serratus.io/explorer/nt?run=SRR4255944)
 
 ![Kenyan Virome](img/4_kenya_virome.png)
 
@@ -72,4 +72,4 @@ At this point it's worth tracing back the read to it's [bioProject PRJNA343480](
 
 One you have identified a 'match pattern', it is possible to re-query the Serratus data and find similar matches.
 
-For the Anellovirus example above, we identified a virus with 93% identity to `NC_014076.1`  and a coverage of 16% (4/25 bins). Therefore a "GenBank" search for 90-95% identity and 4-25% coverage is likely to yield [more similar viruses](https://serratus.io/explorer?genbank=NC_014076.1&identity=%5B90-95%5D&coverage=%5B4-25%5D#result).
+For the Anellovirus example above, we identified a virus with 93% identity to `NC_014076.1`  and a coverage of 16% (4/25 bins). Therefore a "GenBank" search for 90-95% identity and 4-25% coverage is likely to yield [more similar viruses](https://serratus.io/explorer/nt?genbank=NC_014076.1&identity=%5B90-95%5D&coverage=%5B4-25%5D#result).

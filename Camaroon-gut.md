@@ -1,6 +1,6 @@
 ## Camaroon Gut Virome - SRR7892437
 
-[Link to SRR7892437](https://serratus.io/explorer?run=SRR7892437)
+[Link to SRR7892437](https://serratus.io/explorer/nt?run=SRR7892437)
 
 ### Sub-assembly Virome
 

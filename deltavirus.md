@@ -4,7 +4,7 @@ While coronaviruses are well characterized, other viral families offer higher pr
 
 ### Serratus Nucleic Acids Search
 
-In a quick search of [.summary](https://github.com/ababaian/serratus/wiki/.summary-Reports) files from vertebrates, we could identify a signature for a deep-hit in [`SRR4256033`](https://serratus.io/explorer?run=SRR4256033), an RNA sequencing of _Odocoileus virginianus_ (White-tailed deer) pedicle sample. `coronaSPAdes` assembly of this libray yielded a complete, [1739 nt deltavirus genome](assets/bambi.fa).
+In a quick search of [.summary](https://github.com/ababaian/serratus/wiki/.summary-Reports) files from vertebrates, we could identify a signature for a deep-hit in [`SRR4256033`](https://serratus.io/explorer/nt?run=SRR4256033), an RNA sequencing of _Odocoileus virginianus_ (White-tailed deer) pedicle sample. `coronaSPAdes` assembly of this libray yielded a complete, [1739 nt deltavirus genome](assets/bambi.fa).
 
 ![Figure 1. Bambi Aligments in IGV](img/bambi_alignments.png)
 

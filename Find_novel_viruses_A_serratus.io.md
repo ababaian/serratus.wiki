@@ -5,7 +5,7 @@
 ## Prerequisites
 - Web browser
 
-### 1. Navigate to [serratus.io - RdRP Explorer](https://serratus.io/explorer-rdrp).
+### 1. Navigate to [serratus.io - RdRP Explorer](https://serratus.io/explorer/rdrp).
 
 
 ### 2. Creating a "Search Query".
@@ -24,7 +24,7 @@ There are three controls:
 
 From the drop-down menu, select `Flaviviridae`. Known viruses will approximately fall in the 90%-100% identity range, so we will focus on the <50%-90% mapped-read identity range with scores of 50-100. Click `View Matches`.
 
-Note the URL, to reproduce the search results: `https://serratus.io/explorer-rdrp?family=Flaviviridae&identity=45-90&score=50-100#result`
+Note the URL, to reproduce the search results: `https://serratus.io/explorer/rdrp?family=Flaviviridae&identity=45-90&score=50-100#result`
 
 ### 3. "Query Results".
 
@@ -108,9 +108,9 @@ We know that `Waxystermes virus` was identified by reads at \~65% identity to `W
 
 ![Target results](img/tutorial/novel_A_8.png)
 
-- [`SRR9968562` (as above)](https://serratus.io/explorer-rdrp?run=SRR9968562)
-- [`SRR1184214` and `SRR1184262`](https://serratus.io/explorer-rdrp?run=SRR1184262)
-- [`DRR140412` and `DRR140411`](https://serratus.io/explorer-rdrp?run=DRR140412)
+- [`SRR9968562` (as above)](https://serratus.io/explorer/rdrp?run=SRR9968562)
+- [`SRR1184214` and `SRR1184262`](https://serratus.io/explorer/rdrp?run=SRR1184262)
+- [`DRR140412` and `DRR140411`](https://serratus.io/explorer/rdrp?run=DRR140412)
 
 `SRR1184214` and `SRR1184262` are both from *Lepisma sp.* (Silverfish), which we can `BLASTX`. You can see it's 60% to `Waxystermes virus`, so in the correct vicinity of viruses we were looking for and not reported by Ley et al.
 

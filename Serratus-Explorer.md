@@ -25,7 +25,7 @@ This search can be sub-set to return matches of varying nucleotide identity to r
 
 Click "View Matches" and the SRA Runs containing a pangenome match to your query will be displayed 20 at a time. For "Identity = 80-95" and "Score = 80-100", there are 80 pages (~1600 matching SRA runs).
 
-[Flaviviriade Search](https://serratus.io/explorer?family=Flaviviridae&identity=%5B80-95%5D&coverage=%5B80-100%5D#result)
+[Flaviviriade Search](https://serratus.io/explorer/nt?family=Flaviviridae&identity=%5B80-95%5D&coverage=%5B80-100%5D#result)
 
 ![Pangenome matches](img/2_fam_flavi_return.gif)
 

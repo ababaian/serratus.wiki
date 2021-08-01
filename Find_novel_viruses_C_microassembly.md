@@ -94,7 +94,7 @@ Putative Pungitius pungitius Nidovirus (PpungNV).
 
 _SRR2976063_ is from the [Ninespine Stickleback RNA-seq PCBs SLI 9spine_7-1](https://www.ncbi.nlm.nih.gov/sra/?term=SRR2976063), an isolate from Arctic Ninespine Stickleback (ca. 2016) taken as part of a [PCB polluntant study](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA301475) possibly related to [von Hippel el at., 2016](http://www.evolutionary-ecology.com/issues/v17/n04/ddar2973.pdf).
 
-- [Serratus.io](https://serratus.io/explorer-rdrp?run=SRR2976063&identity=45-100&score=0-100#result) snapshot shows 29 CoV reads at an average of 66% identity.
+- [Serratus.io](https://serratus.io/explorer/rdrp?run=SRR2976063&identity=45-100&score=0-100#result) snapshot shows 29 CoV reads at an average of 66% identity.
 
 DIAMOND output:
 ```
