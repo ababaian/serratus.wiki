@@ -62,7 +62,7 @@ Columns:
 
 - `run_id`: SRA run accession for the analysis represented in the summary file
 - `family_name`: Name of the family of the pan-genome that is being analyzed
-- `sequence_id`: Name of the accession 
+- `sequence_accession`: Name of the accession
 - `coverage_bins`: Coverage cartoon generated, giving a picture of the quality of alignment throughout the specific sequence
 - `score`: Score given for the quality of the alignment
 - `percent_identity`: Percent identity of the sequences aligned (wrt the reference genome)
