@@ -1,5 +1,7 @@
 # B. PalmDB Lookup - Waxsystermes case study
 
+**Update**: [`palmID`](https://serratus.io/palmid) has been developed, which is a fully-automated web-app based approximately on this tutorial. 
+
 [2-4 hours] A **high specificity** based search for identifying RNA viruses in Serratus based on the RdRP palmprint sequences in [PalmDB](https://github.com/rcedgar/palmdb). 
 
 Conceptually this is analagous to performing a `blastp`/`blastx` search, with the reference database being a complete collection of RdRP sequences from GenBank (V241) and Serratus.
