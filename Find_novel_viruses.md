@@ -2,6 +2,10 @@
 
 We are often asked, "How do I find novel RNA viruses related to _X_?". These tutorial outlines multiple lines of attack for this question, in increasing difficulty and rigour.
 
+## **NEW.** [`palmID` web-application](https://serratus.io/palmid)
+
+Provide a viral RNA-dependent RNA Polymerase sequence as input and the `palmID` web-application will perform an RdRP-palmprint lookup against the Serratus databases as described in Tutorial B below.
+
 ## A. [Serratus.io Lookup](Find_novel_viruses_A_serratus.io) [15 m]
 
 The easiest way to navigate to a novel virus is to use the [serratus.io](https://serratus.io) graphical web interface. "Click to discover".
