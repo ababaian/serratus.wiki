@@ -42,9 +42,9 @@
 | IQTREE | v.1.6.6 |
 | getorf | EMBOSS:6.6.0.0 |
 | MUSCLE | v3.8 |
-| RAxML-NG | v8.0.0 |
+| RAxML-NG | v0.9.0 |
 | Gappa | v0.6.1 |
 | EPA-ng | v0.3.7 |
 | https://github.com/lczech/nidhoggr |  |
-| ParGenes |  |
-| ModelTest-NG |  |
+| ParGenes | v1.1.2 |
+| ModelTest-NG | v0.1.3 |
