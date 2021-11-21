@@ -33,7 +33,7 @@
 | DARTH |  |
 | HMMER3 | v3.3 |
 | VADR |  |
-| Infernal |  |
+| Infernal | v1.1.4 |
 | SAMtools |  |
 | bcftools |  |
 | MEGAHIT |  |
