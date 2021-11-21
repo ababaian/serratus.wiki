@@ -7,6 +7,7 @@
 | PostgreSQL | 10.14 |
 | Flask |  |
 | Prometheus |  |
+| Grafana | |
 | node_exporter |  |
 | Bowtie2 | v2.4.4 |
 | Dustmasker |  |
