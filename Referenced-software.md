@@ -20,7 +20,9 @@
 | GNU Parallel | |
 | Perl | |
 | jq | |
-| Bowtie2 | v2.4.4 |
+| Bowtie2 | v2.4.1 |
+| BWA | v0.7.17 |
+| seqkit | v0.12.0 |
 | Dustmasker |  |
 | React | 16.13.1 |
 | D3.js | 5.16.0 |
