@@ -45,6 +45,7 @@
 | RAxML-NG | v0.9.0 |
 | Gappa | v0.6.1 |
 | EPA-ng | v0.3.7 |
+| seqtk | github@7c04ce7 |
 | nidhoggr |  |
 | ParGenes | v1.1.2 |
 | ModelTest-NG | v0.1.3 |
