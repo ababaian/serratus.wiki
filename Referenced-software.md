@@ -1,0 +1,38 @@
+*Started by Robert on Slack. Please add what you know.*
+
+| Software | Version |
+| --- | --- |
+| DIAMOND | v2.0.6 plus non-master Serratus branch |
+| Postgres |  |
+| PostgreSQL |  |
+| Flask |  |
+| Prometheus |  |
+| node_exporter |  |
+| Bowtie2 | v2.4.4 |
+| Dustmasker |  |
+| React |  |
+| D3.js |  |
+| coronaSPAdes |  |
+| rnaviralSPAdes |  |
+| Palmscan |  |
+| Virsorter2 |  |
+| DARTH |  |
+| HMMER3 | v3.3 |
+| VADR |  |
+| Infernal |  |
+| SAMtools |  |
+| bcftools |  |
+| MEGAHIT |  |
+| Prodigal |  |
+| USEARCH | v11.0.667 |
+| CD-HIT |  |
+| MAFFT | v.7.407 |
+| IQTREE | v.1.6.6 |
+| getorf | EMBOSS:6.6.0.0 |
+| MUSCLE | v3.8 |
+| RAxML-NG | v8.0.0 |
+| Gappa | v0.6.1 |
+| EPA-ng | v0.3.7 |
+| https://github.com/lczech/nidhoggr |  |
+| ParGenes |  |
+| ModelTest-NG |  |
