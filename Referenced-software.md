@@ -4,14 +4,14 @@
 | --- | --- |
 | DIAMOND | v2.0.6 plus non-master Serratus branch |
 | Postgres |  |
-| PostgreSQL |  |
+| PostgreSQL | 10.14 |
 | Flask |  |
 | Prometheus |  |
 | node_exporter |  |
 | Bowtie2 | v2.4.4 |
 | Dustmasker |  |
-| React |  |
-| D3.js |  |
+| React | 16.13.1 |
+| D3.js | 5.16.0 |
 | coronaSPAdes |  |
 | rnaviralSPAdes |  |
 | Palmscan |  |
