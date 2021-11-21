@@ -45,6 +45,6 @@
 | RAxML-NG | v0.9.0 |
 | Gappa | v0.6.1 |
 | EPA-ng | v0.3.7 |
-| https://github.com/lczech/nidhoggr |  |
+| nidhoggr |  |
 | ParGenes | v1.1.2 |
 | ModelTest-NG | v0.1.3 |
