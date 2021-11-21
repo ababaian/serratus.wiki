@@ -5,10 +5,21 @@
 | DIAMOND | v2.0.6 plus non-master Serratus branch |
 | Postgres |  |
 | PostgreSQL | 10.14 |
+| Python 3 | |
 | Flask |  |
+| Gunicorn | |
+| SQLAlchemy | |
 | Prometheus |  |
 | Grafana | |
 | node_exporter |  |
+| postgres_exporter | |
+| awscli | |
+| Terraform | |
+| Packer | |
+| Docker | |
+| GNU Parallel | |
+| Perl | |
+| jq | |
 | Bowtie2 | v2.4.4 |
 | Dustmasker |  |
 | React | 16.13.1 |
