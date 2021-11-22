@@ -36,3 +36,9 @@
 | nidhoggr | v0.1 |
 | ParGenes | v1.1.2 |
 | ModelTest-NG | v0.1.3 |
+| UCHIME2 | |
+| TrimAL | |
+| CheckV | |
+| UBLAST | |
+| getorf | |
+| snakemake | |
