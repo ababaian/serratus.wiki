@@ -34,7 +34,7 @@
 | seqkit | v0.12.0 |
 | seqtk | github@7c04ce7 |
 | Serratus | v0.3.0 |
-| snakemake | |
+| snakemake | v6.6.0 |
 | TrimAL | |
 | UBLAST | |
 | UCHIME2 | |
