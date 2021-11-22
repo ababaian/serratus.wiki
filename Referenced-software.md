@@ -36,8 +36,8 @@
 | Serratus | v0.3.0 |
 | snakemake | v6.6.0 |
 | TrimAL | |
-| UBLAST | |
-| UCHIME2 | |
+| UBLAST | usearch v11.0.667 |
+| UCHIME2 | usearch v8.0.1623 |
 | USEARCH | v11.0.667 |
 | VADR | 1.1 |
 | Virsorter2 | v2.1  |
