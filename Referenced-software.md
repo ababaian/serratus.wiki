@@ -13,7 +13,6 @@
 | EPA-ng | v0.3.7 |
 | Gappa | v0.6.1 |
 | getorf | EMBOSS:6.6.0.0 |
-| getorf | |
 | Grafana | 8.2.5 |
 | HMMER3 | v3.3 |
 | Infernal | v1.1.4 |
