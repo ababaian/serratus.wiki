@@ -4,7 +4,7 @@
 | Bowtie2 | v2.4.1 |
 | BWA | v0.7.17 |
 | CD-HIT | v4.8.1 |
-| CheckV | |
+| CheckV | v0.6.0 |
 | coronaSPAdes | v3.15.3 |
 | D3.js | 5.16.0 |
 | DARTH | maul |
