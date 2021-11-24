@@ -1,4 +1,4 @@
-# Seeking digital artist to help crowdfund Serratus
+## Serratus is an all-volunteer project searching for new viruses
 
 Serratus is an all-volunteer project. In response to the COVID-19 pandemic, we searched for new viruses by scanning huge public biological databases for previously unrecognized species. We focused on [RNA viruses](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC7173417/) because [SARS-Cov-2](https://en.wikipedia.org/wiki/Severe_acute_respiratory_syndrome_coronavirus_2), the virus which cases COVID-19, is an RNA virus, as are most viruses which infect humans and other mammals. We discovered more than 100,000 new RNA virus species, increasing the number known to science by a factor of ten as described in our paper: [https://www.biorxiv.org/content/10.1101/2020.08.07.241729v2](https://www.biorxiv.org/content/10.1101/2020.08.07.241729v2). We created a web site [https://serratus.io](https://serratus.io) enabling the scientific community to explore this trove of new discoveries and improve our understanding of virus biology and improve monitoring of emerging pathogens which may trigger future pandemics. 
 
