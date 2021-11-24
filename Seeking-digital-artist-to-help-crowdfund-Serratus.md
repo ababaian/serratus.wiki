@@ -17,7 +17,7 @@ Art could be generated from the letters themselves, or the string could be used 
 
 ![image](https://drive5.com/serratus/letters.png)
 
-![image](https://drive5.com/serratus/stringers.png)
+![image](https://drive5.com/serratus/stringers_fig.png)
 
 ![image](https://drive5.com/serratus/quarantine3.png)
 
