@@ -6,7 +6,7 @@ In response to the COVID-19 pandemic, we searched for new viruses by scanning hu
 We have thousands of dollars in expenses which the volunteers are funding out of their own pockets because we have no grants or other formal funding. We're hoping to cover some of these expenses by crowdfunding, and we thought it would be fun and interesting to collaborate with an artist to generate original digital artworks which would be sold as [non-fungible tokens](https://en.wikipedia.org/wiki/Non-fungible_token).
 
 ## How to contact us
-If you're an artist and would like to get involved, send an email to robert@drive.com.
+If you're an artist and would like to get involved, send an email to robert@drive5.com.
 
 ## Minting digital art for a new virus species
 We identify new species using an "RNA barcode", a string of roughly 100 letters representing the sequence of amino acids in a signature protein found in almost all RNA viruses. There are 20 different amino acids, so most letters of the alphabet can appear in the string, with a few exceptions. Here is the barcode for SARS-Cov-2:
