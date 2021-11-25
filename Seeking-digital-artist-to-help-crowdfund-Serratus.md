@@ -13,12 +13,11 @@ We identify new species using an "RNA barcode", a string of roughly 100 letters 
 
 `MGWDYPKCDRAMPNMLRIMASLVLARKHTTCCSLSHRFYRLANECAQVLSEMVMCGSSLYVKPGGTSSGDATTAYANSVFNICQAVTANVNALLSTDGNKIADKYVRNLQHRLYECLYRNRDVDTDFVNEFYAYLRKHFSMMILSDDAVV`
 
-Art could be generated from the letters themselves, or the string could be used as the seed to generate randomness when the image is minted.
-
+Art could be generated from the letters themselves, or the string could be used as the seed to generate randomness when the image is minted.  There is a great [article in WIRED](https://drive5.com/serratus/Wired_NFT_article.pdf) with background on the history of NFTs and how they work.
 
 ## How would the artist-scientist collaboration work, exactly?
 
-Everything is up for discussion. We're thinking that mints could be sold at fixed price or auctioned at a site such as [https://opensea.io/](https://opensea.io/), proceeds to be shared between the artist and Serratus. There is a great [article in WIRED](https://drive5.com/serratus/Wired_NFT_article.pdf) with lots of background.
+Everything is up for discussion. We're thinking that mints could be sold at fixed price or auctioned at a site such as [https://opensea.io/](https://opensea.io/), proceeds to be shared between the artist and Serratus.
 
 ## NFT art samples
 
