@@ -26,7 +26,7 @@ awk -F';' '$1 ~ /Pfam/ { print $2 }' ~/Downloads/uniprot-reviewed\ yes+taxonomy\
 Now that we have the accessions, we compare them with the existing CoV Pfam database, to make sure that we now have a super-set of that set:
 
 ```
-(base) ubuntu@ip-172-31-65-128:~/repos/darth/data/pfam$ comm -12 <(awk '/^NAME/ { print $2}' ../Pfam-A.SARS-CoV-2.hmm | sort ) <(awk '/^NAME/ { print $2 }' Pfam-A.hmm | sort )| wc -l
+(base) ubuntu@ip-172-31-65-128:~/repos/darth/data/pfam$ comm -12 <(awk '/^ACC/ { gsub(/\..*$/,""); print $2}' ../Pfam-A.SARS-CoV-2.hmm | sort ) <(awk '/^ACC/ { gsub(/\..*$/,""); print $2 }' Pfam-A.hmm | sort )| wc -l
 40
 ```
 This demonstrates that we have exactly 40 entries which are present in both databases, which is the number of HMMs in `Pfam-A.SARS-CoV-2.hmm`.
@@ -35,10 +35,10 @@ We now slice the full Pfam-A.hmm file to get what we want:
 
 ```
 (base) ubuntu@ip-172-31-65-128:~/repos/darth/data/pfam$ time awk 
-'NR==FNR   {ids[$1]; next} 
+'NR==FNR   { ids[$1]; next} 
  /^HMMER3/ { print_p = 0; hmmer_line = $0} 
  /^NAME/   { name_line=$0} 
- /^ACC/ && gsub(/\..*$/,"",$2) && $2 in ids { print hmmer_line; print name_line; print_p = 1} 
+ /^ACC/ && acc_key=$2 && gsub(/\..*$/,"",acc_key) && acc_key in ids { print hmmer_line; print name_line; print_p = 1} 
  print_p' ../../src/nidovirales-pfam-ids.txt Pfam-A.hmm > Nido-Pfam-A.hmm
 ```
 
