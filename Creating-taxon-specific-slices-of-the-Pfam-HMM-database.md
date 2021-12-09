@@ -10,7 +10,7 @@ We can use the manually-curated proteins in SwissProt to figure out what are the
 
 On UniProt.org, you can specify that you want to [search the SwissProt](https://www.uniprot.org/uniprot/?query=reviewed:yes) (i.e., manually curated) portion of the database. On the left-hand margin, you can [click on 'Taxonomy'](https://www.uniprot.org/uniprot/?query=reviewed:yes#orgViewBy) to get a taxonomic view of the results. Browsing to Nidovirales provides a view of the distribution of sequences.
 
-You can click on (541 results) next to Nidovirales on the tree to get [the following result set](https://www.uniprot.org/uniprot/?query=taxonomy:76804%20reviewed:yes).
+You can click on (541 results) next to Nidovirales on the tree to get [the following result set](https://www.uniprot.org/uniprot/?query=taxonomy:76804%20reviewed:yes). Modify the displayed columns so that there's a column of the PFam annotation.
 
 ## Scraping out the unique Pfam accessions
 
