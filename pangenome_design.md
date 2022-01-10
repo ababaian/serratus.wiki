@@ -46,6 +46,6 @@ A year and a half ago, a naive implementation of cloud-based computing to analys
 
 If we are allowed speculate, it is not unreasonable to expect search costs to reach sub-$0.001 by 2022 and thus keep pace with the growing SRA.
 
-If your scientific question is sufficiently interesting, the most important cost to consider is if you are paying a larger "Oppertunity Cost" waiting.
+If your scientific question is sufficiently interesting, the most important cost to consider is if you are paying a larger "Opportunity Cost" waiting.
 
 If you're on a tight budget (we've all been there), we highly recommend checking out [`SearchSRA`](https://www.searchsra.org/). This is a similar service free for academics, you can align 100,000+ libraries with that platform.
