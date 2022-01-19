@@ -152,6 +152,7 @@ All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license
 - [TgutDV: _Taeniopygia guttata_ Deltavirus](assets/darwin.fa)
 - [BglaDV: _Benthosema glaciale_ Deltavirus](assets/andy.fa)
 - [IchiDV: _Indirana chiravasi_ Deltavirus](assets/pete.fa)
+- [Ribozyviria Assemblies (Delta/Zetaviruses)](assets/ribozyviria.fa)
 
 # RdRP barcode sequence database
 
