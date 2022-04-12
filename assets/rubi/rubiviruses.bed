@@ -1,0 +1,102 @@
+#chrom	chromStart	chromEnd	name	score	strand
+#ruche					
+ruche	1	476	contig	NA	+
+ruche	11	476	ORF1	NA	+
+ruche	26	410	RNA dependent RNA polymerase_PF00978	7.70E-13	+
+ruche	101	397	palmprint	52.2	+
+					
+#rumple					
+rumple_R	1	3206	RdRP_contig	NA	+
+rumple_R	41	2873	ORF1	NA	+
+rumple_R	44	353	Rubella virus endopeptidase_PF05407	2.20E-09	+
+rumple_R	392	527	Rubivirus non-structural protein_PF12601	1.50E-07	+
+rumple_R	455	1349	Viral (Superfamily 1) RNA helicase_PF01443	6.00E-21	+
+rumple_R	1985	2552	RNA dependent RNA polymerase_PF00978	1.40E-18	+
+rumple_R	2138	2435	palmprint	50.8	+
+rumple_C	1	2904	Capsid_contig	NA	+
+rumple_C	19	2863	ORF2	NA	+
+rumple_C	22	739	Rubella_capsid_PF05750	2.30E-26	+
+rumple_C	775	1366	Rubella_E2_PF05749	1.10E-31	+
+rumple_C	1396	2845	Rubella_E1_PF05748	1.90E-169	+
+					
+#ruffle					
+ruffle	1	6917	contig	NA	+
+ruffle	2	3517	ORF1	NA	+
+ruffle	533	989	Rubella virus endopeptidase_PF05407	6.70E-26	+
+ruffle	1028	1175	Rubivirus non-structural protein_PF12601	9.60E-14	+
+ruffle	1217	1889	Viral (Superfamily 1) RNA helicase_PF01443	1.90E-19	+
+ruffle	2627	3320	RNA dependent RNA polymerase_PF00978	2.20E-20	+
+ruffle	2783	3079	palmprint	40.8	+
+ruffle	3646	6867	ORF2	NA	+
+ruffle	3880	4666	Rubella_capsid_PF05750	2.20E-20	+
+ruffle	4912	5296	Rubella_E2_PF05749	1.80E-18	+
+ruffle	5353	6796	Rubella_E1_PF05748	7.30E-180	+
+					
+#tetronarce					
+tetronarce_E	1	437	endo_contig		+
+tetronarce_E	3	437	ORF1E		+
+tetronarce_E	3	231	Rubella virus endopeptidase_PF05407	1.50E-07	+
+tetronarce_R	1	4263	RC_contig		+
+tetronarce_R	1	1200	ORF1		+
+tetronarce_R	262	1009	RNA dependent RNA polymerase_PF00978	4.60E-25	+
+tetronarce_R	446	762	palmprint	42.1	+
+tetronarce_R	1158	4163	ORF2		+
+tetronarce_R	1341	1923	Rubella_capsid_PF05750	2.50E-22	+
+tetronarce_R	2286	2646	Rubella_E2_PF05749	7.80E-08	+
+tetronarce_R	2661	4158	Rubella_E1_PF05748	0	+
+					
+#watersnake					
+watersnake	1	7892	MG600129.1		+
+watersnake	1	5135	ORF1		+
+watersnake	2938	3592	Viral (Superfamily 1) RNA helicase_PF01443	9.40E-23	+
+watersnake	4108	4786	RNA dependent RNA polymerase_PF00978	3.00E-10	+
+watersnake	4395	4688	palmprint	54.5	+
+watersnake	5517	7580	ORF2		+
+					
+#flathead					
+flathead	1	4773	MG600129.1		+
+flathead	1	4773	ORF1		+
+flathead	2527	3172	Viral (Superfamily 1) RNA helicase_PF01443	9.40E-22	+
+flathead	3718	4252	RNA dependent RNA polymerase_PF00978	5.20E-11	+
+flathead	3943	4236	palmprint	43.8	+
+								
+#rubella					
+rubella	1	9762	NC_001545.2		+
+rubella	41	6391	ORF1		+
+rubella	2549	2894	Macro_PF01661	1.50E-23	+
+rubella	3371	3863	Rubella virus endopeptidase_PF05407	3.00E-114	+
+rubella	3863	4061	Rubivirus non-structural protein_PF12601	3.60E-46	+
+rubella	4097	4769	Viral (Superfamily 1) RNA helicase_PF01443	7.90E-17	+
+rubella	5492	6194	RNA dependent RNA polymerase_PF00978	3.40E-20	+
+rubella	5657	5953	palmprint	51.4	+
+rubella	6512	9703	ORF2		+
+rubella	6512	7412	Rubella_capsid_PF05750	0	+
+rubella	7412	8213	Rubella_E2_PF05749	0	+
+rubella	8213	9701	Rubella_E1_PF05748	0	+
+					
+#ruhugu					
+ruhugu	1	9621	MN547623.1		
+ruhugu	44	6190	ORF1		+
+ruhugu	2519	2840	Macro_PF01661	9.60E-20	+
+ruhugu	3188	3674	Rubella virus endopeptidase_PF05407	3.90E-51	+
+ruhugu	3716	3869	Rubivirus non-structural protein_PF12601	1.30E-14	+
+ruhugu	3905	4574	Viral (Superfamily 1) RNA helicase_PF01443	5.60E-21	+
+ruhugu	5288	5999	RNA dependent RNA polymerase_PF00978	8.80E-19	+
+ruhugu	5462	5758	palmprint	51.2	+
+ruhugu	6266	9562	ORF2		+
+ruhugu	6278	7172	Rubella_capsid_PF05750	3.70E-93	+
+ruhugu	7334	8045	Rubella_E2_PF05749	2.00E-62	+
+ruhugu	8075	9536	Rubella_E1_PF05748	0	+
+					
+#rustrela					
+rustrela	1	9631	MT274725.2		
+rustrela	68	5833	ORF1		+
+rustrela	2810	3266	Rubella virus endopeptidase_PF05407	5.80E-19	+
+rustrela	3419	3509	Rubivirus non-structural protein_PF12601	7.40E-07	+
+rustrela	3545	4211	Viral (Superfamily 1) RNA helicase_PF01443	3.10E-17	+
+rustrela	4937	5714	RNA dependent RNA polymerase_PF00978	5.00E-19	+
+rustrela	5099	5395	palmprint	53.3	+
+rustrela	6124	9555	ORF2		+
+rustrela	6232	7093	Rubella_capsid_PF05750	6.00E-53	+
+rustrela	7186	7852	Rubella_E2_PF05749	2.50E-20	+
+rustrela	8053	9547	Rubella_E1_PF05748	6.80E-157	+
