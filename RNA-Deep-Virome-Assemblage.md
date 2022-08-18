@@ -3,12 +3,12 @@ The `RNA Deep Virome Assemblage` (RDVA) are versioned releases of the total set 
 ## Release History
 
 ### v0.2 (`2022-05-14`)
-- 3.4 terabytes - `s3://lovelywater/assembly/rdva/rdva_v0.2.fa.lz4` [(link)](https://lovelywater.s3.amazonaws.com/assembly/rdva/rdva_v0.2.fa.lz4)
+- 3.1 terabytes - `s3://lovelywater/assembly/rdva/rdva_v0.2.fa.lz4` [(link)](https://lovelywater.s3.amazonaws.com/assembly/rdva/rdva_v0.2.fa.lz4)
 - `58,557` libraries; `12,534,144,450` contigs
 - Added "ribozyviria+" datasets from `drz0` search.
 - Depleted datasets retracted from SRA in `v0.1`
 
 ### v0.1 (`2022-05-03`)
-- 2.3 terabytes - `s3://lovelywater/assembly/rdva/rdva_v0.1.fa.lz4` [(link)](https://lovelywater.s3.amazonaws.com/assembly/rdva/rdva_v0.1.fa.lz4)
+- 2.4 terabytes - `s3://lovelywater/assembly/rdva/rdva_v0.1.fa.lz4` [(link)](https://lovelywater.s3.amazonaws.com/assembly/rdva/rdva_v0.1.fa.lz4)
 - `59,256` libraries; 13,453,787,906` contigs
 - Initial release amalgamating Serratus assembly datasets
