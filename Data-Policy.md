@@ -1,6 +1,6 @@
 # Data Policy
 
-`Serratus` is an end-to-end open-data project. It is exclusively for processing publicly available data (e.g. Sequence Read Archive) for the creation of data which is itself immediately released into the public domain (cc0). We adopt the [INSDC Release Policy (2002)](http://www.insdc.org/policy.html) for the `Serratus` databases (copied in full at the end of the document) and strive to follow the [Bermuda Principles](https://en.wikipedia.org/wiki/Bermuda_Principles) set out by the Human Genome Project for the immediate and unrestricted release of data.
+`Serratus` is an end-to-end open-data project. It is exclusively for processing publicly available data (e.g. Sequence Read Archive) for the creation of data which is itself immediately released into the public domain (cc0). We adopt the [INSDC Release Policy (2002)](https://www.insdc.org/policy/) for the `Serratus` databases (copied in full at the end of the document) and strive to follow the [Bermuda Principles](https://en.wikipedia.org/wiki/Bermuda_Principles) set out by the Human Genome Project for the immediate and unrestricted release of data.
 
 # INSDC Release Policy
 
