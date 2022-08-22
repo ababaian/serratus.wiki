@@ -1,6 +1,6 @@
 ## Extended Data for `Extant hybrids of RNA viruses and viroid-like elements`
 
-Preprint: [Extant hybrids of RNA viruses and viroid-like elements. (Forgia, Navarro _et al._, 2022)](biorxiv.org/)
+Preprint: [Extant hybrids of RNA viruses and viroid-like elements. (Forgia, Navarro _et al._, 2022)](https://www.biorxiv.org/content/10.1101/2022.08.21.504695v1)
 
 ### Ambiviruses sequences
 - [`ambi_rdrp_id90.fa`](assets/ambi/ambi_rdrp_id90.fa): 422 Ambivirus RdRp sequences; centroids from 90% amino acid identity clustering
