@@ -12,10 +12,10 @@ Preprint: [Extant hybrids of RNA viruses and viroid-like elements. (Forgia, Nava
 
 ### `INFERNAL` Ribozyme Co-variation Models
 - [`dvr5.cm`](assets/ambi/dvr5.cm)
-Ribozyme CM models for "deltavirus", "hairpin", "hammerhead", "twister-", "Varkud Satellite", and experimental "S299". Used to search the ~200K metagenome/metatranscriptome libraries in the SRA.
+Ribozyme CM models for "deltavirus", "hairpin", several "hammerhead", "twister" and "Varkud Satellite" motifs. Used to search the ~200K metagenome/metatranscriptome libraries in the SRA.
 
 ### circular RNA bearing paired-ribozymes
-- [`viroid-like_circles.tar.gz`](assets/ambi/viroid-like_circles.tar.gz): Tar file containing ~18K circular RNA (viroid-like elements) sequences and metadata identified in the `RDVA` dataset.
+- [`viroid-like_circles.tar.gz`](assets/ambi/viroid-like_circles.tar.gz): Tar file containing ~32K circular RNA (viroid-like elements) sequences and metadata identified in the `RDVA` dataset.
 
 ### RNA Deep Virome Assemblage
 [See RDVA page](RNA-Deep-Virome-Assemblage)
