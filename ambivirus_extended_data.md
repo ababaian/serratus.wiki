@@ -7,8 +7,8 @@ Preprint: [Extant hybrids of RNA viruses and viroid-like elements. (Forgia, Nava
 - [`ambi_genome_id90.fa`](assets/ambi/ambi_genome_id90.fa): 612 Ambivirus putative complete genome sequences, centroids from 90% nucleotide identity clustering
 
 ### Ambivirus RdRp phylogeny
-- [`ambi_rdrp_msa.fa`](assets/ambi/ambi_rdrp_msa.fa): Multiple sequence alignment of 422 ambi-RdRp for constructing phylogeny
-- [`ambi_rdrp.tree`](assets/ambi/ambi_rdrp.tree): Tree file for ambivirus RdRp phylogeny
+- [`ambi_palm_msa.fa`](assets/ambi/ambi_palm_msa.fa): Multiple sequence alignment of  ambi-palmprints for constructing phylogeny
+- [`ambi_tree.newick`](assets/ambi/ambi_tree.newick): Tree file for ambivirus phylogeny
 
 ### `INFERNAL` Ribozyme Co-variation Models
 - [`dvr5.cm`](assets/ambi/dvr5.cm)
