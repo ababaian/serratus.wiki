@@ -12,3 +12,14 @@ The `RNA Deep Virome Assemblage` (RDVA) are versioned releases of the total set 
 - 2.4 terabytes - `s3://lovelywater/assembly/rdva/rdva_v0.1.fa.lz4` [(link)](https://lovelywater.s3.amazonaws.com/assembly/rdva/rdva_v0.1.fa.lz4)
 - `59,256` libraries; 13,453,787,906` contigs
 - Initial release amalgamating Serratus assembly datasets
+
+## Citation
+
+If you use the `RDVA` please cite our preprint:
+```
+Extant hybrids of RNA viruses and viroid-like elements
+Marco Forgia, Beatriz Navarro, Stefania Daghino, Amelia Cervera, Andreas Gisel, Silvia Perotto, Dilzara N. Aghayeva, Mary Funmilayo Akinyuwa, Emanuela Gobbi, Ivan N. Zheludev, Robert C. Edgar, Rayan Chikhi, Massimo Turina, Artem Babaian, Francesco Di Serio, Marcos de la Peña
+bioRxiv 2022.08.21.504695; doi: https://doi.org/10.1101/2022.08.21.504695 
+```
+
+In addition, if you perform a focused analysis of an individual dataset, please cite the SRA accession and make a reasonable effort to cite any associated studies.
