@@ -28,6 +28,7 @@
 
 ### Usage
 - **[[Running Serratus]]**
+   - [Serratus-Lite, local](Serratus-Lite)
 - **[Finding Novel Viruses (tutorials)](Find_novel_viruses)**
    - [via Serratus.io](Find_novel_viruses_A_serratus.io)
    - [via PALMdb](Find_novel_viruses_B_palmdb)
