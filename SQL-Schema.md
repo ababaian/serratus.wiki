@@ -4,6 +4,11 @@
     - [`nsra`](#nsra)
     - [`nfamily`](#nfamily)
     - [`nsequence`](#nsequence)
+- [SQL Schema - RdRp](#sql-schema---rdrp)
+    - [`rsra`](#rsra)
+    - [`rphylum`](#rphylum)
+    - [`rfamily`](#rfamily)
+    - [`rsequence`](#rsequence)
 
 ## Overview
 
@@ -22,6 +27,8 @@ There are two primary ways to access the SQL server:
 - Password: `serratus`
 
 ## SQL Schema - Nucleotide
+
+The nucleotide (`nt`) search was the first large SRA search using the Serratus architecture. Read more about it and explore results at https://serratus.io/explorer/nt.
 
 ### `nsra`
 
@@ -71,3 +78,23 @@ Columns:
 - `n_global_reads`: Number of global aligned reads (excludes soft-clipped reads)
 - `length`: Length of accession
 - `virus_name`: Study name linking to the accession
+
+## SQL Schema - RdRp
+
+The RdRp (`rdrp`) search was another large SRA search using the Serratus architecture. Read more about it and explore results at https://serratus.io/explorer/rdrp.
+
+### `rsra`
+
+This is the same as the `nsra` table but for the RdRp search.
+
+### `rphylum`
+
+This is analagous to the `nfamily` table but for the RdRp search and on the phylum level.
+
+### `rfamily`
+
+This is the same as the `nfamily` table but for the RdRp search.
+
+### `rsequence`
+
+This is the same as the `nsequence` table but for the RdRp search.
