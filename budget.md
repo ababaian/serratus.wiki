@@ -30,7 +30,7 @@ Total: $279.39
 
 We are in active R&D mode at this point. Early in the month we initiate the [Zoonotic Reservoir for Coronaviruses](https://github.com/ababaian/serratus/blob/master/notebook/200505_Run_Zoonotic_Reservoir.ipynb) search. This was done using an early (and not so great) query sequence of Coronaviruses. We attempt to analyze 70,966 libraries which was completed for $870 over two days ($0.0126 / library).
 
-Mid-month we incur $600 of charges using a `c5d.18xlarge` instance for assembly of something like 10 libraries. This was drastically overkill for the application but we wanted the results "fast". Realistically this demonstrates the single largest drawback of cloud computing services. You can get "dinged" with an unexpected charge if a user allocates more resources then are absolutely necessary. Lesson learned so you don't have to. A standard instance is called "on demand", you pay full price for these. If you can develop "fault tolerance" into your pipeline you can use SPOT instances (half the cost but they can be shut down if another user pays "on demand" prices for it). `Serratus` was built around the idea of allowing for fault tolerance to leverage SPOT instances.
+Mid-month we incur $600 of charges using a `c5d.18xlarge` instance for assembly of something like 10 libraries. This was drastically overkill for the application but we wanted the results "fast". Realistically this demonstrates the single largest drawback of cloud computing services. You can get "dinged" with an unexpected charge if a user allocates more resources than are absolutely necessary. Lesson learned so you don't have to. A standard instance is called "on demand", you pay full price for these. If you can develop "fault tolerance" into your pipeline you can use SPOT instances (half the cost but they can be shut down if another user pays "on demand" prices for it). `Serratus` was built around the idea of allowing for fault tolerance to leverage SPOT instances.
 
 By the end of the month the primary biological R&D for Serratus is ready. We have a satisfactory pangenome to apply our search and begin to scale-up to analyze a total of 1 million libraries. Unexpectedly we begin to accumulate a large cost associated with "Cloudwatch", this is essentially the text output from each instance sent to a log file. This allows us to debug individual components of Serratus and see where in the processing each instance is in essentially realtime, but as we scale up the cost associated with this grew quickly. Soon after we "quiet" the Serratus pipeline as much as possible and have it only report error messages to essentially eliminate this cost.
 
@@ -76,7 +76,7 @@ Total: $45,440.30
 
 ![august](img/budget/2020-08.png)
 
-The [Serratus Preprint](https://www.biorxiv.org/content/10.1101/2020.08.07.241729v1) goes live!! There is a lull post submission as everyone rests. S3 storage costs and the RDS database now tick away at $120 per day ($3,600 / month). This took longer then I care to admit to realize/piece together.
+The [Serratus Preprint](https://www.biorxiv.org/content/10.1101/2020.08.07.241729v1) goes live!! There is a lull post submission as everyone rests. S3 storage costs and the RDS database now tick away at $120 per day ($3,600 / month). This took longer than I care to admit to realize/piece together.
 
 We run some minor analyses in this time, at the end of the month we begin an updated translated-protein search and start digging into the data (on local machines), making sense of the massive amounts of data we collected.
 
@@ -107,7 +107,7 @@ Total cost: $5,418.88
 
 ![dec](img/budget/2020-12.png)
 
-Revisions return! But more then we expected.  Background costs are $75/day. After some back and forth discussion we attempt to find "more viruses" by doing a targeted assembly/expansion of Quenyaviridae and Dicistroviridae. In a few days we identify \~600 novel viruses in these families but it's not a striking result.
+Revisions return! But more than we expected.  Background costs are $75/day. After some back and forth discussion we attempt to find "more viruses" by doing a targeted assembly/expansion of Quenyaviridae and Dicistroviridae. In a few days we identify \~600 novel viruses in these families but it's not a striking result.
 
 At this point we get the "oh shoot" overview of how much the RDS database is costing us, we begin to explore alternative solutions to keep the (www.serratus.io) site online and data "explorable".
 
