@@ -35,7 +35,7 @@
    - [via Microassembly](Find_novel_viruses_C_microassembly)
    - [DIAMOND `nr` search](DIAMOND-nr)
    - [Serratus lite](Serratus-Lite)
-- **[[Papers effectively using Serratus](Serratus-Usage-Examplars)**
+- **[Papers using Serratus](Serratus-Usage-Examplars)**
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 - **[Cloud Budgeting](budget)**
