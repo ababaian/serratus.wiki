@@ -4,18 +4,18 @@
 
 ### Raw Data
 
-- **[[Access Data Release]]**
-   - [[SQL-Schema]]
-   - [[Working Data Dir]]
+- **[Accessing Serratus Data](Access-Data-Release)**
+   - [serratusSQL Schema](SQL-Schema)
+   - [work directory](Working-Data-Dir)
 - **Data Types**
    - [[SRA queries]]
    - [[.summary Reports]]
    - [[Assembly Data]]
    - [RdRP sequences and OTUs](https://github.com/rcedgar/palmdb)
 - **[[Sequence References]]**
-   - [cov3ma](ref_cov3ma)
-   - [rdrp1](ref_rdrp1)
-   - [protref5](ref_protref5)
+   - [rdrp1: RNA RdRp virus reference](ref_rdrp1)
+   - [cov3ma: RefSeq nucleotide reference](ref_cov3ma)
+   - [protref5: Pilot protein search](ref_protref5)
 
 ### Serratus Explorer (serratus.io)
 
@@ -35,6 +35,7 @@
    - [via Microassembly](Find_novel_viruses_C_microassembly)
    - [DIAMOND `nr` search](DIAMOND-nr)
    - [Serratus lite](Serratus-Lite)
+- **[[Papers effectively using Serratus](Serratus-Usage-Examplars)**
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 - **[Cloud Budgeting](budget)**
