@@ -1,6 +1,6 @@
 # `s3://lovelywater/` : Serratus data-warehouse
 
-**Current Version**: v210324
+**Current Version**: `v230110`
 
 Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "_lovelywater_".
 
@@ -18,62 +18,48 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 ## Folder organization
 
 ```
+## Folder organization
                                                                                NEW/UPDATED
 s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
-│
 ⦿ Common files
-├── seq/              # Reference sequences used for searches
-│   └─── cov3ma/      # Nucleotide vertebrate viral pangenome
-│   └─── protref5/    # Protein vertebrate viral panproteome
-│   └─── rdrp1/       # viral RNA dependent RNA polymerase collection
+├── assembly/         # Viral assembly and annotation data                     
+│   └─── cov/         # .fasta  : Assembled/filtered coronaviruses             
+│   └─── contigs/     # CoronaSPAdes output, contigs, graphs, stats...         
+│   └─── annotation/  # CoV annotation and taxonomic assignments
+├── seq/              # Reference sequences used in data-releases      
+│   └─── cov3ma/      # Nucleotide viral pangenome
+│   └─── protref5/    # Protein viral panproteome
+│   └─── rdrp1/       # viral RNA dependent RNA polymerase collection 1
+│   └─── rdrp5/       # dark  RNA dependent RNA polymerase collection 5        ***
 ├── sra/              # sraRunInfo.csv files and queries for data (per query)
-│   └─── README.md    # Search queries used to generate sra lists
-│   └─── *Query*      # (see below)
-│
+│   └─── README.md    # see github.com/ababaian/serratus/wiki/SRA-queries      ***
+│   └─── *query*      # (see below)                                            ***
 ⦿ Nucleotide search files
 ├── bam/              # .bam    : Aligned files
 ├── summary/          # .summary: Original alignment summaries (deprecated)  
 ├── summary2/         # .summary: Alignment summaries
-│
 ⦿ Translated-nucleotide (protein) search files
-├── pro/              # .pro.gz  : Translated-nucleotide alignments (diamond)
+├── pro/              # .pro.gz : Translated-nucleotide alignments (diamond)
 ├── psummary/         # .psummary: Protein
-│
-⦿ RdRP translated-nucleotide search files
-├── rpro/             # .pro.gz  : Alignment data
-├── rsummary/         # .psummary: Alignment summaries for rdrp-search
-│
-⦿ Assembly and annotation files
-├── assembly/         # Viral assembly and annotation data
-│   └─── cov/         # .fasta   : Assembled/filtered coronaviruses
-│   └─── contigs/     # CoronaSPAdes output, contigs, graphs, stats...
-│   └─── annotation/  # CoV annotation and taxonomic assignments
-│   └─── micro/       # Micro-assemblies (e.g. RdRP-read)                       ***
-│
+⦿ RdRP 1 translated-nucleotide search files
+├── rpro/              # .pro.gz : Aligned files                              ***
+├── rsummary/          # .psummary: Alignment summaries for rdrp-search       ***
+⦿ Dark RdRP 5 translated-nucleotide search files
+├── dpro/              # .pro.gz : Aligned files                              ***
+├── dsummary/          # .psummary: Alignment summaries for rdrp-search       ***
 ⦿ Index Files
-├ index.tsv           # Index file of completed nucleotide SRA accessions
+├ index.tsv           # Index file of completed SRA accessions
 ├ pindex.tsv          # Index file of completed protein SRA accessions
-├ rindex.tsv          # Index file of completed rdrp SRA accessions
-├ aindex.tsv          # Index file of assembled SRA accessions
+├ rindex.tsv          # Index file of completed rdrp SRA accessions           ***
+├ dindex.tsv          # Index file of completed dark rdrp SRA accessions      ***
 ├ LICENSE.md          #
-└ README.md           # This README.md
+└ README.md           # This README.md                                        **
 
-
-  *Query Sets*
-  ├ v201210/          # Query sets from major version v210225
-  ├ hu                # Human (public) RNAseq and metagenomics
-  ├ hu_meta           # Human (public) metagenomics
-  ├ mu                # Mouse RNAseq and metagenomics
-  ├ mamm              # Mammalian RNAseq and metagenomics (excl. mouse/human)
-  ├ vert              # Vertebrate RNAseq and metagenomics (excl. Mammals)
-  ├ inv               # Invertebrate RNAseq and metagenomics (excl. Vertebrates)
-  ├ euk               # Eukaryotic (plant/fungus) RNAseq and metagenomics (excl. Metazoa)
-  ├ pro               # Prokayotes and unclassified sequences
-  ├ bat               # Chiroptera all sequencing
-  ├ meta              # Metagenomes
-  ├ viro              # "Virome" data
-  └ wgs               # Mammalian genome
-
+s3://lovelywater/sra/
+* QUERY SETS *
+├ v201210/               # Query sets from major version v210225 and prior
+├ v220113/               # Query sets from major version v210225
+└ v230116_SraRunInfo.csv # master query CSV for v230116                          ***
 ```
 
 See also: [SRA Query Sets](https://github.com/ababaian/serratus/wiki/SRA-queries)
