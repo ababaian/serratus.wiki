@@ -10,7 +10,7 @@ A curated collection of papers which make effective use of the *Serratus* data. 
 
 > A comprehensive search for Flaviviridae viruses across the SRA which expands the known host range for these viruses. Good example of mining out a complete family of viruses with 32 novel viruses characterized
 
-3. **Two novel bornaviruses identified in colubrid and viperid snakes** Archives of Virology. *Pfaff and Rubbenstroth. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321990/
+3. **Two novel bornaviruses identified in colubrid and viperid snakes** Archives of Virology. *Pfaff and Rubbenstroth. [(link)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321990/)
 
 > Quick serratus.io web-search yields two new bornaviruses. How to write a paper on a lazy friday afternoon.
 
