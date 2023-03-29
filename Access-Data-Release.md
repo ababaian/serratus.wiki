@@ -1,8 +1,8 @@
-# `s3://lovelywater/` : Serratus data-warehouse
+# `s3://lovelywater2/` : Serratus data-warehouse
 
 **Current Version**: `v230110`
 
-Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "_lovelywater_".
+Versioned and structured data releases are freely hosted on AWS S3 in our data-warehouse: "_lovelywater2_".
 
 Unstructured data and intermediate files are in the [Working Data Directories](Working-Data-Dir).
 
@@ -20,7 +20,7 @@ Unstructured data and intermediate files are in the [Working Data Directories](W
 ```
 ## Folder organization
                                                                                NEW/UPDATED
-s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
+s3://lovelywater2/     # A Read-Only Archive of Serratus Data Releases
 ⦿ Common files
 ├── assembly/         # Viral assembly and annotation data                     
 │   └─── cov/         # .fasta  : Assembled/filtered coronaviruses             
@@ -55,7 +55,7 @@ s3://lovelywater/     # A Read-Only Archive of Serratus Data Releases
 ├ LICENSE.md          #
 └ README.md           # This README.md                                        **
 
-s3://lovelywater/sra/
+s3://lovelywater2/sra/
 * QUERY SETS *
 ├ v201210/               # Query sets from major version v210225 and prior
 ├ v220113/               # Query sets from major version v210225
@@ -68,33 +68,33 @@ See also: [SRA Query Sets](https://github.com/ababaian/serratus/wiki/SRA-queries
 All folders are flat, with files named `{sra_accession}.{ext}`
 
 For example, the SRA library `SRA123456` processed in the 'viro' query will have the files:
-- s3://lovelywater/bam/SRA123456.bam
-- s3://lovelywater/summary/SRA123456.summary
-- s3://lovelywater/assembly/contigs/SRA123456.coronaSPAdes.gene_clusters.fa
+- s3://lovelywater2/bam/SRA123456.bam
+- s3://lovelywater2/summary/SRA123456.summary
+- s3://lovelywater2/assembly/contigs/SRA123456.coronaSPAdes.gene_clusters.fa
 
 ## Accessing Data
 
 The S3 bucket has public read-only permissions. All files can be downloaded via `aws cli` or `wget/curl`.
 
-* `aws-cli` : `aws s3 cp s3://lovelywater/<file_path>`.
+* `aws-cli` : `aws s3 cp s3://lovelywater2/<file_path>`.
 
-* `wget`/`curl` : `wget https://lovelywater.s3.amazonaws.com/<file_path>`
+* `wget`/`curl` : `wget https://lovelywater2.s3.amazonaws.com/<file_path>`
 
 
 To find or access a sub-set of data use the index file:
 
-    `aws s3 cp s3://lovelywater/index.tsv ./`
+    `aws s3 cp s3://lovelywater2/index.tsv ./`
 
     `grep "SRR1234" index.tsv > matches`
 
-    `aws s3 cp --recursive -exclude "*" -include "SRR1234*" s3://lovelywater/summary/ ./SRR1234/`
+    `aws s3 cp --recursive -exclude "*" -include "SRR1234*" s3://lovelywater2/summary/ ./SRR1234/`
 
 
 ## Access Alignment Data in IGV
 
-As of version `20200821`, all `.bam` files are sorted and have an associated `.bai` index file in the `~/bam/` directory. These alignment files can be visualized directly in a genome browswer such as `igv` using the [`cov3ma`](https://lovelywater.s3.amazonaws.com/seq/cov3ma/cov3ma.fa) as reference genome.
+As of version `20200821`, all `.bam` files are sorted and have an associated `.bai` index file in the `~/bam/` directory. These alignment files can be visualized directly in a genome browswer such as `igv` using the [`cov3ma`](https://lovelywater2.s3.amazonaws.com/seq/cov3ma/cov3ma.fa) as reference genome.
 
-IGV Stream Alignment: `File` --> `Load from URL` --> `https://lovelywater.s3.amazonaws.com/bam/ERR2756788.bam`
+IGV Stream Alignment: `File` --> `Load from URL` --> `https://lovelywater2.s3.amazonaws.com/bam/ERR2756788.bam`
 
 You can then navigate to a relevant accession such as "EU769558.1" and directly vizualize read alignments.
 
@@ -126,12 +126,12 @@ MFCompressD SRR01234.fa.mfc
 ```
  
 ### LICENSE
-All data released in `s3://lovelywater/` is done so under the `cc0 v1.0` license as defined in `s3://lovelywater/LICENSE.md`.
+All data released in `s3://lovelywater2/` is done so under the `cc0 v1.0` license as defined in `s3://lovelywater2/LICENSE.md`.
 
 # Genomes and Contigs
 
 - [Coronavirus assemblies (11K, revision 1)](https://serratus-public.s3.amazonaws.com/assemblies/master_table_assemblies.tar.gz)
-- [RdRP micro-assembly contigs (from 5.7M library search)](https://lovelywater.s3.amazonaws.com/assembly/micro/rdrp1.mu.fa)
+- [RdRP micro-assembly contigs (from 5.7M library search)](https://lovelywater2.s3.amazonaws.com/assembly/micro/rdrp1.mu.fa)
 - [MmonDV: _Marmota monax_ Deltavirus](assets/murray.fa)
 - [OvirDV: _Odocoileus virginianus_ Deltavirus](assets/bambi.fa)
 - [PmacDV: _Peropteryx macrotis_ Deltavirus](assets/lassie.fa)
