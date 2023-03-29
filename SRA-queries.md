@@ -5,7 +5,7 @@ These are the SRA search queries used to generate the `sraRunInfo.csv` files whi
 Total Unique Runs: `7 675 502`
 
 ```
-s3://lovelywater/sra/
+s3://lovelywater2/sra/
 ├ v201210/               # Query sets from major version v210225 and prior
 ├ v220113/               # Query sets from major version v210225
 └ v230116_SraRunInfo.csv # master query CSV for v230116                          ***
