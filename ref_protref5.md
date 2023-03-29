@@ -1,8 +1,8 @@
 # protref5
 
-Reference panproteome associated with the `psummary/` and `pro/` files on `lovelywater`. Also referred to "pilot search" in the main Serratus manuscript.
+Reference panproteome associated with the `psummary/` and `pro/` files on `lovelywater2`. Also referred to "pilot search" in the main Serratus manuscript.
 
-- Sequence Files: `s3://lovelywater/seq/protref5/`
+- Sequence Files: `s3://lovelywater2/seq/protref5/`
 - Make [notebook entry](https://github.com/ababaian/serratus/blob/diamond-dev/notebook/200822_DevTest_v0.3.5.ipynb)
 
 
