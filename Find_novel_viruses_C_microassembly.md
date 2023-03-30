@@ -21,12 +21,12 @@ The entire RdRP gene is longer than the palmprint sub-sequence used in `palmDB`,
 
 ```
 
-virus:    -----|========= R D R P ========|-------
-motifs:              G  A  B C D  E  F
-palmprint:             |======|
-pp+ contig:  xxxxxxxxxx---------xxxxxxxx (x missing)
-pp- contig: -----------------xxxxxxxxxxx
-palmprint:             |======|
+virus:    -----|========= R D R P =========|-------
+motifs:                  G  F  A  B C D  E  
+palmprint:                    |======|
+pp+ contig:         xxxxxxxxxx---------xxxxxxxx (x missing)
+pp- contig:         -----------------xxxxxxxxxxx
+palmprint:                    |======|
 
 ```
 
