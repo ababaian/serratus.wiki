@@ -21,3 +21,7 @@ Sequence-based search with **high sensitivity** for novel viruses based on micro
 ## D. [DIAMOND `nr` search on AWS EC2](DIAMOND-nr) [0.5 - 4h]
 
 Searching against BLAST `nr` non-redudant protein database with `DIAMOND` on AWS EC2.
+
+## E. [Virome-enrichment search](Find_novel_viruses_E_viromic) [1 - 2d]
+
+Query the entire `Serratus` data using a third variable (host-genome or metadata term) search.
