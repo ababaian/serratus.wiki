@@ -34,7 +34,7 @@
    - [via PALMdb](Find_novel_viruses_B_palmdb)
    - [via Microassembly](Find_novel_viruses_C_microassembly)
    - [DIAMOND `nr` search](DIAMOND-nr)
-   - [Serratus lite](Serratus-Lite)
+   - [Virome search](Find_novel_viruses_E_viromic)
 - **[Papers using Serratus](Serratus-Examplars)**
 - **[[Containers]]**
 - **[[Summarizer usage]]**
