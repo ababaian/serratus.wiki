@@ -1,5 +1,7 @@
 ### Extended data for `A Parasite Odyssey: An RNA virus concealed in _Toxoplasma gondii_`
 
+[Preprint Link](https://www.biorxiv.org/content/10.1101/2023.09.17.558162v1)
+
 - [01 Achaeavirus RdRp contig (nt fasta)](assets/achaea/01_achaeavirus_contig1.nt.fa)
 - [02 Achaeavirus RdRp contig (aa fasta)](assets/achaea/02_achaeavirus_contig1.rdrp.fa)
 - [03 Achaeavirus contig 2 (nt fasta)](assets/achaea/03_achaeavirus_contig2.nt.fa)
