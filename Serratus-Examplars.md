@@ -18,7 +18,7 @@ A curated collection of papers which make effective use of the *Serratus* data. 
 
 > Effective use of SRA-Explorer to identify libraries containing a novel Luteovirus related to the viruses found in their study.
 
-5. **Accumulated metagenomic studies reveal recent migration, whole genome evolution, and taxonomic incompleteness of orthomyxoviruses.** *Dudas and Batson. 2022* [(link)](https://www.biorxiv.org/content/10.1101/2022.08.31.505987v2)
+5. **Accumulated metagenomic studies reveal recent migration, whole genome evolution, and undiscovered diversity of orthomyxoviruses.** *Dudas and Batson. 2022* [(link)](https://journals.asm.org/doi/full/10.1128/jvi.01056-23)
 
 > Effective use of Serratus to localize SRA datasets containing novel orthomyxoviruses for assembly and characterization. Quite streamlined and a good tutorial.
 
