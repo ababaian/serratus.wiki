@@ -43,7 +43,7 @@ _* Maintainer tasks (if applicable)._
 
 ** Materialized Views **
 
-[`analysis_index`] (#analysis_index-materialized-view) [`biosample_geo_coordinates`] (#biosample_geo_coordinates-materialized-view) [`nfamily_counts`] (#nfamily_counts-materialized-view) [`nfamily_list`] (#nfamily_list-materialized-view) [`nsequence_counts`] (#nsequence_counts-materialized-view) [`nsequence_list`] (#nsequence_list-materialized-view) [`palm_tax`] (#palm_tax-materialized-view) [`palm_virome`] (#palm_virome-materialized-view) [`rfamily_counts`] (#rfamily_counts-materialized-view) [`rfamily_list`] (#rfamily_list-materialized-view) [`rphylum_counts`] (#rphylum_counts-materialized-view) [`rphylum_list`] (#rphylum_list-materialized-view) [`rsequence_counts`] (#rsequence_counts-materialized-view) [`rsequence_list`] (#rsequence_list-materialized-view) [`srarun_geo_coordinates`] (#srarun_geo_coordinates-materialized-view)
+[`analysis_index`](#analysis_index-materialized-view) [`biosample_geo_coordinates`](#biosample_geo_coordinates-materialized-view) [`nfamily_counts`](#nfamily_counts-materialized-view) [`nfamily_list`](#nfamily_list-materialized-view) [`nsequence_counts`](#nsequence_counts-materialized-view) [`nsequence_list`](#nsequence_list-materialized-view) [`palm_tax`](#palm_tax-materialized-view) [`palm_virome`](#palm_virome-materialized-view) [`rfamily_counts`](#rfamily_counts-materialized-view) [`rfamily_list`](#rfamily_list-materialized-view) [`rphylum_counts`](#rphylum_counts-materialized-view) [`rphylum_list`](#rphylum_list-materialized-view) [`rsequence_counts`](#rsequence_counts-materialized-view) [`rsequence_list`](#rsequence_list-materialized-view) [`srarun_geo_coordinates`](#srarun_geo_coordinates-materialized-view)
 
 ### analysis_index (materialized view)
 
