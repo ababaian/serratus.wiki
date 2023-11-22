@@ -39,9 +39,11 @@ _* A list of table columns along with their data type (not rigorous [boolean, da
 
 _* Maintainer tasks (if applicable)._
 
-** Tables **
+**List of Tables**
 
-** Materialized Views **
+[`biosample`](#biosample-table) [`biosample_geocode`](#biosample_geocode-table) [`biosample_sex`](#biosample_sex-table) [`biosample_temperature`](#biosample_temperature-table) [`biosample_tissue`](#biosample_tissue-table) [`biosample_tissue_OLD`](#biosample_tissue_OLD-table) [`biosample_tissue_tags`](#biosample_tissue_tags-table) [`dfamily`](#dfamily-table) [`dphylum`](#dphylum-table) [`dsequence`](#dsequence-table) [`dsra`](#dsra-table) [`nfamily`](#nfamily-table) [`nsequence`](#nsequence-table) [`nsra`](#nsra-table) [`palm_acc`](#palm_acc-table) [`palm_gb`](#palm_gb-table) [`palm_graph`](#palm_graph-table) [`palm_sra`](#palm_sra-table) [`palm_sra2`](#palm_sra2-table) [`palmdb`](#palmdb-table) [`palmdb2`](#palmdb2-table) [`pfamily`](#pfamily-table) [`protein`](#protein-table) [`psequence`](#psequence-table) [`psra`](#psra-table) [`rdrp_pos`](#rdrp_pos-table) [`rfamily`](#rfamily-table) [`rphylum`](#rphylum-table) [`rsequence`](#rsequence-table) [`rsra`](#rsra-table) [`sra_stat`](#sra_stat-table) [`sra_stat_group`](#sra_stat_group-table) [`srarun`](#srarun-table) [`srarun_v1`](#srarun_v1-table) [`tax_lineage`](#tax_lineage-table) [`tax_names`](#tax_names-table) [`tax_nodes`](#tax_nodes-table) [`tismap_summary`](#tismap_summary-table) [`tissue_map`](#tissue_map-table)
+
+**List of Materialized Views**
 
 [`analysis_index`](#analysis_index-materialized-view) [`biosample_geo_coordinates`](#biosample_geo_coordinates-materialized-view) [`nfamily_counts`](#nfamily_counts-materialized-view) [`nfamily_list`](#nfamily_list-materialized-view) [`nsequence_counts`](#nsequence_counts-materialized-view) [`nsequence_list`](#nsequence_list-materialized-view) [`palm_tax`](#palm_tax-materialized-view) [`palm_virome`](#palm_virome-materialized-view) [`rfamily_counts`](#rfamily_counts-materialized-view) [`rfamily_list`](#rfamily_list-materialized-view) [`rphylum_counts`](#rphylum_counts-materialized-view) [`rphylum_list`](#rphylum_list-materialized-view) [`rsequence_counts`](#rsequence_counts-materialized-view) [`rsequence_list`](#rsequence_list-materialized-view) [`srarun_geo_coordinates`](#srarun_geo_coordinates-materialized-view)
 
