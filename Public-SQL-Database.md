@@ -803,7 +803,7 @@ _description_
 
 ### srarun (table)
 
-(Artem: srarun and rarun_v1 are almost the same, which one should we keep?)
+(Artem: srarun and srarun_v1 are almost the same, which one should we keep?)
 
 _description_
 
