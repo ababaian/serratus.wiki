@@ -23,21 +23,25 @@ To access Serratus data, you could use either:
 
 ## Table Schemas
 
-Serratus data is stored in several tables and materialized views as listed below.
+SerratusSQL encourages adherence to the [SQL Style Guide](https://www.sqlstyle.guide/) where possible.
 
 _(Notes for maintainers)_
 
-_For each table or materialized view on the serratus db, make sure at least the following information is present:_
+- **Primary Data `Tables`**: should represent external data-sources (`.fa`, `.pro`, `.summary`, ...) as closely to the source material as possible, and *do not* process, mix, add columns.
 
-_* Summary of the contents of the table._
+- **Secondary Data `Materialized Views`**: should represent processed, filtered, and/or useful combinations of `data tables`. Useful is defined as a performing a slow/common operation and/or serving an API-endpoint which combines data from several `data tables.
 
-_* Is it a table or a materialized view? Where does the data come from?_
+_For each table or view in SerratusSQL, include the following minimal set of information:_
 
-_* The date when the data was last updated (if available)._
+_* Name and is it a `data table` or a `materialized view`?_
 
-_* A list of table columns along with their data type (not rigorous [boolean, datetime, json, number, text]) and a brief explanation of what they are._
+_* Summary of the contents and purpose of the table._
 
-_* Maintainer tasks (if applicable)._
+_* Where is the origin of the data, and when was the data last updated?_
+
+_* A list of table `column names` along, their `data type` (not rigorous [boolean, datetime, json, number, text]) and a `brief explanation` of what they are._
+
+_* Maintainer TODO tasks (if applicable)._
 
 ---
 
