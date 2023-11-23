@@ -234,7 +234,7 @@ _description_
 
 ### dsra (table)
 
-_description_
+_description (child table of rsra)_
 
 - `run_id (text)`: ...
 - `read_length (number)`: ...
@@ -805,7 +805,7 @@ _description_
 
 (Artem: srarun and srarun_v1 are almost the same, which one should we keep?)
 
-_description_
+_description (child table of srarun_v1)_
 
 - `run (text)`: ...
 - `release_date (datetime)`: ...
