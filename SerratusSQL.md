@@ -1,6 +1,6 @@
 ## Overview
 
-Serratus data is stored in a series of tables that make up a relational database.
+Serratus data is stored in a series of tables inside a relational database. It provides an accessible way to access the entire collection of [Viral Summary Reports](https://github.com/ababaian/serratus/wiki/.summary-Reports) in the project along with additional metadata.
 
 ## Access Credentials
 
