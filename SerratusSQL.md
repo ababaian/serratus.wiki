@@ -27,7 +27,7 @@ SerratusSQL encourages adherence to the [SQL Style Guide](https://www.sqlstyle.g
 
 _(Notes for maintainers)_
 
-- **Primary Data `Tables`**: should represent external data-sources (`.fa`, `.pro`, `.summary`, ...) as closely to the source material as possible, and *do not* process, mix, add columns.
+- **Primary Data `Data Tables`**: should represent external data-sources (`.fa`, `.pro`, `.summary`, ...) as closely to the source material as possible, and *do not* process, mix, add columns.
 
 - **Secondary Data `Materialized Views`**: should represent processed, filtered, and/or useful combinations of `data tables`. Useful is defined as a performing a slow/common operation and/or serving an API-endpoint which combines data from several `data tables.
 
@@ -45,7 +45,7 @@ _* Maintainer TODO tasks (if applicable)._
 
 ---
 
-**Tables (Alphabetical)**
+**Data Tables (Alphabetical)**
 
 [`biosample`](#biosample-table) [`biosample_geocode`](#biosample_geocode-table) [`biosample_sex`](#biosample_sex-table) [`biosample_temperature`](#biosample_temperature-table) [`biosample_tissue`](#biosample_tissue-table) [`biosample_tissue_OLD`](#biosample_tissue_OLD-table) [`biosample_tissue_tags`](#biosample_tissue_tags-table) [`dfamily`](#dfamily-table) [`dphylum`](#dphylum-table) [`dsequence`](#dsequence-table) [`dsra`](#dsra-table) [`nfamily`](#nfamily-table) [`nsequence`](#nsequence-table) [`nsra`](#nsra-table) [`palm_acc`](#palm_acc-table) [`palm_gb`](#palm_gb-table) [`palm_graph`](#palm_graph-table) [`palm_sra`](#palm_sra-table) [`palm_sra2`](#palm_sra2-table) [`palmdb`](#palmdb-table) [`palmdb2`](#palmdb2-table) [`pfamily`](#pfamily-table) [`protein`](#protein-table) [`psequence`](#psequence-table) [`psra`](#psra-table) [`rdrp_pos`](#rdrp_pos-table) [`rfamily`](#rfamily-table) [`rphylum`](#rphylum-table) [`rsequence`](#rsequence-table) [`rsra`](#rsra-table) [`sra_stat`](#sra_stat-table) [`sra_stat_group`](#sra_stat_group-table) [`srarun`](#srarun-table) [`srarun_v1`](#srarun_v1-table) [`tax_lineage`](#tax_lineage-table) [`tax_names`](#tax_names-table) [`tax_nodes`](#tax_nodes-table) [`tismap_summary`](#tismap_summary-table) [`tissue_map`](#tissue_map-table)
 
@@ -92,7 +92,7 @@ FROM ((((((( SELECT srarun.run AS run_id FROM srarun) s
 - `assembly (boolean)`: ...
 - `assembly_file (text)`: ...
 
-### biosample (table)
+### biosample (data table)
 
 _description_
 
@@ -105,7 +105,7 @@ _description_
 - `geo_coordinate_y (number)`: ...
 - `geo_text_extracted (text)`: ...
 
-### biosample_geocode (table)
+### biosample_geocode (data table)
 
 _description_
 
@@ -141,7 +141,7 @@ UNION ALL
 - `coordinate_y (number)`: ...
 - `from_text (text)`: ...
 
-### biosample_sex (table)
+### biosample_sex (data table)
 
 _description_
 
@@ -151,7 +151,7 @@ _description_
 - `female (boolean)`: ...
 - `other (boolean)`: ...
 
-### biosample_temperature (table)
+### biosample_temperature (data table)
 
 _description_
 
@@ -159,7 +159,7 @@ _description_
 - `run_id (text)`: ...
 - `temperature (number)`: ...
 
-### biosample_tissue (table)
+### biosample_tissue (data table)
 
 _description_
 
@@ -170,7 +170,7 @@ _description_
 - `tissue (text)`: ...
 - `bto_id (text)`: ...
 
-### biosample_tissue_OLD (table)
+### biosample_tissue_OLD (data table)
 
 _(DEPRECATED): An early parsing of tissue meta-data terms for each `bioSample`.
 
@@ -179,7 +179,7 @@ _(DEPRECATED): An early parsing of tissue meta-data terms for each `bioSample`.
 - `tissue (text)`: ...
 - `bto_id (text)`: ...
 
-### biosample_tissue_tags (table)
+### biosample_tissue_tags (data table)
 
 _description_
 
@@ -187,7 +187,7 @@ _description_
 - `biosample_tags (text)`: ...
 - `run (text)`: ...
 
-### dfamily (table)
+### dfamily (data table)
 
 _description_
 
@@ -202,7 +202,7 @@ _description_
 - `n_reads (number)`: ...
 - `aligned_length (number)`: ...
 
-### dphylum (table)
+### dphylum (data table)
 
 _description_
 
@@ -215,7 +215,7 @@ _description_
 - `n_reads (number)`: ...
 - `aligned_length (number)`: ...
 
-### dsequence (table)
+### dsequence (data table)
 
 _description_
 
@@ -232,7 +232,7 @@ _description_
 - `n_reads (number)`: ...
 - `aligned_length (number)`: ...
 
-### dsra (table)
+### dsra (data table)
 
 _description (child table of rsra)_
 
@@ -243,7 +243,7 @@ _description (child table of rsra)_
 - `date (text)`: ...
 - `truncated (text)`: ...
 
-### nfamily (table)
+### nfamily (data table)
 
 _description_
 
@@ -296,7 +296,7 @@ ORDER BY nfamily.family_name;
 
 - `family_name (text)`: ...
 
-### nsequence (table)
+### nsequence (data table)
 
 _description_
 
@@ -349,7 +349,7 @@ ORDER BY nsequence.sequence_accession;
 - `sequence_accession (text)`: ...
 - `virus_name (text)`: ...
 
-### nsra (table)
+### nsra (data table)
 
 _description_
 
@@ -359,7 +359,7 @@ _description_
 - `version (text)`: ...
 - `date (text)`: ...
 
-### palm_acc (table)
+### palm_acc (data table)
 
 _description_
 
@@ -368,7 +368,7 @@ _description_
 - `database (text)`: ...
 - `palm_id (text)`: ...
 
-### palm_gb (table)
+### palm_gb (data table)
 
 _description_
 
@@ -380,7 +380,7 @@ _description_
 - `evalue (number)`: ...
 - `tax_id (number)`: ...
 
-### palm_graph (table)
+### palm_graph (data table)
 
 _description_
 
@@ -389,7 +389,7 @@ _description_
 - `palm_id2 (text)`: ...
 - `pident (number)`: ...
 
-### palm_sra (table)
+### palm_sra (data table)
 
 (Artem: palm_sra and palm_sra2 are almost identical, which one's the good one?)
 
@@ -413,7 +413,7 @@ _description_
 - `q_sequence (text)`: ...
 - `qc_pass (boolean)`: ...
 
-### palm_sra2 (table)
+### palm_sra2 (data table)
 
 _description_
 
@@ -529,7 +529,7 @@ ORDER BY palm.run_id;
 - `node_qc (boolean)`: ...
 - `node_seq (text)`: ...
 
-### palmdb (table)
+### palmdb (data table)
 
 _description_
 
@@ -545,7 +545,7 @@ _description_
 - `tax_species (text)`: ...
 - `nickname (text)`: ...
 
-### palmdb2 (table)
+### palmdb2 (data table)
 
 _description_
 
@@ -556,7 +556,7 @@ _description_
 - `centroid (boolean)`: ...
 - `palmprint (text)`: ...
 
-### pfamily (table)
+### pfamily (data table)
 
 _description_
 
@@ -568,7 +568,7 @@ _description_
 - `n_reads (number)`: ...
 - `aligned_length (number)`: ...
 
-### protein (table)
+### protein (data table)
 
 _description_
 
@@ -581,7 +581,7 @@ _description_
 - `n_reads (number)`: ...
 - `aligned_length (number)`: ...
 
-### psequence (table)
+### psequence (data table)
 
 _description_
 
@@ -595,7 +595,7 @@ _description_
 - `n_reads (number)`: ...
 - `aligned_length (number)`: ...
 
-### psra (table)
+### psra (data table)
 
 _description_
 
@@ -605,7 +605,7 @@ _description_
 - `aligned_reads (number)`: ...
 - `date (text)`: ...
 
-### rdrp_pos (table)
+### rdrp_pos (data table)
 
 (Artem: is this useful?)
 
@@ -613,7 +613,7 @@ _description_
 
 - `run_id (text)`: ...
 
-### rfamily (table)
+### rfamily (data table)
 
 _description_
 
@@ -663,7 +663,7 @@ ORDER BY rfamily.family_name;
 
 - `family_name (text)`: ...
 
-### rphylum (table)
+### rphylum (data table)
 
 _description_
 
@@ -711,7 +711,7 @@ ORDER BY rphylum.phylum_name;
 
 - `phylum_name (text)`: ...
 
-### rsequence (table)
+### rsequence (data table)
 
 _description_
 
@@ -765,7 +765,7 @@ ORDER BY rsequence.sequence_accession;
 - `sequence_accession (text)`: ...
 - `virus_name (text)`: ...
 
-### rsra (table)
+### rsra (data table)
 
 _description_
 
@@ -776,7 +776,7 @@ _description_
 - `date (text)`: ...
 - `truncated (text)`: ...
 
-### sra_stat (table)
+### sra_stat (data table)
 
 _description_
 
@@ -790,7 +790,7 @@ _description_
 - `kmer_perc (number)`: ...
 - `tax_label (text)`: ...
 
-### sra_stat_group (table)
+### sra_stat_group (data table)
 
 _description_
 
@@ -799,7 +799,7 @@ _description_
 - `tax_name (text)`: ...
 - `tax_label (text)`: ...
 
-### srarun (table)
+### srarun (data table)
 
 (Artem: srarun and srarun_v1 are almost the same, which one should we keep?)
 
@@ -877,7 +877,7 @@ FROM (srarun
 - `coordinate_y (number)`: ...
 - `from_text (text)`: ...
 
-### srarun_v1 (table)
+### srarun_v1 (data table)
 
 _description_
 
@@ -929,7 +929,7 @@ _description_
 - `run_hash (text)`: ...
 - `read_hash (text)`: ...
 
-### tax_lineage (table)
+### tax_lineage (data table)
 
 _description_
 
@@ -942,7 +942,7 @@ _description_
 - `tax_genus (text)`: ...
 - `tax_species (text)`: ...
 
-### tax_names (table)
+### tax_names (data table)
 
 _description_
 
@@ -952,7 +952,7 @@ _description_
 - `unique_name (text)`: ...
 - `name_class (text)`: ...
 
-### tax_nodes (table)
+### tax_nodes (data table)
 
 _description_
 
@@ -971,7 +971,7 @@ _description_
 - `hidden_subtree (boolean)`: ...
 - `comments (text)`: ...
 
-### tismap_summary (table)
+### tismap_summary (data table)
 
 (Declan: please annotate)
 
@@ -997,7 +997,7 @@ _description_
 - `nickname (text)`: ...
 - `tissue (text)`: ...
 
-### tissue_map (table)
+### tissue_map (data table)
 
 (Declan: please annotate, you could just provide a list of all the features and just mention they boolean columns, but add a meaningful description and caveats, if any)
 
