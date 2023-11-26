@@ -210,7 +210,7 @@ _DEPRECATED: An early parsing of tissue metadata terms from BioSample and BTO. U
 
 ### biosample_tissue_tags (data table)
 
-_DEPRECATED?: the run column is empty in all rows._
+_DEPRECATED? (Artem, Declan)_
 
 - `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `biosample_tags (text)`: List of tissue-like(?) terms extracted from BioSample attributes
