@@ -41,7 +41,7 @@ _* Where is the origin of the data, and when was the data last updated?_
 
 _* A list of table `column names` along, their `data type` (not rigorous [boolean, datetime, json, number, text]) and a `brief explanation` of what they are._
 
-_* Maintainer TODO tasks (if applicable)._
+_* Maintainer tasks (if applicable)._
 
 ---
 
@@ -85,43 +85,50 @@ FROM ((((((( SELECT srarun.run AS run_id FROM srarun) s
   FULL JOIN assembly_index upl USING (run_id));
 ```
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `srarun (boolean)`: `true` if  `run_id` is present on the `srarun` table
-- `nsra (boolean)`: `true` if  `run_id` is present on the `nsra` table
-- `psra (boolean)`: `true` if  `run_id` is present on the `psra` table
-- `rsra (boolean)`: `true` if  `run_id` is present on the `rsra` table
-- `dsra (boolean)`: `true` if  `run_id` is present on the `dsra` table
-- `geo (boolean)`: `true` if  `run_id` is present on the `srarun_geo_coordinates` table
-- `micro (boolean)`: `true` if  `run_id` is present on the `assembly_index` table
-- `assembly (boolean)`: `true` if  `run_id` is present on the `srarun` table
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `srarun (boolean)`: **true** if  `run_id` is present on the `srarun` table
+- `nsra (boolean)`: **true** if  `run_id` is present on the `nsra` table
+- `psra (boolean)`: **true** if  `run_id` is present on the `psra` table
+- `rsra (boolean)`: **true** if  `run_id` is present on the `rsra` table
+- `dsra (boolean)`: **true** if  `run_id` is present on the `dsra` table
+- `geo (boolean)`: **true** if  `run_id` is present on the `srarun_geo_coordinates` table
+- `micro (boolean)`: **true** if  `run_id` is present on the `assembly_index` table
+- `assembly (boolean)`: **true** if  `run_id` is present on the `srarun` table
 - `assembly_file (text)`: if there's an `assembly`, the filename where it is stored
 
 ### assembly_index (data table)
 
 _NOT PUBLIC_
 
-(TODO Alex: Document. Also, why is this not public? should it be?)
+(Alex: Document)
+(Artem: Why is this not public? Should it be?)
 
 ### biosample (data table)
 
-_description_
+_Geographical information extracted from the metadata attributes found on the BioSample(s) corresponding to each SRA run._
 
-- `biosample_id (text)`: ...
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `geo_coord_all (jsonb)`: ...
-- `geo_text_all (jsonb)`: ...
-- `collection_date (text)`: ...
-- `geo_coordinate_x (number)`: ...
-- `geo_coordinate_y (number)`: ...
-- `geo_text_extracted (text)`: ...
+_BioSample attributes make up [an extensive list](https://www.ncbi.nlm.nih.gov/biosample/docs/attributes/). Harmonized names were used to extract the values present on this table, as it's described below. (Artem: Is this true?)._
+
+(Artem: Is this code somewhere?)
+
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `geo_coord_all (jsonb)`: An object with all the attributes that reference a point on Earth
+- `geo_text_all (jsonb)`: An object with all the attributes that reference a location by it's name
+- `collection_date (text)`: Date on which the sample was collected, as reported on the `collection_date` harmonized attribute.
+- `geo_coordinate_x (number)`: Longitude component found on `geo_coord_all` (if present)
+- `geo_coordinate_y (number)`: Latitude component found on `geo_coord_all` (if present)
+- `geo_text_extracted (text)`: Location name derived from `geo_text_all` (if present)
 
 ### biosample_geocode (data table)
 
-_description_
+_Coordinates corresponding to locations names inferred on `biosample.geo_text_extracted`._
 
-- `geo_text_extracted (text)`: ...
-- `coordinate_x (number)`: ...
-- `coordinate_y (number)`: ...
+_The coordinates were found by ... (Artem: ???)_
+
+- `geo_text_extracted (text)`: Set of values from `biosample.geo_text_extracted`
+- `coordinate_x (number)`: Longitude component of location
+- `coordinate_y (number)`: Latitude component of location
 
 ### biosample_geo_coordinates (materialized view)
 
@@ -146,7 +153,7 @@ UNION ALL
   WHERE (biosample.geo_coordinate_x IS NOT NULL);
 ```
 
-- `biosample_id (text)`: ...
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `coordinate_x (number)`: ...
 - `coordinate_y (number)`: ...
 - `from_text (text)`: ...
@@ -155,8 +162,8 @@ UNION ALL
 
 _description_
 
-- `biosample_id (text)`: ...
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `male (boolean)`: ...
 - `female (boolean)`: ...
 - `other (boolean)`: ...
@@ -165,15 +172,15 @@ _description_
 
 _description_
 
-- `biosample_id (text)`: ...
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `temperature (number)`: ...
 
 ### biosample_tissue (data table)
 
 _description_
 
-- `biosample_id (text)`: ...
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `srs_id (text)`: ...
 - `source (text)`: ...
 - `text (text)`: ...
@@ -184,7 +191,7 @@ _description_
 
 _DEPRECATED: An early parsing of tissue meta-data terms for each `bioSample`._
 
-- `biosample_id (text)`: ...
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `srs_id (text)`: ...
 - `tissue (text)`: ...
 - `bto_id (text)`: ...
@@ -193,7 +200,7 @@ _DEPRECATED: An early parsing of tissue meta-data terms for each `bioSample`._
 
 _description_
 
-- `biosample_id (text)`: ...
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `biosample_tags (text)`: ...
 - `run (text)`: ...
 
@@ -201,7 +208,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `phylum_name (text)`: ...
 - `family_name (text)`: ...
 - `family_group (text)`: ...
@@ -216,7 +223,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `phylum_name (text)`: ...
 - `coverage_bins (text)`: ...
 - `score (number)`: ...
@@ -229,7 +236,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `phylum_name (text)`: ...
 - `family_name (text)`: ...
 - `family_group (text)`: ...
@@ -246,7 +253,7 @@ _description_
 
 _description (child table of rsra)_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: ...
 - `genome (text)`: ...
 - `aligned_reads (number)`: ...
@@ -257,7 +264,7 @@ _description (child table of rsra)_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `family_name (text)`: ...
 - `coverage_bins (text)`: ...
 - `score (number)`: ...
@@ -310,7 +317,7 @@ ORDER BY nfamily.family_name;
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `family_name (text)`: ...
 - `sequence_accession (text)`: ...
 - `coverage_bins (text)`: ...
@@ -363,7 +370,7 @@ ORDER BY nsequence.sequence_accession;
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: ...
 - `genome (text)`: ...
 - `version (text)`: ...
@@ -404,7 +411,7 @@ _description_
 _description_
 
 - `row_id (number)`: ...
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `assembly_node (number)`: ...
 - `coverage (number)`: ...
 - `q_start (number)`: ...
@@ -426,7 +433,7 @@ _description_
 _A version of palm_sra meant for development. Use palm_sra instead._
 
 - `row_id (number)`: ...
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `assembly_node (number)`: ...
 - `coverage (number)`: ...
 - `q_start (number)`: ...
@@ -568,7 +575,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `family_name (text)`: ...
 - `coverage_bins (text)`: ...
 - `score (number)`: ...
@@ -580,7 +587,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `family_name (text)`: ...
 - `protein_name (text)`: ...
 - `coverage_bins (text)`: ...
@@ -593,7 +600,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `family_name (text)`: ...
 - `protein_name (text)`: ...
 - `genbank_id (text)`: ...
@@ -607,7 +614,7 @@ _description_
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: ...
 - `genome (text)`: ...
 - `aligned_reads (number)`: ...
@@ -617,13 +624,13 @@ _description_
 
 _DEPRECATED_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 
 ### rfamily (data table)
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `phylum_name (text)`: ...
 - `family_name (text)`: ...
 - `family_group (text)`: ...
@@ -673,7 +680,7 @@ ORDER BY rfamily.family_name;
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `phylum_name (text)`: ...
 - `coverage_bins (text)`: ...
 - `score (number)`: ...
@@ -721,7 +728,7 @@ ORDER BY rphylum.phylum_name;
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `phylum_name (text)`: ...
 - `family_name (text)`: ...
 - `family_group (text)`: ...
@@ -775,7 +782,7 @@ ORDER BY rsequence.sequence_accession;
 
 _description_
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: ...
 - `genome (text)`: ...
 - `aligned_reads (number)`: ...
@@ -874,8 +881,8 @@ FROM (srarun
   JOIN biosample_geo_coordinates bgeo ON ((srarun.bio_sample = bgeo.biosample_id)));
 ```
 
-- `run_id (text)`: Run ID as it is defined on [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `biosample_id (text)`: ...
+- `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `release_date (datetime)`: ...
 - `coordinate_x (number)`: ...
 - `coordinate_y (number)`: ...
@@ -977,7 +984,7 @@ _description_
 
 ### tismap_summary (data table)
 
-(TODO Declan: please annotate)
+(Declan: please annotate)
 
 _description_
 
@@ -1003,11 +1010,11 @@ _description_
 
 ### tissue_map (data table)
 
-(TODO Declan: please annotate, you could just provide a list of all the features and just mention they boolean columns, but add a meaningful description and caveats, if any)
+(Declan: please annotate, you could just provide a list of all the features and just mention they boolean columns, but add a meaningful description and caveats, if any)
 
 _description_
 
-- `biosample_id (text)`: ...
+- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `derived_cell_line (boolean)`: ...
 - `cancer (boolean)`: ...
 - `abnormal_other (boolean)`: ...
