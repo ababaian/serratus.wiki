@@ -159,7 +159,7 @@ UNION ALL
   WHERE (biosample.geo_coordinate_x IS NOT NULL);
 ```
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `coordinate_x (number)`: Longitude component of location
 - `coordinate_y (number)`: Latitude component of location
 - `from_text (text)`: The location name the coordinates were inferred from, as derived on `biosample.geo_text_extracted`
@@ -170,7 +170,7 @@ _Sex information extracted from the metadata attributes found on the BioSample(s
 
 _BioSample attributes make up [an extensive list](https://www.ncbi.nlm.nih.gov/biosample/docs/attributes/). Harmonized names were used to extract the values present on this table, as it's described below. The attributes considered are `host_sex`, `sex`. (Artem: Is this true?)_
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `male (boolean)`: **true** if any sexual attribute contain the term `male`
 - `female (boolean)`: **true** if any sexual attribute contain the term `female`
@@ -182,37 +182,39 @@ _Temperature information extracted from the metadata attributes found on the Bio
 
 _BioSample attributes make up [an extensive list](https://www.ncbi.nlm.nih.gov/biosample/docs/attributes/). Harmonized names were used to extract the values present on this table, as it's described below. The attributes considered are ... (Artem: Where is this code? I'll get the attributes from there)._
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `temperature (number)`: Value of temperature in °C
 
 ### biosample_tissue (data table)
 
-_description_
+_Tissue information extracted from the metadata attributes found on the BioSample(s) corresponding to each SRA run._
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
-- `srs_id (text)`: ...
-- `source (text)`: ...
-- `text (text)`: ...
-- `tissue (text)`: ...
-- `bto_id (text)`: ...
+_BioSample attributes make up [an extensive list](https://www.ncbi.nlm.nih.gov/biosample/docs/attributes/). Harmonized names were used to extract the values present on this table, as it's described below. Many attributes were considered for this, to get a list of them run `SELECT DISTINCT(source) FROM biosample_tissue;`._
+
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `srs_id (text)`: SRS (sequence entry) ID corresponding to the BioSample ID
+- `source (text)`: BioSample attribute from where the tissue information was extracted from
+- `text (text)`: Text of the aforementioned attribute
+- `tissue (text)`: Tissue term that was extracted from the attribute's text
+- `bto_id (text)`: [Brenda Tissue Ontology](https://www.ebi.ac.uk/ols4/ontologies/bto) ID of the corresponding tissue term
 
 ### biosample_tissue_OLD (data table)
 
-_DEPRECATED: An early parsing of tissue meta-data terms for each `bioSample`._
+_DEPRECATED: An early parsing of tissue metadata terms from BioSample and BTO. Use `biosample_tissue` instead._
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
-- `srs_id (text)`: ...
-- `tissue (text)`: ...
-- `bto_id (text)`: ...
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `srs_id (text)`: SRS (sequence entry) ID corresponding to the BioSample ID.
+- `tissue (text)`: Tissue term that was extracted from the attribute's text
+- `bto_id (text)`: [Brenda Tissue Ontology](https://www.ebi.ac.uk/ols4/ontologies/bto) ID of the 
 
 ### biosample_tissue_tags (data table)
 
-_description_
+_DEPRECATED?: the run column is empty in all rows._
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
-- `biosample_tags (text)`: ...
-- `run (text)`: ...
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `biosample_tags (text)`: List of tissue-like(?) terms extracted from BioSample attributes
+- `run (text)`: ???
 
 ### dfamily (data table)
 
@@ -892,7 +894,7 @@ FROM (srarun
 ```
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `release_date (datetime)`: ...
 - `coordinate_x (number)`: ...
 - `coordinate_y (number)`: ...
@@ -1024,7 +1026,7 @@ _description_
 
 _description_
 
-- `biosample_id (text)`: Biosample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
+- `biosample_id (text)`: BioSample ID from [NCBI's BioSample](https://www.ncbi.nlm.nih.gov/biosample/)
 - `derived_cell_line (boolean)`: ...
 - `cancer (boolean)`: ...
 - `abnormal_other (boolean)`: ...
