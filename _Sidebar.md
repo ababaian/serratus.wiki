@@ -7,8 +7,8 @@
 - **[Accessing Serratus Data](Access-Data-Release)**
    - [serratusSQL Schema](SQL-Schema)
    - [work directory](Working-Data-Dir)
-   - [Public SQL Database](Public-SQL-Database)
-   - [Public SQL Database - Code Snippets](Public-SQL-Database-‐-Code-Snippets)
+   - [SerratusSQL](Public-SQL-Database)
+   - [SerratusSQL - Code Snippets](Public-SQL-Database-‐-Code-Snippets)
 - **Data Types**
    - [[SRA queries]]
    - [[.summary Reports]]
