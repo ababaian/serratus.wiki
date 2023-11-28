@@ -25,7 +25,7 @@ A curated collection of papers which make effective use of the *Serratus* data. 
 
 ### Virus Ecology/Tropism
 
-1. **Latent human herpesvirus 6 is reactivated in chimeric antigen receptor T cells.** preprint. *Lareau et al., 2022* [(link)](https://www.biorxiv.org/content/10.1101/2022.08.12.503683v2.abstract)
+1. **Latent human herpesvirus 6 is reactivated in chimeric antigen receptor T cells.** preprint. *Lareau et al., 2023* [(link)](https://www.nature.com/articles/s41586-023-06704-2)
 
 > Used the Serratus nucleotide RefSeq genome search to identify human SRA libraries showing expression of latent DNA viruses. Included a systematic analysis of tissue-of-origin across the SRA which allowed the identification of an unexpected re-activation and tropism for HHV6.
 
