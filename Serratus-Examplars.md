@@ -25,11 +25,11 @@ A curated collection of papers which make effective use of the *Serratus* data. 
 
 ### Virus Ecology/Tropism
 
-1. **Latent human herpesvirus 6 is reactivated in chimeric antigen receptor T cells.** preprint. *Lareau et al., 2023* [(link)](https://www.nature.com/articles/s41586-023-06704-2)
+1. **Latent human herpesvirus 6 is reactivated in chimeric antigen receptor T cells.** Nature. *Lareau et al., 2023* [(link)](https://www.nature.com/articles/s41586-023-06704-2)
 
 > Used the Serratus nucleotide RefSeq genome search to identify human SRA libraries showing expression of latent DNA viruses. Included a systematic analysis of tissue-of-origin across the SRA which allowed the identification of an unexpected re-activation and tropism for HHV6.
 
-2. **Diversity and pathobiology of an ilarvirus unexpectedly detected in diverse host plants and in global sequencing data.** *Rivarez et al., 2022.* [(link)](https://www.biorxiv.org/content/10.1101/2022.12.15.520526v1)
+2. **Diversity and pathobiology of an ilarvirus unexpectedly detected in diverse host plants and in global sequencing data.** Phytopathology. *Rivarez et al., 2022.* [(link)](https://doi.org/10.1094/PHYTO-12-22-0465-V)
 
 > Great use of SRA data to extend the phylogeography of ilarviruses.
 
