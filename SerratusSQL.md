@@ -280,14 +280,14 @@ _description_
 
 ### dsra (data table)
 
-_description (child table of rsra)_
+_Summary files corresponding to the Dark RdRp query set. Columns/rows here were copied verbatim from the first lines of all summary files._
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `read_length (number)`: ...
-- `genome (text)`: ...
-- `aligned_reads (number)`: ...
-- `date (text)`: ...
-- `truncated (text)`: ...
+- `read_length (number)`: Average read length of all reads in the current SRA entry
+- `genome (text)`: Name of the reference genome used for analysis
+- `aligned_reads (number)`: Number of reads that were found alignmed to the query set
+- `date (text)`: Date when the summary file was created
+- `truncated (text)`: Whether or not the summary file is truncated
 
 ### nfamily (data table)
 
@@ -397,13 +397,13 @@ ORDER BY nsequence.sequence_accession;
 
 ### nsra (data table)
 
-_description_
+_Summary files corresponding to the NT query set. Columns/rows here were copied verbatim from the first lines of all summary files._
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `read_length (number)`: ...
-- `genome (text)`: ...
+- `read_length (number)`: Average read length of all reads in the current SRA entry
+- `genome (text)`: Name of the reference genome used for analysis
 - `version (text)`: ...
-- `date (text)`: ...
+- `date (text)`: Date when the summary file was created
 
 ### palm_acc (data table)
 
@@ -641,13 +641,13 @@ _description_
 
 ### psra (data table)
 
-_description_
+_Summary files corresponding to the pilot study query set. Columns/rows here were copied verbatim from the first lines of all summary files._
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `read_length (number)`: ...
-- `genome (text)`: ...
-- `aligned_reads (number)`: ...
-- `date (text)`: ...
+- `read_length (number)`: Average read length of all reads in the current SRA entry
+- `genome (text)`: Name of the reference genome used for analysis
+- `aligned_reads (number)`: Number of reads that were found alignmed to the query set
+- `date (text)`: Date when the summary file was created
 
 ### rdrp_pos (data table)
 
@@ -809,14 +809,14 @@ ORDER BY rsequence.sequence_accession;
 
 ### rsra (data table)
 
-_description_
+_Summary files corresponding to the RdRp query set. Columns/rows here were copied verbatim from the first lines of all summary files._
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
-- `read_length (number)`: ...
-- `genome (text)`: ...
-- `aligned_reads (number)`: ...
-- `date (text)`: ...
-- `truncated (text)`: ...
+- `read_length (number)`: Average read length of all reads in the current SRA entry
+- `genome (text)`: Name of the reference genome used for analysis
+- `aligned_reads (number)`: Number of reads that were found alignmed to the query set
+- `date (text)`: Date when the summary file was created
+- `truncated (text)`: Whether or not the summary file is truncated
 
 ### sra_stat (data table)
 
