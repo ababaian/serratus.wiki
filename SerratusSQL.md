@@ -284,7 +284,7 @@ _Summary files corresponding to the Dark RdRp query set. Columns/rows here were 
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: Average read length of all reads in the current SRA entry
-- `genome (text)`: Name of the reference genome used for analysis
+- `genome (text)`: Name of the pangenome used for analysis (see [Query Sets](#query-sets))
 - `aligned_reads (number)`: Number of reads that were found alignmed to the query set
 - `date (text)`: Date when the summary file was created
 - `truncated (text)`: Whether or not the summary file is truncated
@@ -401,7 +401,7 @@ _Summary files corresponding to the NT query set. Columns/rows here were copied 
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: Average read length of all reads in the current SRA entry
-- `genome (text)`: Name of the reference genome used for analysis
+- `genome (text)`: Name of the pangenome used for analysis (see [Query Sets](#query-sets))
 - `version (text)`: ...
 - `date (text)`: Date when the summary file was created
 
@@ -645,7 +645,7 @@ _Summary files corresponding to the pilot study query set. Columns/rows here wer
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: Average read length of all reads in the current SRA entry
-- `genome (text)`: Name of the reference genome used for analysis
+- `genome (text)`: Name of the pangenome used for analysis (see [Query Sets](#query-sets))
 - `aligned_reads (number)`: Number of reads that were found alignmed to the query set
 - `date (text)`: Date when the summary file was created
 
@@ -813,7 +813,7 @@ _Summary files corresponding to the RdRp query set. Columns/rows here were copie
 
 - `run_id (text)`: Run ID from [NCBI's SRA](https://www.ncbi.nlm.nih.gov/sra)
 - `read_length (number)`: Average read length of all reads in the current SRA entry
-- `genome (text)`: Name of the reference genome used for analysis
+- `genome (text)`: Name of the pangenome used for analysis (see [Query Sets](#query-sets))
 - `aligned_reads (number)`: Number of reads that were found alignmed to the query set
 - `date (text)`: Date when the summary file was created
 - `truncated (text)`: Whether or not the summary file is truncated
