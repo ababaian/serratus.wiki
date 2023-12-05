@@ -25,16 +25,16 @@ To access Serratus data, you could use either:
 
 Serratus is made up of several datasets which are described below, and referenced later in the table schemas.
 
-* "Pilot study" query set. Created by aligning a set of SRA sequence to a curated set of know (translated-)protein sequences for virii, [(list here)](https://docs.google.com/document/d/1-sE9TBweBt8vvz1iUl-WDQu-UJQkfqPMMo98if9llI8/edit). All tables that start with "p..." are derived from the pilot study query set.  
+* **"Pilot study" query set**: reated by aligning a set of SRA sequence to a curated set of know (translated-)protein sequences for virii, [(list here)](https://docs.google.com/document/d/1-sE9TBweBt8vvz1iUl-WDQu-UJQkfqPMMo98if9llI8/edit). All tables that start with "p..." are derived from the pilot study query set.  
 Read more at [ref_protref5](https://github.com/ababaian/serratus/wiki/ref_protref5).
 
-* NT query set. Created by aligning ~3.8 million SRA sequences to a set of known complete genomes from all RefSeq vertebrate viruses (excluding retroviruses) and ~10k known Coronaviridae sequences. All tables that start with "n..." are derived from the NT query set.  
+* **NT query set:** created by aligning ~3.8 million SRA sequences to a set of known complete genomes from all RefSeq vertebrate viruses (excluding retroviruses) and ~10k known Coronaviridae sequences. All tables that start with "n..." are derived from the NT query set.  
 Read more at [red_cov3ma](https://github.com/ababaian/serratus/wiki/ref_cov3ma).
 
-* RdRp query set. Created by aligning ~5.7 million SRA sequences to a set of known RNA-dependent RNA polymerase sequences. All tables that start with "r..." are derived from the RdRp query set.  
+* **RdRp query set:** created by aligning ~5.7 million SRA sequences to a set of known RNA-dependent RNA polymerase sequences. All tables that start with "r..." are derived from the RdRp query set.  
 Read more at [ref_rdrp1](https://github.com/ababaian/serratus/wiki/ref_rdrp1).
 
-* Dark RdRp query set. An extension to the RdRp query set that also includes sequences that could be remote orthologs of RdRps or that most likely perform a similar function. All tables that start with "d..." are derived from the RdRp query set.  
+* **Dark RdRp query set:** an extension to the RdRp query set that also includes sequences that could be remote orthologs of RdRps or that most likely perform a similar function. All tables that start with "d..." are derived from the RdRp query set.  
 Read more at ...  
 (Artem: [does this](https://github.com/ababaian/serratus/wiki/RNA-Deep-Virome-Assemblage) include dark rdrp data as well?)
 
