@@ -1,6 +1,6 @@
 ### Extended data for `A Parasite Odyssey: An RNA virus concealed in _Toxoplasma gondii_`
 
-[Preprint Link](https://www.biorxiv.org/content/10.1101/2023.09.17.558162v1)
+[Preprint Link](https://www.biorxiv.org/content/10.1101/2023.09.17.558162v2)
 
 - [01 Apocryptovirus RdRp contig (nt fasta)](assets/apocrypto/01_apocryptovirus_contig1.rdrp.nt.fa)
 - [02 Apocryptovirus RdRp contig (aa fasta)](assets/apocrypto/02_apocryptovirus_contig1.rdrp.fa)
