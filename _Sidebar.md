@@ -14,6 +14,7 @@
    - [[.summary Reports]]
    - [[Assembly Data]]
    - [RdRP sequences and OTUs](https://github.com/rcedgar/palmdb)
+   - [[RNA Deep Virome Assemblage]]
 - **[[Sequence References]]**
    - [rdrp1: RNA RdRp virus reference](ref_rdrp1)
    - [cov3ma: RefSeq nucleotide reference](ref_cov3ma)
