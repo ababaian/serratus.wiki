@@ -13,7 +13,7 @@
    - [[SRA queries]]
    - [[.summary Reports]]
    - [[Assembly Data]]
-   - [RdRP sequences and OTUs](https://github.com/rcedgar/palmdb)
+   - [RdRP sequences and OTUs](https://github.com/ababaian/palmdb)
    - [[Viral-contigs-containing-RdRP]]
    - [[RNA Deep Virome Assemblage]]
 - **[[Sequence References]]**
