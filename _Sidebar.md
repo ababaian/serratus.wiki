@@ -14,6 +14,7 @@
    - [[.summary Reports]]
    - [[Assembly Data]]
    - [RdRP sequences and OTUs](https://github.com/rcedgar/palmdb)
+   - [[Viral-contigs-containing-RdRP]]
    - [[RNA Deep Virome Assemblage]]
 - **[[Sequence References]]**
    - [rdrp1: RNA RdRp virus reference](ref_rdrp1)
@@ -42,6 +43,7 @@
 - **[[Containers]]**
 - **[[Summarizer usage]]**
 - **[Cloud Budgeting](budget)**
+- **[[Serratus SQL Database Management]]**
 - **[Data Policy](Data-Policy)**
 
 
@@ -54,19 +56,3 @@
 - **[[Wiki Management]]**
 
 ### Work in Progress
-
-- [[Serratus Annotation]]
-- [[Serratus Assembly]]
-- [[FLOM reference]]
-- [[Proteome guided assembly for high divergence   low coverage genomes]]
-- [[PRICE de novo assembly]]
-- [[Taxonomy case study of misannotated Genbank entry]]
-- [[Taxonomy prediction]]
-- [[Tree placement and taxonomy data]]
-- [[Design of nucleotide summarizer scoring and-depth estimates]]
-- [[Cov-phylogenetic-tree-quality-by-monophylicity]]
-- [[Running a Treesearch]]
-- [[Finding-transfer---recombination-events-in-the-Spike-protein]]
-- [[Serratus SQL Database Management]]
-- [[Trees-and-alignments-for-Ribovirus-orders-and-families]]
-- [[Viral-contigs-containing-RdRP]]
