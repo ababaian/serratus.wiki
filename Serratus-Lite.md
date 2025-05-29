@@ -5,7 +5,7 @@ While Serratus is a platform for ultra-high throughput sequence analysis and one
 
 ## RNA Virus RdRP Search (translated nucleotide)
 - [`DIAMOND2`](https://github.com/bbuchfink/diamond)
-- [`rdrp1` reference](https://s3.amazonaws.com/lovelywater/seq/rdrp1/rdrp1.fa)
+- [`rdrp1` reference](https://s3.amazonaws.com/lovelywater2/seq/rdrp1/rdrp1.fa)
 - Python
 - [`psummarizer` script](https://raw.githubusercontent.com/ababaian/serratus/master/containers/serratus-merge/serratus_psummarizer.py)
 
