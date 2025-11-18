@@ -6,7 +6,7 @@ Serratus data is stored in a series of tables inside a relational database. It p
 
 - Username: `public_reader`
 - Password: `serratus`
-- Endpoint: `serratus-aurora-20210406.cluster-ro-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
+- Endpoint: `serratus-aurora.cluster-ccz9y6yshbls.us-east-1.rds.amazonaws.com`
 - Port: `5432` (default)
 - Database: `summary`
 
